@@ -65,7 +65,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           name: `${conciseName(project.name)} BTO`,
           description: descriptionFor(project.id),
           url: canonicalUrl,
-          dateModified: project.checkedDate,
+          dateModified: slug === 'tampines-bliss' ? '2026-12-01' : project.checkedDate,
           isPartOf: { '@type': 'WebSite', name: 'Where To BTO', url: absoluteUrl('/') },
           about: { '@type': 'Place', name: project.name, address: { '@type': 'PostalAddress', addressLocality: project.town ?? project.region, addressCountry: 'SG' } },
         },
