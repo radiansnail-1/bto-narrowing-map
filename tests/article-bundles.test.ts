@@ -142,3 +142,28 @@ describe('November 2026 launch reconciliation', () => {
     expect(snapshot.projects.find(record => record.id === 'sembawang-voyage')!.checkedDate).toBe('2026-08-27');
   });
 });
+
+import { projectLocationMetadata, projectPath, tampinesBliss } from '@/components/TampinesBlissLocation';
+describe('Tampines Bliss location boundaries', () => {
+  it('keeps historic snapshot and project dates and approximate geography', () => {
+    expect(snapshot.lastAuditDate).toBe('2026-08-28');
+    const project = projectById.get('tampines-bliss')!;
+    expect(project.checkedDate).toBe('2026-08-27');
+    expect(project.coordinateAccuracy).toContain('approximate');
+    expect(project.flatTypes.map(flat => flat.units)).toEqual([80, 204]);
+    expect(project.estimatedWaitingTimeMonths).toBe(23);
+    expect(tampinesBliss.translations.en.answer).toContain('Tampines Avenue 2');
+    expect(tampinesBliss.translations.en.answer).toContain('Tampines Street 22');
+    expect(tampinesBliss.translations.en.sections[3].paragraphs[0]).toContain('market');
+  });
+  it('has complete five-language source parity, reciprocal metadata and exactly one sitemap entry per URL', () => {
+    validateArticleBundle(tampinesBliss);
+    for (const language of ARTICLE_LANGUAGES) {
+      const metadata = projectLocationMetadata(language);
+      expect(metadata.alternates?.canonical).toBe(projectPath(language));
+      expect(Object.keys(metadata.alternates?.languages || {})).toHaveLength(6);
+      expect(sitemap().filter(entry => new URL(entry.url).pathname === projectPath(language))).toHaveLength(1);
+      expect(tampinesBliss.translations[language].sections).toHaveLength(4);
+    }
+  });
+});
