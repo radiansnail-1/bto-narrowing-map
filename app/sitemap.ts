@@ -3,6 +3,7 @@ import { btoProjects } from '@/data/bto-projects';
 import { GUIDES } from '@/data/guides';
 import { DATA_CHECKED_DATE } from '@/data/sources';
 import { absoluteUrl } from '@/lib/site';
+import { projectPath, projectLanguages } from '@/components/TampinesBlissLocation';
 import { ARTICLE_BUNDLES, ARTICLE_LANGUAGES, articleLanguages, articlePath } from '@/data/article-bundles';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -25,9 +26,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticRoutes,
     ...ARTICLE_BUNDLES.flatMap(bundle => ARTICLE_LANGUAGES.filter(language => language !== 'en').map(language => ({ url: absoluteUrl(articlePath(bundle.slug, language)), lastModified: new Date(`${bundle.updatedDate}T00:00:00Z`), changeFrequency: 'monthly' as const, priority: 0.7, alternates: { languages: Object.fromEntries(Object.entries(articleLanguages(bundle.slug)).map(([code, path]) => [code, absoluteUrl(path)])) } }))),
+    ...ARTICLE_LANGUAGES.filter(language => language !== 'en').map(language => ({ url: absoluteUrl(projectPath(language)), lastModified: new Date('2026-12-01T00:00:00Z'), alternates: { languages: Object.fromEntries(Object.entries(projectLanguages).map(([code, path]) => [code, absoluteUrl(path)])) } })),
     ...btoProjects.map((project) => ({
       url: absoluteUrl(`/bto-projects/${project.id}`),
-      lastModified: new Date(`${project.checkedDate}T00:00:00Z`),
+      lastModified: new Date(`${project.id === 'tampines-bliss' ? '2026-12-01' : project.checkedDate}T00:00:00Z`),
+      ...(project.id === 'tampines-bliss' ? { alternates: { languages: Object.fromEntries(Object.entries(projectLanguages).map(([code, path]) => [code, absoluteUrl(path)])) } } : {}),
       changeFrequency: 'weekly' as const,
       priority: project.launchStatus === 'launched' ? 0.8 : 0.65,
     })),

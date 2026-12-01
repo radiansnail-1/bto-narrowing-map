@@ -7,6 +7,7 @@ import { amenities } from '@/data/amenities';
 import { btoProjects, projectById } from '@/data/bto-projects';
 import { AMENITY_GROUP_ORDER, AMENITY_GROUPS } from '@/lib/amenity-groups';
 import { absoluteUrl } from '@/lib/site';
+import { TampinesBlissDetails, projectLocationMetadata } from '@/components/TampinesBlissLocation';
 
 interface ProjectPageProps { params: Promise<{ slug: string }> }
 
@@ -31,6 +32,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
   const { slug } = await params;
   const project = projectById.get(slug);
   if (!project) return {};
+  if (slug === 'tampines-bliss') return projectLocationMetadata('en');
   const title = `${conciseName(project.name)} BTO`;
   const description = descriptionFor(slug);
   return {
@@ -63,7 +65,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           name: `${conciseName(project.name)} BTO`,
           description: descriptionFor(project.id),
           url: canonicalUrl,
-          dateModified: project.checkedDate,
+          dateModified: slug === 'tampines-bliss' ? '2026-12-01' : project.checkedDate,
           isPartOf: { '@type': 'WebSite', name: 'Where To BTO', url: absoluteUrl('/') },
           about: { '@type': 'Place', name: project.name, address: { '@type': 'PostalAddress', addressLocality: project.town ?? project.region, addressCountry: 'SG' } },
         },
@@ -87,6 +89,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             <div className="hero-actions"><Link className="primary-link" href="/">Compare on the interactive map</Link><Link className="secondary-link" href={project.position ? '/guides/checking-amenities-near-a-bto' : '/guides/handling-unpublished-bto-information'}>{project.position ? 'Check the nearby context' : 'Understand unpublished facts'}</Link><Link className="secondary-link" href="/guides/understanding-bto-price-and-wait-data">Read price and wait guidance</Link></div>
             <p className="data-line">Record checked {formatDate(project.checkedDate)} · Confirm all facts with HDB</p>
           </header>
+
+          {slug === 'tampines-bliss' && <TampinesBlissDetails language="en" />}
 
           <section className="content-section" aria-labelledby="facts-heading">
             <div className="section-heading"><div><h2 id="facts-heading">Published project facts</h2><p>Empty fields stay explicit instead of being estimated.</p></div></div>
