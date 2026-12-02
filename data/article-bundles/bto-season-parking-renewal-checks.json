@@ -2,7 +2,7 @@
   "slug": "bto-season-parking-renewal-checks",
   "publishedDate": "2026-11-17",
   "checkedDate": "2026-11-17",
-  "updatedDate": "2026-11-17",
+  "updatedDate": "2026-12-02",
   "translations": {
     "en": {
       "category": "Living in your BTO",
@@ -43,6 +43,23 @@
             {
               "title": "HDB renewal guidance",
               "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "Stopping GIRO is a separate action",
+          "paragraphs": [
+            "Cancellation guidance checked 2 December 2026: HDB says terminating season parking does not cancel its GIRO arrangement. If you no longer want automatic renewal by GIRO, use HDB’s separate cancellation service. If switching between recurring payment modes, HDB says to cancel the existing arrangement before applying for the new one. Use the credit-card management route for a credit-card arrangement.",
+            "Fictional example: a household has confirmation that its parking ended, but has not checked its GIRO cancellation outcome. Record parking validity and the recurring payment arrangement as two separate statuses; keep the second pending until confirmed. Do not assume one receipt settles both, or that cancelling automatic payment itself ends parking already purchased. Ask HDB about any unresolved charge or period."
+          ],
+          "sources": [
+            {
+              "title": "HDB renewal guidance",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            },
+            {
+              "title": "HDB: manage GIRO renewal",
+              "href": "https://services2.hdb.gov.sg/webapp/BN22AWISPSWeb/BN22GIRONavigation.jsp"
             }
           ]
         },
@@ -125,6 +142,23 @@
           ]
         },
         {
+          "heading": "Cancelar GIRO es una acción separada",
+          "paragraphs": [
+            "Orientación sobre cancelación comprobada el 2 de diciembre de 2026: HDB indica que terminar el abono de aparcamiento no cancela el acuerdo GIRO. Si ya no deseas la renovación automática por GIRO, usa el servicio de cancelación separado de HDB. Para cambiar entre modalidades de pago recurrente, HDB indica que debes cancelar el acuerdo existente antes de solicitar el nuevo. Si pagas con tarjeta, usa la gestión de tarjeta.",
+            "Ejemplo ficticio: un hogar tiene confirmación de que terminó su abono, pero no ha comprobado el resultado de cancelar GIRO. Registra la vigencia del aparcamiento y el acuerdo de pago recurrente como dos estados distintos; deja el segundo pendiente hasta confirmarlo. No supongas que un recibo resuelve ambos ni que cancelar el pago automático termina por sí solo el aparcamiento ya comprado. Consulta a HDB cualquier cargo o periodo sin aclarar."
+          ],
+          "sources": [
+            {
+              "title": "HDB: renovación",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            },
+            {
+              "title": "HDB: gestionar renovación GIRO",
+              "href": "https://services2.hdb.gov.sg/webapp/BN22AWISPSWeb/BN22GIRONavigation.jsp"
+            }
+          ]
+        },
+        {
           "heading": "Si renuevas tarde, comprueba la vigencia real",
           "paragraphs": [
             "La ayuda de HDB indica que renovar tarde sigue costando el mes completo. Antes de renovar, un abono vencido no permite usar plazas reservadas a titulares; se aplican cargos de corta duración que no se reembolsan. Sus condiciones ilustran que renovar el 15 de junio da vigencia del 15 al 30 de junio, aunque se pague el mes entero. Un pago posterior no autoriza retroactivamente los días anteriores."
@@ -199,6 +233,23 @@
             {
               "title": "HDB : renouvellement",
               "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "L’annulation de GIRO est une démarche distincte",
+          "paragraphs": [
+            "Consignes d’annulation vérifiées le 2 décembre 2026 : HDB précise que résilier le stationnement de saison n’annule pas l’accord GIRO. Si vous ne souhaitez plus de renouvellement automatique par GIRO, utilisez le service d’annulation distinct de HDB. Pour changer de mode de paiement récurrent, HDB demande d’annuler l’accord existant avant de demander le nouveau. Pour un accord par carte bancaire, utilisez la gestion de carte.",
+            "Exemple fictif : un foyer a reçu confirmation de la fin de son stationnement, mais n’a pas vérifié le résultat de l’annulation GIRO. Consignez séparément la validité du stationnement et l’accord de paiement récurrent ; laissez le second en attente jusqu’à confirmation. Ne supposez pas qu’un reçu règle les deux, ni que l’annulation du paiement automatique met elle-même fin au stationnement déjà acheté. Interrogez HDB sur tout prélèvement ou période non clarifié."
+          ],
+          "sources": [
+            {
+              "title": "HDB : renouvellement",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            },
+            {
+              "title": "HDB : gérer le renouvellement GIRO",
+              "href": "https://services2.hdb.gov.sg/webapp/BN22AWISPSWeb/BN22GIRONavigation.jsp"
             }
           ]
         },
@@ -281,6 +332,23 @@
           ]
         },
         {
+          "heading": "GIRO muss gesondert gekündigt werden",
+          "paragraphs": [
+            "Kündigungshinweise geprüft am 2. Dezember 2026: Laut HDB kündigt die Beendigung des Dauerparkens nicht die GIRO-Vereinbarung. Möchten Sie keine automatische Verlängerung per GIRO mehr, nutzen Sie HDBs gesonderten Kündigungsdienst. Beim Wechsel zwischen wiederkehrenden Zahlungsarten soll die bestehende Vereinbarung vor dem Antrag auf die neue gekündigt werden. Für eine Kreditkartenvereinbarung nutzen Sie die Kreditkartenverwaltung.",
+            "Fiktives Beispiel: Ein Haushalt hat die Beendigung seines Dauerparkens bestätigt bekommen, das Ergebnis der GIRO-Kündigung aber noch nicht geprüft. Erfassen Sie Parkgültigkeit und wiederkehrende Zahlungsvereinbarung als zwei getrennte Statusangaben; die zweite bleibt bis zur Bestätigung offen. Eine Quittung klärt nicht automatisch beides. Auch beendet die Kündigung der automatischen Zahlung nicht von selbst bereits gekauftes Dauerparken. Unklare Abbuchungen oder Zeiträume klären Sie mit HDB."
+          ],
+          "sources": [
+            {
+              "title": "HDB: Verlängerung",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            },
+            {
+              "title": "HDB: GIRO-Verlängerung verwalten",
+              "href": "https://services2.hdb.gov.sg/webapp/BN22AWISPSWeb/BN22GIRONavigation.jsp"
+            }
+          ]
+        },
+        {
           "heading": "Bei Verspätung die tatsächliche Gültigkeit prüfen",
           "paragraphs": [
             "Laut HDB-Hilfe kostet auch eine verspätete Verlängerung den vollen Monat. Vor der Verlängerung erlaubt eine abgelaufene Berechtigung keine reservierten Dauerparkplätze; Kurzparkgebühren fallen an und werden nicht erstattet. Die Bedingungen zeigen: Verlängerung am 15. Juni gilt vom 15. bis 30. Juni trotz vollem Monatspreis. Eine spätere Zahlung erlaubt frühere Tage nicht rückwirkend."
@@ -355,6 +423,23 @@
             {
               "title": "HDB：续期指引",
               "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "取消 GIRO 是另一项操作",
+          "paragraphs": [
+            "取消指引核查于 2026 年 12 月 2 日：HDB 说明，终止长期停车不会取消 GIRO 安排。如果不再需要通过 GIRO 自动续期，应使用 HDB 独立的取消服务。若要更换定期付款方式，HDB 指引先取消现有安排，再申请新的安排。信用卡安排应使用信用卡管理渠道。",
+            "虚构例子：一家人已经确认长期停车终止，但尚未核对 GIRO 取消结果。把停车有效期间与定期付款安排分别记录为两个状态；后者未确认前仍列为待处理。不要假定一张收据同时证明两者，也不要以为取消自动付款本身就会终止已购买的停车期间。未解决的扣款或期间问题应向 HDB 查询。"
+          ],
+          "sources": [
+            {
+              "title": "HDB：续期指引",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            },
+            {
+              "title": "HDB：管理 GIRO 自动续期",
+              "href": "https://services2.hdb.gov.sg/webapp/BN22AWISPSWeb/BN22GIRONavigation.jsp"
             }
           ]
         },
