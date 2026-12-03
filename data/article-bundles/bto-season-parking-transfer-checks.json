@@ -2,7 +2,7 @@
   "slug": "bto-season-parking-transfer-checks",
   "publishedDate": "2026-11-18",
   "checkedDate": "2026-11-18",
-  "updatedDate": "2026-11-18",
+  "updatedDate": "2026-12-03",
   "translations": {
     "en": {
       "category": "Moving in",
@@ -31,6 +31,23 @@
             {
               "title": "HDB transfer guidance and terms",
               "href": "https://www.hdb.gov.sg/permanently-transfer-season-parking-to-another-car-park/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "Only the IU or OBU number changed?",
+          "paragraphs": [
+            "Device guidance checked 3 December 2026: if your vehicle plate stays the same, HDB provides an IU/OBU-number update route. Its help states one update in 30 days, with no administrative fee. Check the current service conditions before submitting.",
+            "Fictional example: the same car has a replacement device. Record the unchanged plate, device-update action and official confirmation separately from any planned car park transfer. An unresolved mismatch stays pending; do not treat your worksheet as a successful update. Keep device and identity details private."
+          ],
+          "sources": [
+            {
+              "title": "HDB: transfer or device update",
+              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
+            },
+            {
+              "title": "HDB: IU/OBU update help",
+              "href": "https://www.hdb.gov.sg/change-vehicle-iu-obu-number-for-season-parking/get-help"
             }
           ]
         },
@@ -113,6 +130,23 @@
           ]
         },
         {
+          "heading": "¿Solo cambió el número IU u OBU?",
+          "paragraphs": [
+            "Orientación comprobada el 3 de diciembre de 2026: si la matrícula sigue igual, HDB dispone de una vía para actualizar el número IU/OBU. Su ayuda indica una actualización cada 30 días, sin cargo administrativo. Comprueba las condiciones vigentes antes de solicitarla.",
+            "Ejemplo ficticio: el mismo coche tiene un dispositivo de sustitución. Registra por separado la matrícula sin cambios, la actualización y la confirmación oficial, además de cualquier transferencia de aparcamiento prevista. Una discrepancia sin resolver queda pendiente; la hoja no demuestra que la actualización se haya completado. Mantén privados los datos del dispositivo y de identidad."
+          ],
+          "sources": [
+            {
+              "title": "HDB: transferencia o actualización del dispositivo",
+              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
+            },
+            {
+              "title": "HDB: ayuda IU/OBU",
+              "href": "https://www.hdb.gov.sg/change-vehicle-iu-obu-number-for-season-parking/get-help"
+            }
+          ]
+        },
+        {
           "heading": "Comprueba límites y cargos antes de solicitar",
           "paragraphs": [
             "Las condiciones limitan la transferencia permanente de aparcamiento a una cada 30 días, según requisitos y disponibilidad. Las temporales se limitan a seis en seis meses y no son para uso frecuente o prolongado. Lee las condiciones e importe real. Una permanente puede exigir pagar la diferencia si sube el cargo; HDB puede devolver la diferencia si baja. En una temporal a un aparcamiento más barato no se devuelve la diferencia ni el periodo temporal sin utilizar."
@@ -187,6 +221,23 @@
             {
               "title": "HDB : transfert et conditions",
               "href": "https://www.hdb.gov.sg/permanently-transfer-season-parking-to-another-car-park/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "Seul le numéro IU ou OBU a changé ?",
+          "paragraphs": [
+            "Consignes vérifiées le 3 décembre 2026 : si la plaque reste identique, HDB propose un parcours de mise à jour du numéro IU/OBU. Son aide indique une mise à jour tous les 30 jours, sans frais administratifs. Vérifiez les conditions actuelles avant de soumettre.",
+            "Exemple fictif : la même voiture reçoit un appareil de remplacement. Notez séparément plaque inchangée, démarche de mise à jour et confirmation officielle, en distinguant tout transfert de parking prévu. Une différence non résolue reste en attente ; la fiche ne prouve pas la réussite de la mise à jour. Gardez les données de l’appareil et d’identité privées."
+          ],
+          "sources": [
+            {
+              "title": "HDB : transfert ou mise à jour de l’appareil",
+              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
+            },
+            {
+              "title": "HDB : aide IU/OBU",
+              "href": "https://www.hdb.gov.sg/change-vehicle-iu-obu-number-for-season-parking/get-help"
             }
           ]
         },
@@ -269,6 +320,23 @@
           ]
         },
         {
+          "heading": "Nur die IU- oder OBU-Nummer geändert?",
+          "paragraphs": [
+            "Hinweise geprüft am 3. Dezember 2026: Bleibt das Kennzeichen gleich, bietet HDB einen Weg zur Aktualisierung der IU-/OBU-Nummer. Die Hilfe erlaubt höchstens eine Aktualisierung alle 30 Tage, ohne Verwaltungsgebühr. Prüfen Sie vor dem Antrag die aktuellen Bedingungen.",
+            "Fiktives Beispiel: Dasselbe Auto erhält ein Ersatzgerät. Erfassen Sie unverändertes Kennzeichen, Geräteaktualisierung und amtliche Bestätigung getrennt von einer geplanten Parkplatzübertragung. Eine ungeklärte Abweichung bleibt offen; die Liste beweist keine erfolgreiche Aktualisierung. Geräte- und Identitätsdaten bleiben privat."
+          ],
+          "sources": [
+            {
+              "title": "HDB: Übertragung oder Geräteaktualisierung",
+              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
+            },
+            {
+              "title": "HDB: IU-/OBU-Hilfe",
+              "href": "https://www.hdb.gov.sg/change-vehicle-iu-obu-number-for-season-parking/get-help"
+            }
+          ]
+        },
+        {
           "heading": "Grenzen und Gebühren vor dem Antrag prüfen",
           "paragraphs": [
             "Die Bedingungen begrenzen dauerhafte Parkplatzübertragungen auf einmal in 30 Tagen, abhängig von Berechtigung und Verfügbarkeit. Vorübergehende sind auf sechs in sechs Monaten begrenzt und nicht für häufigen oder langfristigen Gebrauch gedacht. Lesen Sie Bedingungen und angezeigten Betrag. Dauerhafte Übertragung kann bei höheren Gebühren eine Nachzahlung erfordern; bei niedrigeren kann HDB die Differenz erstatten. Bei vorübergehendem Wechsel zu einem günstigeren Parkplatz gibt es weder Differenzerstattung noch Erstattung ungenutzter vorübergehender Parkzeit."
@@ -343,6 +411,23 @@
             {
               "title": "HDB：转移指引与条款",
               "href": "https://www.hdb.gov.sg/permanently-transfer-season-parking-to-another-car-park/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "只是 IU 或 OBU 号码改变？",
+          "paragraphs": [
+            "设备指引核查于 2026 年 12 月 3 日：车牌不变时，HDB 提供 IU/OBU 号码更新渠道。其帮助说明每 30 天可更新一次，不收行政费。提交前须核对当前服务条件。",
+            "虚构例子：同一辆车更换了设备。把不变的车牌、设备更新操作及官方确认，与拟办理的停车场转移分别记录。未解决的资料不符仍列为待处理；规划表不证明更新成功。设备号码和身份证明资料应保持私密。"
+          ],
+          "sources": [
+            {
+              "title": "HDB：转移或设备更新",
+              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
+            },
+            {
+              "title": "HDB：IU/OBU 更新帮助",
+              "href": "https://www.hdb.gov.sg/change-vehicle-iu-obu-number-for-season-parking/get-help"
             }
           ]
         },

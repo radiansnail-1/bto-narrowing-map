@@ -246,3 +246,14 @@ Baseline checked 2 December: final GSC Pacific 23–29 November 1 click/103 impr
 Hypothesis: the specific cancellation distinction makes the existing renewal checklist more useful without creating another parking URL. Service-owned seven-day discovery and 28-day comparable outcome checks after verified release and reporting lag cover https://wheretobto.com/guides/bto-season-parking-renewal-checks and its /es, /fr, /de and /zh-Hans equivalents. Preserve late observations; publication is not proof of indexing or impact.
 
 Status before final validation: complete copy and meaning reviewed. Exact-head lint, unit tests, build, one-worker browser checks, ten language layouts, metadata, links, robots/sitemap, fresh before-merge comparison, normal merge, Ready deployment and independent live acceptance remain required. Resume this same PR on failure. Preserve owner work and prior observations.
+
+
+## 3 December 2026 — PR 40: device-only parking update
+
+PR https://github.com/radiansnail-1/bto-narrowing-map/pull/40 adds the same-plate IU/OBU update route and fictional confirmation record to /guides/bto-season-parking-transfer-checks in en/es/fr/de/zh-Hans. Two full indexed official HDB answers read 3 December; direct extraction is limited. Preserve original publication and general checked dates, existing copy, citations and project snapshots. Only the addition has a new source-check statement.
+
+Selection: pr35/7 HFE discovery checked first. All five pages returned 200/self canonical/no noindex, with index links and sitemap inclusion; no source defect established. Keat Hong Grange remains next conditional project candidate: current completion and accessible exact official map are missing despite historical Annex A and observed directory queries. No filler briefs. All 117 coverage records paginated; exact production diff is completed PR 39. OTHER PR 5 full advertising patch read at 278bfc377910aabc5cd35b6ed48f0561dbc09f31, no competing answer.
+
+3 December baseline: final GSC Pacific cutoff 30 November; 24–30 November 0 clicks/101 impressions vs 17–23 November 3/11. Transfer URL 14 explicit daily zero rows; newer missing dates unknown, tiny samples inconclusive. Singapore Planner device seed 20 monthly estimate, not traffic/difficulty. Vercel 26 November–2 December UTC production-project-wide: 62 pageviews, 43 blank unattributed, 0 recognized assistant referrer. Tagged sessions/actions unknown.
+
+Hypothesis: the routing distinction improves this existing checklist without a duplicate URL. Service owns seven-day discovery and 28-day comparable reviews for the canonical transfer URL and /es,/fr,/de,/zh-Hans versions after complete windows plus lag. Preserve late reviews. Exact-head native/hosted gates, five languages, ten layouts, fresh overlap, normal merge, Ready release and independent live acceptance remain required. Resume SAME PR on failure; no post-merge status commit.
