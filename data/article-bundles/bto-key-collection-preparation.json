@@ -2,7 +2,7 @@
   "slug": "bto-key-collection-preparation",
   "publishedDate": "2026-11-08",
   "checkedDate": "2026-11-08",
-  "updatedDate": "2026-11-08",
+  "updatedDate": "2026-12-04",
   "translations": {
     "en": {
       "category": "Key collection preparation",
@@ -46,6 +46,24 @@
             {
               "title": "HDB: balance payment and financial worksheet",
               "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            }
+          ]
+        },
+        {
+          "heading": "Check the December 2026 e-stamping notice against your payment route",
+          "paragraphs": [
+            "Notice checked 4 December 2026: IRAS says myTax Portal (Stamp Duty Login) will be unavailable from 22 December 2026 at 00:00 until 29 December at 08:00, Singapore time. Its notice extends stamping and stamp duty payment deadlines falling from 22 to 28 December inclusive to 5 January 2027. Read the official FAQ for earlier payment-mode cutoffs if you need a certificate before the outage.",
+            "IRAS also states that HDB is authorised to collect stamp duty on its behalf. First identify who handles each payment in your own HDB notice: HDB, your solicitor or you. The IRAS notice is not confirmation that your HDB appointment or payment instructions have changed; ask HDB or the solicitor about your case before relying on a different date.",
+            "Fictional example: a household has a December key appointment and sees the IRAS extension. Its sheet records the payment line, collecting party, instructed due date and confirmation still needed. It keeps the original HDB instruction in place while asking which route applies, rather than replacing every December deadline with 5 January. Keep any separate stamping record and receipt with the response. Recheck the official notice if your arrangements change."
+          ],
+          "sources": [
+            {
+              "title": "IRAS: December e-stamping notice and FAQs",
+              "href": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/other-services/frequently-used-e-stamping-guides"
+            },
+            {
+              "title": "IRAS: HDB buyers and stamp duty collection",
+              "href": "https://www.iras.gov.sg/taxes/property-tax/property-buyers/buying-hdb-flats"
             }
           ]
         },
@@ -158,6 +176,24 @@
           ]
         },
         {
+          "heading": "Contrasta el aviso de e-stamping de diciembre de 2026 con tu vía de pago",
+          "paragraphs": [
+            "Aviso comprobado el 4 de diciembre de 2026: IRAS anuncia que myTax Portal (Stamp Duty Login) no estará disponible del 22 de diciembre de 2026 a las 00:00 al 29 de diciembre a las 08:00, hora de Singapur. Amplía al 5 de enero de 2027 los vencimientos de timbrado y pago del impuesto que caigan entre el 22 y el 28 de diciembre, ambos inclusive. Consulta en las preguntas oficiales los límites anteriores de cada medio de pago si necesitas el certificado antes de la interrupción.",
+            "IRAS también indica que HDB está autorizado a recaudar el impuesto en su nombre. Identifica primero quién gestiona cada pago en tu aviso de HDB: HDB, tu abogado o tú. El aviso de IRAS no confirma que hayan cambiado tu cita o las instrucciones de pago de HDB; consulta tu caso con HDB o el abogado antes de depender de otra fecha.",
+            "Ejemplo ficticio: un hogar tiene cita para las llaves en diciembre y ve la ampliación de IRAS. Su ficha registra concepto de pago, entidad recaudadora, vencimiento indicado y confirmación pendiente. Mantiene la instrucción original de HDB mientras consulta qué vía corresponde, en vez de sustituir todos los plazos de diciembre por el 5 de enero. Guarda cualquier registro de timbrado y recibo separado junto con la respuesta. Revisa el aviso oficial si cambia tu situación."
+          ],
+          "sources": [
+            {
+              "title": "IRAS: aviso y preguntas de diciembre",
+              "href": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/other-services/frequently-used-e-stamping-guides"
+            },
+            {
+              "title": "IRAS: compradores HDB y recaudación",
+              "href": "https://www.iras.gov.sg/taxes/property-tax/property-buyers/buying-hdb-flats"
+            }
+          ]
+        },
+        {
           "heading": "Resuelve la asistencia y representación antes de enviar a otra persona",
           "paragraphs": [
             "La guía de HDB exige que los solicitantes acudan personalmente a recoger las llaves. Su guía de firma del contrato indica que quien no pueda firmar el Agreement for Lease o recoger las llaves personalmente necesita un Power of Attorney (POA) preparado por un abogado. No supongas que basta una carta informal o un trámite utilizado al reservar.",
@@ -262,6 +298,24 @@
             {
               "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
               "title": "HDB : solde et fiche financière"
+            }
+          ]
+        },
+        {
+          "heading": "Rapprochez l’avis e-stamping de décembre 2026 de votre circuit de paiement",
+          "paragraphs": [
+            "Avis vérifié le 4 décembre 2026 : IRAS annonce l’indisponibilité de myTax Portal (Stamp Duty Login) du 22 décembre 2026 à 00 h 00 au 29 décembre à 08 h 00, heure de Singapour. L’avis reporte au 5 janvier 2027 les échéances de timbrage et de paiement des droits tombant du 22 au 28 décembre inclus. Consultez la FAQ officielle pour les dates limites antérieures propres aux moyens de paiement si vous avez besoin du certificat avant l’interruption.",
+            "IRAS précise aussi que HDB est autorisé à percevoir les droits de timbre pour son compte. Identifiez d’abord qui gère chaque paiement dans votre avis HDB : HDB, votre avocat ou vous. L’avis IRAS ne confirme pas une modification de votre rendez-vous ou des instructions de paiement HDB ; interrogez HDB ou l’avocat sur votre cas avant de vous fier à une autre date.",
+            "Exemple fictif : un foyer a un rendez-vous de remise des clés en décembre et voit le report IRAS. Sa fiche indique paiement concerné, organisme collecteur, échéance prescrite et confirmation manquante. Il conserve l’instruction initiale HDB tout en demandant quel circuit s’applique, au lieu de remplacer toutes les échéances de décembre par le 5 janvier. Conservez tout dossier de timbrage et reçu distinct avec la réponse. Revérifiez l’avis officiel si votre situation change."
+          ],
+          "sources": [
+            {
+              "title": "IRAS : avis et FAQ de décembre",
+              "href": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/other-services/frequently-used-e-stamping-guides"
+            },
+            {
+              "title": "IRAS : acheteurs HDB et perception",
+              "href": "https://www.iras.gov.sg/taxes/property-tax/property-buyers/buying-hdb-flats"
             }
           ]
         },
@@ -374,6 +428,24 @@
           ]
         },
         {
+          "heading": "Den E-Stamping-Hinweis für Dezember 2026 mit dem Zahlungsweg abgleichen",
+          "paragraphs": [
+            "Hinweis geprüft am 4. Dezember 2026: Laut IRAS ist myTax Portal (Stamp Duty Login) vom 22. Dezember 2026 um 00:00 Uhr bis zum 29. Dezember um 08:00 Uhr, jeweils Singapur-Zeit, nicht verfügbar. Der Hinweis verlängert Fristen für Stempelung und Stempelsteuerzahlungen, die auf den 22. bis einschließlich 28. Dezember fallen, bis zum 5. Januar 2027. Lesen Sie die offiziellen FAQ zu früheren Annahmeschlüssen je Zahlungsart, wenn Sie die Bescheinigung vor der Unterbrechung benötigen.",
+            "IRAS erklärt außerdem, dass HDB Stempelsteuer in seinem Auftrag einziehen darf. Klären Sie zunächst anhand Ihrer HDB-Mitteilung, wer jede Zahlung abwickelt: HDB, Ihre anwaltliche Vertretung oder Sie selbst. Der IRAS-Hinweis bestätigt keine Änderung Ihres HDB-Termins oder der Zahlungsanweisungen. Fragen Sie HDB oder die anwaltliche Vertretung zu Ihrem Fall, bevor Sie sich auf ein anderes Datum verlassen.",
+            "Fiktives Beispiel: Ein Haushalt hat im Dezember einen Schlüsseltermin und sieht die IRAS-Verlängerung. Sein Blatt hält Zahlungsposten, einziehende Stelle, angewiesene Fälligkeit und fehlende Bestätigung fest. Er behält die ursprüngliche HDB-Anweisung bei und fragt nach dem geltenden Weg, statt sämtliche Dezemberfristen durch den 5. Januar zu ersetzen. Bewahren Sie einen gesonderten Stempelvorgang und Zahlungsbeleg mit der Antwort auf. Prüfen Sie den offiziellen Hinweis bei geänderten Umständen erneut."
+          ],
+          "sources": [
+            {
+              "title": "IRAS: Dezember-Hinweis und FAQ",
+              "href": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/other-services/frequently-used-e-stamping-guides"
+            },
+            {
+              "title": "IRAS: HDB-Käufer und Steuereinzug",
+              "href": "https://www.iras.gov.sg/taxes/property-tax/property-buyers/buying-hdb-flats"
+            }
+          ]
+        },
+        {
           "heading": "Teilnahme und Vertretung vor einem Ersatz klären",
           "paragraphs": [
             "HDB verlangt bei der Schlüsselübergabe die persönliche Teilnahme der Antragsteller. Laut Leitfaden zur Vertragsunterzeichnung benötigt eine Person, die das Agreement for Lease nicht persönlich unterschreiben oder die Schlüssel nicht selbst abholen kann, eine anwaltlich vorbereitete Power of Attorney (POA). Nehmen Sie nicht an, ein formloser Brief oder eine Regelung von der Wohnungsbuchung genüge.",
@@ -478,6 +550,24 @@
             {
               "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
               "title": "HDB：尾款与财务清单"
+            }
+          ]
+        },
+        {
+          "heading": "按付款渠道核对 2026 年 12 月电子印花服务通知",
+          "paragraphs": [
+            "通知核查于 2026 年 12 月 4 日：IRAS 说明，myTax Portal（Stamp Duty Login）将于新加坡时间 2026 年 12 月 22 日 00:00 至 12 月 29 日 08:00 暂停服务。通知把原定于 12 月 22 至 28 日（含首尾两日）到期的盖印及印花税付款期限，延至 2027 年 1 月 5 日。如需在停用前取得印花证明，应查官方常见问题中各付款方式更早的截止时间。",
+            "IRAS 也说明，HDB 获授权代其收取印花税。先按自己的 HDB 通知，确认每笔款项由 HDB、律师还是自己办理。IRAS 通知不证明你的 HDB 预约或付款指示已改变；依赖其他日期前，应就个案向 HDB 或律师确认。",
+            "虚构例子：一家人已有 12 月领钥匙预约，看到 IRAS 延期通知。私人表格分别记录付款项目、收款方、通知规定的到期日及待确认事项。在询问适用渠道时，保留原 HDB 指示，不把所有 12 月期限改成 1 月 5 日。另行办理盖印的记录及收据，应与答复一同保存。若安排改变，须再次核对官方通知。"
+          ],
+          "sources": [
+            {
+              "title": "IRAS：12 月电子印花通知及常见问题",
+              "href": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/other-services/frequently-used-e-stamping-guides"
+            },
+            {
+              "title": "IRAS：HDB 买家及印花税收取",
+              "href": "https://www.iras.gov.sg/taxes/property-tax/property-buyers/buying-hdb-flats"
             }
           ]
         },
