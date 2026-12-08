@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { JsonLd } from '@/components/JsonLd';
-import { ARTICLE_LANGUAGES, articleLanguages, articlePath, type ArticleBundle, type ArticleLanguage } from '@/data/article-bundles';
+import { ARTICLE_LANGUAGES, articleLanguages, articlePath, type ArticleBundle, type ArticleCopy, type ArticleLanguage } from '@/data/article-bundles';
 import { absoluteUrl } from '@/lib/site';
 
 export const articleUi = {
@@ -15,7 +15,7 @@ export function localizedArticleMetadata(bundle: ArticleBundle, language: Articl
   const copy = bundle.translations[language], path = articlePath(bundle.slug, language);
   return { title: copy.title, description: copy.description, alternates: { canonical: path, languages: { ...articleLanguages(bundle.slug), 'x-default': articlePath(bundle.slug) } }, openGraph: { title: copy.title, description: copy.description, url: path, type: 'article', publishedTime: bundle.publishedDate, modifiedTime: bundle.updatedDate, locale: language.replace('-', '_') } };
 }
-export function LocalizedArticle({ bundle, language }: { bundle: ArticleBundle; language: ArticleLanguage }) {
+export function LocalizedArticle({ bundle, language, relatedProject }: { bundle: ArticleBundle; language: ArticleLanguage; relatedProject?: ArticleCopy['next'][number] }) {
   const c = bundle.translations[language], ui = articleUi[language], path = articlePath(bundle.slug, language);
   const date = (value: string) => new Intl.DateTimeFormat(language, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${value}T00:00:00Z`));
   return <>
@@ -26,7 +26,7 @@ export function LocalizedArticle({ bundle, language }: { bundle: ArticleBundle; 
       <article><header className="content-hero"><h1>{c.title}</h1><p>{c.answer}</p><p className="data-line">{ui.updated} <time dateTime={bundle.updatedDate}>{date(bundle.updatedDate)}</time> · {ui.checked} <time dateTime={bundle.checkedDate}>{date(bundle.checkedDate)}</time></p></header>
         <div className="article-body">{c.sections.map(section => <section key={section.heading}><h2>{section.heading}</h2>{section.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}{section.sources && <p className="data-line">{section.sources.map((source, index) => <span key={source.href}>{index > 0 && ' · '}<a href={source.href} rel="noreferrer">{source.title} ↗</a></span>)}</p>}</section>)}</div>
         <aside className="content-callout"><h2>{c.callout.title}</h2><p>{c.callout.text}</p><Link className="primary-link" href={c.callout.href}>{c.callout.label}</Link></aside>
-        <section className="article-next"><h2>{ui.next}</h2>{c.next.map(next => <Link href={next.href} key={next.href}>{next.title}<span>→</span></Link>)}</section>
+        <section className="article-next"><h2>{ui.next}</h2>{relatedProject && <Link href={relatedProject.href}>{relatedProject.title}<span>→</span></Link>}{c.next.map(next => <Link href={next.href} key={next.href}>{next.title}<span>→</span></Link>)}</section>
       </article>
     </main>
   </>;
