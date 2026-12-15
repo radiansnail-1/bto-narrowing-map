@@ -30,13 +30,13 @@ export default function DiaCalculator() {
     </label>;
   }
   return <div className={styles.layout}>
-    <form className={styles.form} onSubmit={(event) => event.preventDefault()} aria-label="DIA payment assumptions">
+    <form id="dia-inputs" tabIndex={-1} className={styles.form} onSubmit={(event) => event.preventDefault()} aria-label="DIA payment assumptions">
       <fieldset><legend>1. Flat and future loan</legend><div className={styles.fields}>{(['price', 'income', 'years', 'rate'] as const).map(field)}</div></fieldset>
       <fieldset><legend>2. Money available</legend><div className={styles.fields}>{(['cpfAtSigning', 'cpfAtKeys', 'grant', 'cashAtKeys'] as const).map(field)}</div></fieldset>
       <button className={styles.reset} type="button" onClick={() => setValues(initialValues())}>Reset example</button>
     </form>
     <section className={styles.results} aria-labelledby="dia-results" aria-live="polite" aria-atomic="true">
-      <h2 id="dia-results">Your payment picture</h2><p>Illustrative HDB-loan scenario · rounded to the nearest dollar</p>
+      <h2 id="dia-results" tabIndex={-1}>Your payment picture</h2><p>Illustrative HDB-loan scenario · rounded to the nearest dollar</p>
       {!result ? <p className={styles.error}>Check the highlighted inputs to see your estimate.</p> : <>
         <div className={styles.step}><h3>At signing · 2.5% of flat price</h3><strong className={styles.amount}>{money(result.initial)}</strong><dl><div><dt>From your CPF</dt><dd>{money(result.initialCpf)}</dd></div><div><dt>Cash needed</dt><dd>{money(result.initialCash)}</dd></div></dl><p>Gross initial downpayment. Any option-fee credit or refund is not modelled; do not add the option fee twice.</p></div>
         <div className={styles.step}><h3>At keys · CPF and cash still needed</h3><strong className={styles.amount}>{money(result.keyFunding)}</strong><dl><div><dt>From your CPF savings</dt><dd>{money(result.keyCpf)}</dd></div><div><dt>Cash needed</dt><dd>{money(result.keyCashRequired)}</dd></div><div><dt>Separate assumed grant</dt><dd>{money(input.grant)}</dd></div><div><dt>Modelled housing loan</dt><dd>{money(result.loan)}</dd></div></dl>
