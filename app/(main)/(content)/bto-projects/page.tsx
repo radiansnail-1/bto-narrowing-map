@@ -51,6 +51,16 @@ export default function ProjectsPage() {
           <p className="data-line">Snapshot audited {formatDate(DATA_CHECKED_DATE)} · HDB source links on every project page</p>
         </section>
 
+        <section className="content-callout" aria-labelledby="november-launch-records">
+          <h2 id="november-launch-records">November 2026 launch records</h2>
+          <p>These seven projects were launched in November 2026. Applications for that exercise have closed. Open a record to compare its published facts and remaining unknowns; inclusion here does not mean flats are available to apply for today.</p>
+          <nav className="hero-actions" aria-label="November 2026 project records">
+            {btoProjects.filter((project) => project.launchStatus === 'launched' && project.launchExercise === 'November 2026 BTO').map((project) => <Link className="secondary-link" key={project.id} href={`/bto-projects/${project.id}`}>{project.name}</Link>)}
+          </nav>
+          <p><a href="https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise">Read HDB’s 4 November launch announcement</a> · <Link href="/guides/november-2026-bto-hfe-checklist">Check the historical dates and HFE next steps</Link></p>
+          <p className="data-line">Navigation checked 16 December 2026. Each project keeps its own fact-check date; this does not re-audit the full snapshot.</p>
+        </section>
+
         {GROUPS.map((group) => {
           const projects = btoProjects.filter((project) => project.launchStatus === group.key);
           if (projects.length === 0) return null;
