@@ -281,3 +281,16 @@ Baseline 15 December: final GSC Pacific cutoff 12 December, 6–12 December 0 cl
 Hypothesis: direct navigation makes calculator output and limits easier to reach without changing its meaning. Service owns seven-day discovery and 28-day comparable final exact-URL/query reviews after verified release and complete windows plus lag; preserve late reviews. No indexing, traffic or causal gain claimed. Trial work is update, not a new first-published topic; 14 December history has no release and current production is unchanged.
 
 Next: exact-head current lint/unit/build and sequential browser gates, unique link targets and keyboard behavior at 390/1440, existing tool behavior and site contracts; use site_page validation. Only after passing current gates, before_merge and checked merge/candidate/promotion may independent production verification establish delivery. If blocked retain this same PR and opportunity. Next ranked research after this update remains exact official Keat Hong Grange floor plan/current block evidence, followed by Ripples and Edge; no historical snapshot dates advanced.
+
+
+## 16 December 2026 — Directory update, PR 44
+
+https://github.com/radiansnail-1/bto-narrowing-map/pull/44 adds November launch links at https://wheretobto.com/bto-projects, with closed-application and original fact-date limits. No new topic, project facts, ranking or locale changes. HDB November table and December supply announcement checked through full indexed official text; direct extraction is limited. The 15 December rate notice matches the existing illustrative 2.6%; no numeric correction.
+
+All 117 coverage records paginated; current directory and adjacent full answers compared. OTHER PR 5 advertising patch read at unchanged head. Five HFE pages and German Tampines pass live crawl checks. Yesterday's DIA update is complete.
+
+Baseline: final Pacific 8–14 December 0 clicks / 114 impressions versus 1–7 December 0 / 36; directory 45 impressions versus 17. Tiny sample, missing queries unknown. UTC 9–15 December project-wide analytics: 42 pageviews, 25 unattributed, no recognized assistant referrer. Sessions/actions unknown.
+
+Hypothesis: direct dated links improve access to verified project records. Service owns 7-day discovery and 28-day comparable exact-page/query reviews, retaining late observations. Zero new topics verified this week: 14 December no release; PR 43 and PR 44 are updates. Manual PR 33 separate.
+
+Next: exact-head site-page validation, 390/1440 layouts and seven links, fresh overlap/checks, checked release and live proof. Retain PR 44 if blocked. Next research: exact official Keat Hong floor-plan/current block evidence. Preserve source dates and owner history.
