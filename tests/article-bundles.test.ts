@@ -108,9 +108,12 @@ describe('November 2026 launch reconciliation', () => {
       expect(project.launchStatus).toBe('launched');
       expect(project.launchDate).toBe('2026-11-04');
     }
-    expect(projectById.get('nov-2026-bedok-unnamed')!.estimatedWaitingTimeMonths).toBeNull();
-    expect(projectById.get('nov-2026-bedok-unnamed')!.name).toBe('Bayshore Sails');
-    expect(projectById.get('nov-2026-bedok-unnamed')!.name).not.toBe(projectById.get('nov-2026-bayshore-oasis')!.name);
+    const bayshoreSails = projectById.get('nov-2026-bedok-unnamed')!;
+    expect(bayshoreSails.estimatedWaitingTimeMonths).toBe(44);
+    expect(bayshoreSails.name).toBe('Bayshore Sails');
+    expect(bayshoreSails.name).not.toBe(projectById.get('nov-2026-bayshore-oasis')!.name);
+    expect(matchProject(bayshoreSails, answers)).toMatchObject({ waiting: 'miss', budget: 'unknown', commute: 'unknown' });
+    expect(matchProject(bayshoreSails, { ...answers, waitingBand: 'mid' }).waiting).toBe('pass');
   });
   it('keeps an independently specified pre-launch unknown fixture neutral', () => {
     const announced = {
