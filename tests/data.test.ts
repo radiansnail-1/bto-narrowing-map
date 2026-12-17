@@ -3,6 +3,7 @@ import { amenities, amenityById } from '@/data/amenities';
 import { btoProjects } from '@/data/bto-projects';
 import { workHubs } from '@/data/work-hubs';
 import { ONE_KM_SCENE_RADIUS, SCENE_KM_PER_UNIT } from '@/lib/geo';
+import { matchProject } from '@/lib/matching';
 import snapshot from '@/data/official-data-snapshot.json';
 
 describe('official snapshot data integrity', () => {
@@ -68,6 +69,23 @@ describe('official snapshot data integrity', () => {
     expect(btoProjects.find(project => project.id === 'nov-2026-sembawang-unnamed')?.estimatedWaitingTimeMonths).toBe(34);
     expect(btoProjects.find(project => project.id === 'nov-2026-bayshore-oasis')?.estimatedWaitingTimeMonths).toBe(38);
     expect(btoProjects.find(project => project.id === 'nov-2026-tengah-unnamed')?.estimatedWaitingTimeMonths).toBe(38);
+  });
+
+  it('uses the Bayshore Sails launch estimate in the existing waiting filter', () => {
+    const project = btoProjects.find(item => item.id === 'nov-2026-bedok-unnamed');
+    if (!project) throw new Error('Bayshore Sails is missing from the snapshot');
+    expect(project.estimatedWaitingTimeMonths).toBe(44);
+    expect(project.estimatedCompletionDate).toBeNull();
+
+    const answers = {
+      workHubIds: [], maxBudget: null, flatType: null, amenityGroups: [],
+      waitingBand: 'mid' as const, customWorkplace: null,
+    };
+    expect(matchProject(project, answers).waiting).toBe('pass');
+    const boundaryResults = [36, 37, 48, 49, null].map(months =>
+      matchProject({ ...project, estimatedWaitingTimeMonths: months }, answers).waiting,
+    );
+    expect(boundaryResults).toEqual(['miss', 'pass', 'pass', 'miss', 'unknown']);
   });
 
   it('keeps official work hubs and the 1 km scene scale explicit', () => {
