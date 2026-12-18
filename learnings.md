@@ -1,3 +1,7 @@
+## 18 December 2026 — English guide discovery
+
+The planning tools previously offered no direct route to these four handover guides. Verify links in the rendered page outside directory navigation. A crawlable link alone cannot establish indexing.
+
 ## Five-language daily publishing readiness — 28 October 2026
 
 PR #16: https://github.com/radiansnail-1/bto-narrowing-map/pull/16 . The owner requested a working content-driven publisher before 29 October. New articles live in data/article-bundles/<slug>.json with complete en/es/fr/de/zh-Hans copy; the build discovers records and generates five static pages, self-canonicals, reciprocal language links, schema and sitemap entries. Add content records rather than daily template edits. Existing English routes and the /zh product page stay intact.

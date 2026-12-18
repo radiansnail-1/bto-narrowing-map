@@ -1,3 +1,7 @@
+## 18 December 2026 — English guide discovery
+
+Link the DIA results to key collection and insurance guides. Connect the planning tools to utilities and defects checklists. Keep the calculator, eligibility text, housing data and translations unchanged. After release, verify the production routes. Review discovery after seven complete Pacific days and compare the linked pages and queries after 28. No new article or translation is counted.
+
 ## Five-language daily publishing readiness — 28 October 2026
 
 PR #16: https://github.com/radiansnail-1/bto-narrowing-map/pull/16 . The owner requested a working content-driven publisher before 29 October. New articles live in data/article-bundles/<slug>.json with complete en/es/fr/de/zh-Hans copy; the build discovers records and generates five static pages, self-canonicals, reciprocal language links, schema and sitemap entries. Add content records rather than daily template edits. Existing English routes and the /zh product page stay intact.
