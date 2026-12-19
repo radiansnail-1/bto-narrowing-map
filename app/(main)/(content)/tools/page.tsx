@@ -26,6 +26,10 @@ export default function ToolsPage() {
       <p>The funding roadmap lays out assumed savings and payments from booking through key collection, with renovation, reserves and loan repayments. Use your own documents and figures; the projection is not a loan offer or affordability decision.</p>
       <Link className="primary-link" href="/tools/bto-roadmap">Open the BTO funding roadmap</Link>
     </section>
+    <section className="content-section">
+      <h2>Plan the gap between collecting keys and starting renovation</h2>
+      <p>Use your renovation dates to work backwards. <Link href="/guides/bto-utilities-before-renovation">Check when you need water and electricity</Link> and <Link href="/guides/bto-defects-before-renovation">record any defects before work starts</Link>.</p>
+    </section>
     <aside className="content-callout"><h2>Start with location and project facts</h2><p>Compare announced and launched projects, then check each published fact against HDB before making a decision.</p><Link className="secondary-link" href="/bto-projects">Browse the English project directory</Link>{' '}<Link className="secondary-link" href="/">Open the English interactive map</Link></aside>
   </main>;
 }

@@ -1,3 +1,9 @@
+## 18 December 2026 — English guide discovery
+
+The planning tools previously offered no direct route to these four handover guides. Link the DIA results to key collection and insurance guides. Connect the planning tools to utilities and defects checklists. Keep the calculator, eligibility text, housing data and translations unchanged.
+
+Lint, 104 tests and production build passed. Verified four links and two source pages at 390 and 1440 px. After release, verify the production routes. Review discovery after seven complete Pacific days and compare the linked pages and queries after 28. No new article or translation is counted.
+
 # Where To BTO — SEO and news log
 
 ## 19 October 2026 (UTC) — CPF OA reserve decision
