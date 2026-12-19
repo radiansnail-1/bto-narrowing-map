@@ -1182,7 +1182,7 @@
         ]
       },
       "classification": "Plus",
-      "estimatedWaitingTimeMonths": null,
+      "estimatedWaitingTimeMonths": 44,
       "estimatedCompletionDate": null,
       "flatTypes": [
         {
@@ -1202,6 +1202,8 @@
       "coordinates": null,
       "amenityIds": [],
       "sourceUrls": [
+        "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise/Annex-A---Nov-2026-BTO---Final.pdf",
+        "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise",
         "https://www.mynicehome.gov.sg/get-started/hdb-bto-sales-launch/",
         "https://services-homes.hdb.gov.sg/sales/application-rate/bto/202611",
         "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children",
@@ -1209,7 +1211,7 @@
         "https://www.hdb.gov.sg/sales-launch"
       ],
       "checkedDate": "2026-11-05",
-      "publishedNote": "HDB launch material updated 4 Nov 2026, checked 5 Nov: 1,637 flats for sale; Plus project. Bounded by Bayshore Road and Bayshore Drive. Application period 4–11 November 2026, closing 11:59pm Singapore time on 11 November; allocation is by ballot, not first come. This partial check verifies name, classification, flat types and sales supply, not a complete price or location audit. Prices, floor areas, completion dates and any missing per-type counts or map coordinates remain unverified in this record; consult the current HDB Flat Portal. Planned facilities are not operating amenities.",
+      "publishedNote": "HDB launch material updated 4 Nov 2026, checked 5 Nov: 1,637 flats for sale; Plus project. Bounded by Bayshore Road and Bayshore Drive. Application period 4–11 November 2026, closing 11:59pm Singapore time on 11 November; allocation is by ballot, not first come. HDB’s 4 November launch table gives an estimated wait of 44 months, measured from the median month of flat selection to the median projected completion month across the project’s blocks. Waiting time checked 17 December 2026. This estimate does not give a key collection date. Prices, floor areas, completion dates and any missing per-type counts or map coordinates remain unverified in this record; consult the current HDB Flat Portal. Planned facilities are not operating amenities.",
       "approxBtoUnits": 1637
     },
     {

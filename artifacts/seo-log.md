@@ -450,3 +450,15 @@ Baseline: final Pacific 8–14 December 0 clicks / 114 impressions versus 1–7 
 Hypothesis: direct dated links improve access to verified project records. Service owns 7-day discovery and 28-day comparable exact-page/query reviews, retaining late observations. Zero new topics verified this week: 14 December no release; PR 43 and PR 44 are updates. Manual PR 33 separate.
 
 Next: exact-head site-page validation, 390/1440 layouts and seven links, fresh overlap/checks, checked release and live proof. Retain PR 44 if blocked. Next research: exact official Keat Hong floor-plan/current block evidence. Preserve source dates and owner history.
+
+
+## 17 December 2026 — Bayshore Sails waiting-time update, PR 45
+
+https://github.com/radiansnail-1/bto-narrowing-map/pull/45 updates https://wheretobto.com/bto-projects/nov-2026-bedok-unnamed. HDB’s 4 November launch Annex A, Table A(1)(a), lists 44 months and measures it from the median month of flat selection to the median projected block completion month. The figure is a launch estimate. The original November application dates and stable URLs are retained. The waiting-time check is dated separately from the original project check and the full snapshot audit.
+
+Evidence: https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise/Annex-A---Nov-2026-BTO---Final.pdf and https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise. Read the exact project, directory, price and wait guide, and Caldecott record. OTHER PR 5’s full advertising patch has no competing answer. All 117 coverage records were paginated. Three researched updates were saved, preserving the existing queue. Ten HFE and Tampines locale pages passed live crawl checks. The already saved Vercel production project aggregate covering 10 to 16 December UTC returned 40 pageviews, including 22 blank unattributed referrers and zero exact assistant referrals. Tagged sessions and site actions remain unknown.
+
+Final Pacific GSC cutoff 15 December: 9 to 15 December recorded 0 clicks and 109 impressions versus 0 and 38 from 2 to 8 December. Bayshore Sails recorded 4 impressions versus 2, both with 0 clicks. Very small samples. Hypothesis: the sourced estimate makes the current project and directory more useful for waiting-time comparisons. Service-owned 7-day discovery and 28-day comparable exact URL and query checks follow verified release and complete reporting windows. Preserve late observations. Zero first-published topics verified in the 14 to 20 December London week through this selection. The DIA and directory releases updated existing URLs, and the owner’s PR 33 has its own pilot enrollment.
+
+
+17 December PR 45 validation follow-up. The native unit check exposed two fixtures that treated Bayshore Sails as an unknown wait. The November reconciliation assertion now checks the official 44 months and keeps price and commute unknown. The independent matching fixture still needs an explicitly unknown wait case. Preserve that assertion before attempting a release.

@@ -298,3 +298,13 @@ Baseline: final Pacific 8–14 December 0 clicks / 114 impressions versus 1–7 
 Hypothesis: direct dated links improve access to verified project records. Service owns 7-day discovery and 28-day comparable exact-page/query reviews, retaining late observations. Zero new topics verified this week: 14 December no release; PR 43 and PR 44 are updates. Manual PR 33 separate.
 
 Next: exact-head site-page validation, 390/1440 layouts and seven links, fresh overlap/checks, checked release and live proof. Retain PR 44 if blocked. Next research: exact official Keat Hong floor-plan/current block evidence. Preserve source dates and owner history.
+
+
+## 17 December 2026 — Bayshore Sails waiting-time update, PR 45
+
+https://github.com/radiansnail-1/bto-narrowing-map/pull/45 updates https://wheretobto.com/bto-projects/nov-2026-bedok-unnamed. HDB’s 4 November launch Annex A, Table A(1)(a), lists 44 months and measures it from the median month of flat selection to the median projected block completion month. The figure is a launch estimate. The original November application dates and stable URLs are retained. The waiting-time check is dated separately from the original project check and the full snapshot audit.
+
+Verify the project page and directory at 390 and 1440 pixels, the unchanged official source links and crawl metadata, and the 36/37 and 48/49 month boundaries. The record still has no verified completion date or map coordinate. Use the same PR, exact-head site-page checks, a verified Ready release and independent live verification. Next ranked candidate is the passed HFE preparation date on https://wheretobto.com/guides/november-2026-bto-hfe-checklist; review all five versions and the saved discovery evidence before editing.
+
+
+17 December PR 45 validation follow-up. The native unit check exposed two fixtures that treated Bayshore Sails as an unknown wait. The November reconciliation assertion now checks the official 44 months and keeps price and commute unknown. The independent matching fixture still needs an explicitly unknown wait case. Preserve that assertion before attempting a release.
