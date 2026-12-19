@@ -37,7 +37,11 @@ describe('project matching', () => {
     expect(matchProject(hillside, { ...baseAnswers, flatType: '4-room', maxBudget: 558000, waitingBand: 'mid' })).toMatchObject({ budget: 'pass', waiting: 'pass' });
     const unknownPrice = matchProject(btoProjects.find((project) => project.id === 'nov-2026-bedok-unnamed')!, { ...baseAnswers, flatType: '4-room', maxBudget: 900000 });
     expect(unknownPrice.budget).toBe('unknown');
-    const unknownWait = matchProject(btoProjects.find((project) => project.id === 'nov-2026-bedok-unnamed')!, { ...baseAnswers, waitingBand: 'later' });
+    const bayshoreSails = btoProjects.find((project) => project.id === 'nov-2026-bedok-unnamed')!;
+    expect(bayshoreSails.estimatedWaitingTimeMonths).toBe(44);
+    expect(matchProject(bayshoreSails, { ...baseAnswers, waitingBand: 'mid' }).waiting).toBe('pass');
+    expect(matchProject(bayshoreSails, { ...baseAnswers, waitingBand: 'later' }).waiting).toBe('miss');
+    const unknownWait = matchProject({ ...bayshoreSails, estimatedWaitingTimeMonths: null }, { ...baseAnswers, waitingBand: 'later' });
     expect(unknownWait.waiting).toBe('unknown');
   });
 
