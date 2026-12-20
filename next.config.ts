@@ -2,7 +2,13 @@ import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  // Runtime directory discovery must retain the registry in every server package.
+  async redirects() {
+    return ['/guides/:guide', '/bto-projects/tampines-bliss'].map(destination => ({
+      source: '/:language(de|fr|es)' + destination,
+      destination,
+      permanent: true,
+    }));
+  },
   outputFileTracingIncludes: {
     '/*': ['./data/article-bundles/*.json'],
   },

@@ -145,429 +145,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Preparación del HFE",
-      "title": "HFE para el BTO de noviembre de 2026: fechas y cambios del hogar",
-      "description": "Comprueba el periodo de noviembre ya cerrado, la vigencia del HFE y las vías distintas para solicitudes pendientes, cartas aprobadas y solicitudes de vivienda presentadas.",
-      "answer": "El plazo de solicitud BTO de noviembre de 2026 ha terminado. Antes de actuar, identifica si tienes un borrador, una solicitud HFE pendiente, una carta aprobada o una solicitud de vivienda ya presentada. La vía para comunicar un cambio depende de esa etapa. Un resultado preliminar o una solicitud pendiente no equivalen a una carta HFE emitida.",
-      "sections": [
-        {
-          "heading": "Sitúa las fechas de noviembre en su contexto histórico",
-          "paragraphs": [
-            "Publicado originalmente el 18 de octubre de 2026; actualizado y fuentes revisadas el 24 de noviembre de 2026. HDB trasladó el último ejercicio BTO de 2026 de octubre a noviembre. Se celebró del 4 al 11 de noviembre y terminó a las 23:59, hora de Singapur, del día 11. Ya no está abierto a solicitudes.",
-            "El anuncio de HDB del 4 de noviembre confirmó el 25 de septiembre como fecha recomendada para presentar la solicitud HFE y todos los documentos para ese ejercicio. Era una recomendación de preparación, no el cierre de ventas ni una garantía de tramitación. El servicio de nuevas solicitudes HFE estuvo suspendido del 4 al 11 de noviembre y volvió el día 12. La suspensión no afectaba a cartas existentes ni a solicitudes HFE ya presentadas."
-          ],
-          "sources": [
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise"
-            },
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children"
-            }
-          ]
-        },
-        {
-          "heading": "¿Sin carta? Revisa la solicitud completa",
-          "paragraphs": [
-            "HDB indica un plazo de hasta un mes desde la recepción de todos los documentos requeridos; cerca de los ejercicios de venta puede tardar más. Cuenta desde la presentación completa, no desde un borrador o la comprobación preliminar. Al solicitar vivienda se exige una carta válida y emitida.",
-            "Entra en My Flat Dashboard mediante HDB Flat Portal. Comprueba que se presentó el Paso 2, lee las peticiones de documentos y busca una carta emitida. Anota la fecha de presentación, responde a lo pendiente y consulta con HDB las dudas de tu expediente. Para la convocatoria de febrero de 2027, HDB recomendó presentar todos los documentos HFE a más tardar el 15 de diciembre de 2026. Esa fecha recomendada ya pasó. Debes tener una carta HFE válida al solicitar una vivienda."
-          ],
-          "sources": [
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
-            },
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/application/frequently-asked-questions-on-sales-exercises"
-            },
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise"
-            }
-          ]
-        },
-        {
-          "heading": "¿Carta emitida? Comprueba antes de empezar otra vez",
-          "paragraphs": [
-            "Una carta HFE suele tener nueve meses de vigencia desde su emisión. Revisa vencimiento, solicitantes y ocupantes, y la elegibilidad indicada. Si va a vencer, lee las instrucciones de nueva solicitud; la renovación no es automática. Si ya se utilizó para solicitar vivienda, no supongas que su posterior vencimiento obliga por sí solo a empezar otra vez.",
-            "Con el cambio de límites de ingresos de agosto de 2026, quienes ya eran elegibles y tienen una carta válida no deben actuar solo por el nuevo límite. El Anexo B ofrece una nueva solicitud a hogares excluidos por el límite anterior que todavía no han solicitado vivienda. La fecha de la nueva solicitud fija el periodo de evaluación de ingresos. Lee el anexo antes de cancelar una carta utilizable."
-          ],
-          "sources": [
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
-            },
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children/Annex-B.pdf"
-            }
-          ]
-        },
-        {
-          "heading": "Relaciona cada cambio del HFE con su etapa",
-          "paragraphs": [
-            "Antes de presentar el Paso 2, corrige con Back o Return to Step 1 según la pantalla actual. Para modificar una solicitud HFE pendiente, la tabla de HDB indica cancelarla y presentar otra mediante los Pasos 1 y 2. Distingue una corrección de una petición de documentos pendiente.",
-            "Con una carta aprobada y antes de solicitar vivienda, HDB indica que un cambio únicamente de ingresos no exige actuar. En cambio, los cambios enumerados de miembros del hogar, condición de solicitante u ocupante, estado civil, ciudadanía o propiedad privada exigen cancelar y obtener una nueva carta. Después de solicitar vivienda, escribe por MyRequest@HDB con la referencia HFE y el número de registro de ventas. Los datos de contacto tienen su propio servicio electrónico; no todos los cambios son la misma operación."
-          ],
-          "sources": [
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/hdb-flat-portal/HFE/get-help/HFE-letter-application-process"
-            },
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
-            }
-          ]
-        },
-        {
-          "heading": "¿Ya solicitaste vivienda? Aplica las reglas de esa solicitud",
-          "paragraphs": [
-            "Para una solicitud de vivienda presentada, la tabla separada de HDB distingue durante y después del ejercicio. Los datos de contacto o correspondencia se actualizan en My Flat Dashboard. Tras el ejercicio no pueden cambiarse localidad, tipo de vivienda ni planes de prioridad solicitados. La cancelación y nueva solicitud durante el ejercicio no constituyen una vía de edición posterior.",
-            "Después del ejercicio, comunica cambios del hogar o financieros mediante MyRequest@HDB. HDB decide si la compra puede continuar; si deja de cumplirse la elegibilidad, pueden cancelarse la solicitud de vivienda y su carta HFE, con consecuencias según la etapa. No extiendas la regla de ingresos de una carta HFE aprobada a esta fase posterior ni canceles una solicitud de vivienda basándote en esta lista."
-          ],
-          "sources": [
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/application"
-            }
-          ]
-        },
-        {
-          "heading": "Separa las fechas de entrada en vigor",
-          "paragraphs": [
-            "Para familias elegibles que solicitan HFE desde el 24 de agosto de 2026, el límite mensual de ingresos del hogar subió a S$16.000; para solteros elegibles de 35 años o más, a S$8.000. Ese límite no es la cuantía de tu ayuda ni tu préstamo aprobado.",
-            "La oportunidad adicional de sorteo por cada hijo elegible con ciudadanía de Singapur comienza en el ejercicio de febrero de 2027. No se aplica retroactivamente a noviembre de 2026. Revisa las condiciones oficiales para tu hogar."
-          ],
-          "sources": [
-            {
-              "title": "HDB: orientación oficial",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children"
-            }
-          ]
-        },
-        {
-          "heading": "Mantén un plan condicionado y una próxima acción clara",
-          "paragraphs": [
-            "Usa una nota privada con cinco campos: etapa real; qué cambió y cuándo; vía oficial; pregunta enviada; respuesta pendiente. Ejemplo ficticio: tras solicitar vivienda en noviembre, cambian los ingresos de un hogar. Anota la etapa posterior al ejercicio y consulta por MyRequest, sin dar por hecho que no hay que actuar. No guardes identificaciones ni credenciales en notas compartidas.",
-            "Mientras esperas, compara trayectos de trabajo y cuidados, tipo de vivienda, precio publicado y espera estimada. Conserva como desconocido lo no publicado y vuelve a comprobar clasificación, mezcla de viviendas, precios y fechas oficiales en futuros ejercicios. Planifica la financiación con HFE y ahorros confirmados. Ni el mapa independiente ni la calculadora ilustrativa DIA emiten cartas o presentan solicitudes."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Usa las cifras confirmadas de tu hogar",
-        "text": "Esta guía independiente explica decisiones de planificación. Tu carta HFE, los documentos de HDB y las condiciones oficiales aplicables determinan elegibilidad y pagos. Aclara los cambios pendientes con HDB.",
-        "label": "Seguir planificando en el mapa",
-        "href": "/"
-      },
-      "next": [
-        {
-          "title": "Entender un número de cola superior a la oferta",
-          "href": "/guides/bto-queue-number-beyond-flat-supply"
-        },
-        {
-          "title": "Crear una selección condicionada en el mapa",
-          "href": "/"
-        },
-        {
-          "title": "Entender DIA, HFE y el calendario de ayudas",
-          "href": "/guides/dia-hfe-and-housing-grants"
-        },
-        {
-          "title": "Planificar efectivo y CPF por etapa de pago",
-          "href": "/guides/bto-cash-cpf-payment-timeline"
-        },
-        {
-          "title": "Todas las guías BTO",
-          "href": "/guides"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Préparation HFE",
-      "title": "HFE pour le BTO de novembre 2026 : dates et changements du foyer",
-      "description": "Vérifiez la période de novembre désormais close, la validité HFE et les démarches distinctes pour demandes en attente, lettres approuvées et demandes de logement déposées.",
-      "answer": "La période de candidature BTO de novembre 2026 est terminée. Avant d’agir, identifiez votre situation : brouillon, demande HFE en attente, lettre approuvée ou demande de logement déjà déposée. La démarche pour un changement dépend de cette étape. Un résultat préliminaire ou une demande en attente ne remplace pas une lettre HFE délivrée.",
-      "sections": [
-        {
-          "heading": "Replacer les dates de novembre dans leur contexte historique",
-          "paragraphs": [
-            "Publication initiale le 18 octobre 2026 ; mise à jour et sources vérifiées le 24 novembre 2026. HDB a déplacé la dernière session BTO de 2026 d’octobre à novembre. Elle s’est déroulée du 4 au 11 novembre, avec clôture à 23 h 59, heure de Singapour, le 11 novembre. Les candidatures ne sont plus ouvertes.",
-            "L’annonce HDB du 4 novembre a confirmé le 25 septembre comme date recommandée pour remettre demande HFE et pièces complètes pour cette session. C’était un conseil de préparation, pas la clôture des ventes ni une garantie de délai. Le service des nouvelles demandes HFE a été suspendu du 4 au 11 novembre et a repris le 12. Les lettres existantes et demandes HFE déjà déposées n’étaient pas affectées par cette suspension."
-          ],
-          "sources": [
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise"
-            },
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children"
-            }
-          ]
-        },
-        {
-          "heading": "Pas encore de lettre ? Vérifier le dossier complet",
-          "paragraphs": [
-            "HDB indique un délai allant jusqu’à un mois après réception de toutes les pièces requises ; il peut être plus long autour des sessions de vente. Comptez depuis le dossier complet, pas depuis le début d’un brouillon ou le résultat préliminaire. Une lettre valide et délivrée est nécessaire pour demander un logement.",
-            "Accédez à My Flat Dashboard par HDB Flat Portal. Vérifiez le dépôt de l’étape 2, les demandes de pièces et la présence d’une lettre délivrée. Notez la date de dépôt, répondez aux demandes et interrogez HDB sur les points non résolus de votre dossier. Pour la mise en vente de février 2027, HDB avait recommandé de remettre toutes les pièces HFE au plus tard le 15 décembre 2026. Cette date de préparation est passée. Vous devez avoir une lettre HFE valide au moment de déposer votre demande de logement."
-          ],
-          "sources": [
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
-            },
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/application/frequently-asked-questions-on-sales-exercises"
-            },
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise"
-            }
-          ]
-        },
-        {
-          "heading": "Lettre délivrée ? Vérifier avant de recommencer",
-          "paragraphs": [
-            "Une lettre HFE est normalement valable neuf mois à compter de sa délivrance. Vérifiez expiration, demandeurs et occupants, et éligibilité indiquée. Lisez les instructions de nouvelle demande si l’échéance approche ; le renouvellement n’est pas automatique. Si la lettre a déjà servi à demander un logement, son expiration ultérieure ne signifie pas à elle seule qu’il faut recommencer.",
-            "Après le changement des plafonds de revenus d’août 2026, les détenteurs d’une lettre valide déjà éligibles n’ont rien à faire du seul fait du nouveau plafond. L’annexe B prévoit une nouvelle demande pour les foyers exclus par l’ancien plafond qui n’ont pas encore demandé de logement. La nouvelle date de demande détermine la période d’évaluation des revenus. Lisez l’annexe avant d’annuler une lettre utilisable."
-          ],
-          "sources": [
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
-            },
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children/Annex-B.pdf"
-            }
-          ]
-        },
-        {
-          "heading": "Associer chaque changement HFE à son étape",
-          "paragraphs": [
-            "Avant le dépôt de l’étape 2, corrigez via Back ou Return to Step 1 selon l’écran actuel. Pour modifier une demande HFE en attente, le tableau HDB indique de l’annuler puis de refaire les étapes 1 et 2. Distinguez une correction d’une demande de pièces encore ouverte.",
-            "Avec une lettre approuvée avant toute demande de logement, HDB indique qu’un changement de revenus seul n’impose aucune démarche. En revanche, les changements énumérés concernant membres du foyer, statut de demandeur ou d’occupant, situation matrimoniale, citoyenneté ou propriété privée nécessitent annulation et nouvelle lettre. Après une demande de logement, écrivez via MyRequest@HDB avec référence HFE et numéro d’inscription à la vente. Les coordonnées ont leur propre service en ligne ; toutes les mises à jour ne sont pas la même opération."
-          ],
-          "sources": [
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/hdb-flat-portal/HFE/get-help/HFE-letter-application-process"
-            },
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
-            }
-          ]
-        },
-        {
-          "heading": "Déjà candidat à un logement ? Appliquer les règles correspondantes",
-          "paragraphs": [
-            "Pour une demande de logement déposée, le tableau distinct de HDB sépare pendant et après la session. Coordonnées et adresse de correspondance se modifient dans My Flat Dashboard. Ville, type de logement et dispositifs de priorité demandés ne peuvent plus être modifiés après la session. La procédure d’annulation et de nouvelle candidature pendant la session n’est pas une possibilité de modification ultérieure.",
-            "Après la session, signalez les changements du foyer ou financiers via MyRequest@HDB. HDB décide si l’achat peut continuer ; une perte d’éligibilité peut entraîner l’annulation de la demande et de sa lettre HFE, avec des conséquences selon l’étape. N’étendez pas la règle de revenus d’une lettre HFE approuvée à cette étape ultérieure et n’annulez pas une demande de logement sur la seule base de cette liste."
-          ],
-          "sources": [
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/application"
-            }
-          ]
-        },
-        {
-          "heading": "Distinguer les dates d’entrée en vigueur",
-          "paragraphs": [
-            "Pour les familles éligibles demandant HFE à compter du 24 août 2026, le plafond mensuel du foyer est passé à S$16 000 ; pour les célibataires éligibles de 35 ans ou plus, à S$8 000. Un plafond ne définit ni votre aide ni le prêt approuvé.",
-            "La chance supplémentaire au tirage par enfant éligible citoyen de Singapour commence à la session de février 2027. Elle ne s’applique pas rétroactivement à novembre 2026. Vérifiez les conditions officielles de votre foyer."
-          ],
-          "sources": [
-            {
-              "title": "HDB : consignes officielles",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children"
-            }
-          ]
-        },
-        {
-          "heading": "Garder un plan conditionnel et une prochaine action claire",
-          "paragraphs": [
-            "Utilisez une note privée à cinq champs : étape réelle ; changement et date ; voie officielle ; question envoyée ; réponse attendue. Exemple fictif : les revenus d’un foyer changent après sa candidature de novembre. Il note l’étape après-session et interroge HDB via MyRequest au lieu de supposer qu’aucune démarche n’est nécessaire. Gardez pièces d’identité et identifiants hors des notes partagées.",
-            "Pendant l’attente, comparez trajets de travail et d’aide aux proches, type de logement, prix publié et attente estimée. Laissez les données non publiées inconnues, puis revérifiez classification, répartition des logements, prix et dates officiels pour une future session. Financez votre plan avec HFE et épargne confirmés. Ni la carte indépendante ni le calculateur illustratif DIA ne délivrent de lettre ou ne déposent de candidature."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Utiliser les chiffres confirmés du foyer",
-        "text": "Ce guide indépendant explique des décisions de planification. Votre lettre HFE, les documents HDB et les conditions officielles applicables déterminent éligibilité et paiements. Clarifiez les changements non résolus avec HDB.",
-        "label": "Continuer la préparation sur la carte",
-        "href": "/"
-      },
-      "next": [
-        {
-          "title": "Comprendre un rang de file au-delà de l’offre",
-          "href": "/guides/bto-queue-number-beyond-flat-supply"
-        },
-        {
-          "title": "Créer une sélection conditionnelle sur la carte",
-          "href": "/"
-        },
-        {
-          "title": "Comprendre DIA, HFE et le calendrier des aides",
-          "href": "/guides/dia-hfe-and-housing-grants"
-        },
-        {
-          "title": "Planifier liquidités et CPF par étape de paiement",
-          "href": "/guides/bto-cash-cpf-payment-timeline"
-        },
-        {
-          "title": "Tous les guides BTO",
-          "href": "/guides"
-        }
-      ]
-    },
-    "de": {
-      "category": "HFE-Vorbereitung",
-      "title": "HFE für die BTO-Runde November 2026: Termine und Haushaltsänderungen",
-      "description": "Prüfen Sie das geschlossene Novemberfenster, die HFE-Gültigkeit und unterschiedliche Wege für offene Anträge, genehmigte Schreiben und eingereichte Wohnungsanträge.",
-      "answer": "Die BTO-Bewerbungsfrist für November 2026 ist abgelaufen. Klären Sie zuerst Ihren Stand: Entwurf, noch offener HFE-Antrag, genehmigtes Schreiben oder bereits eingereichter Wohnungsantrag. Der richtige Weg für Änderungen hängt von dieser Phase ab. Ein vorläufiges Ergebnis oder offener Antrag ersetzt kein ausgestelltes HFE-Schreiben.",
-      "sections": [
-        {
-          "heading": "Die Novembertermine historisch einordnen",
-          "paragraphs": [
-            "Ursprünglich am 18. Oktober 2026 veröffentlicht; am 24. November 2026 aktualisiert und Quellen geprüft. HDB verschob die letzte BTO-Verkaufsrunde 2026 von Oktober auf November. Sie lief vom 4. bis 11. November und endete am 11. November um 23:59 Uhr Singapur-Zeit. Bewerbungen sind nicht mehr möglich.",
-            "HDB bestätigte in der Mitteilung vom 4. November den 25. September als empfohlenen Termin für HFE-Antrag und sämtliche Unterlagen für diese Runde. Das war Vorbereitungshinweis, weder Verkaufsfrist noch Bearbeitungsgarantie. Der Dienst für neue HFE-Anträge war vom 4. bis 11. November ausgesetzt und wurde am 12. November wieder aufgenommen. Bestehende Schreiben und bereits eingereichte HFE-Anträge waren von dieser Aussetzung nicht betroffen."
-          ],
-          "sources": [
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise"
-            },
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children"
-            }
-          ]
-        },
-        {
-          "heading": "Noch kein Schreiben? Den vollständigen Antrag prüfen",
-          "paragraphs": [
-            "HDB nennt bis zu einen Monat ab Eingang aller erforderlichen Unterlagen; rund um Verkaufsrunden kann es länger dauern. Rechnen Sie ab vollständiger Einreichung, nicht ab Beginn eines Entwurfs oder vorläufiger Prüfung. Beim Wohnungsantrag wird ein gültiges ausgestelltes Schreiben benötigt.",
-            "Öffnen Sie My Flat Dashboard über das HDB Flat Portal. Prüfen Sie, ob Schritt 2 eingereicht wurde, welche Unterlagen verlangt werden und ob ein Schreiben ausgestellt wurde. Notieren Sie die Einreichung, beantworten Sie offene Anforderungen und klären Sie Fallfragen mit HDB. Für die Verkaufsrunde im Februar 2027 hatte HDB empfohlen, alle HFE-Unterlagen bis zum 15. Dezember 2026 einzureichen. Dieses empfohlene Datum ist verstrichen. Wenn Sie sich für eine Wohnung bewerben, benötigen Sie weiterhin ein gültiges HFE-Schreiben."
-          ],
-          "sources": [
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
-            },
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/application/frequently-asked-questions-on-sales-exercises"
-            },
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise"
-            }
-          ]
-        },
-        {
-          "heading": "Schreiben erhalten? Vor einem Neustart prüfen",
-          "paragraphs": [
-            "Ein HFE-Schreiben gilt normalerweise neun Monate ab Ausstellung. Prüfen Sie Ablaufdatum, genannte Antragsteller und Bewohner sowie die ausgewiesene Berechtigung. Lesen Sie bei bevorstehendem Ablauf die Anweisungen zur erneuten Antragstellung; eine Verlängerung erfolgt nicht automatisch. Wurde das Schreiben bereits für einen Wohnungsantrag verwendet, bedeutet sein späterer Ablauf allein nicht, dass Sie neu beginnen müssen.",
-            "Nach der Änderung der Einkommensgrenzen im August 2026 müssen Inhaber gültiger Schreiben, die schon berechtigt waren, allein wegen der neuen Grenze nichts tun. Anhang B ermöglicht Haushalten, die an der alten Grenze scheiterten und noch keinen Wohnungsantrag gestellt haben, einen neuen Antrag. Dessen Datum bestimmt den Einkommensprüfzeitraum. Lesen Sie den Anhang, bevor Sie ein nutzbares Schreiben stornieren."
-          ],
-          "sources": [
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
-            },
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children/Annex-B.pdf"
-            }
-          ]
-        },
-        {
-          "heading": "HFE-Änderungen der richtigen Phase zuordnen",
-          "paragraphs": [
-            "Vor Einreichung von Schritt 2 korrigieren Sie Angaben je nach Bildschirm über Back oder Return to Step 1. Für Änderungen an einem noch offenen HFE-Antrag nennt die HDB-Phasentabelle Stornierung und erneute Schritte 1 und 2. Unterscheiden Sie eine Korrektur von einer offenen Unterlagenanforderung.",
-            "Bei einem genehmigten Schreiben vor einem Wohnungsantrag verlangt HDB bei einer reinen Einkommensänderung keine Handlung. Die aufgeführten Änderungen an Haushaltsmitgliedern, Antragsteller-/Bewohnerstatus, Familienstand, Staatsbürgerschaft oder privatem Immobilieneigentum erfordern dagegen Stornierung und neues Schreiben. Nach einem Wohnungsantrag schreiben Sie über MyRequest@HDB mit HFE-Referenz und Verkaufsregistrierungsnummer. Kontaktdaten haben einen eigenen Onlinedienst; nicht jede Aktualisierung ist derselbe Vorgang."
-          ],
-          "sources": [
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/hdb-flat-portal/HFE/get-help/HFE-letter-application-process"
-            },
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
-            }
-          ]
-        },
-        {
-          "heading": "Wohnungsantrag schon gestellt? Die entsprechenden Regeln nutzen",
-          "paragraphs": [
-            "Für eingereichte Wohnungsanträge unterscheidet HDB in einer separaten Tabelle zwischen während und nach der Verkaufsrunde. Kontakt- und Korrespondenzangaben lassen sich in My Flat Dashboard ändern. Ort, Wohnungstyp und beantragte Vorrangprogramme sind nach der Runde nicht mehr änderbar. Stornierung und Neuantrag während der Runde sind kein nachträglicher Bearbeitungsweg.",
-            "Melden Sie nach der Runde Haushalts- oder finanzielle Änderungen über MyRequest@HDB. HDB entscheidet, ob der Kauf fortgesetzt werden kann; bei fehlender Berechtigung können Wohnungsantrag und zugehöriges HFE-Schreiben mit phasenabhängigen Folgen storniert werden. Übertragen Sie die reine Einkommensregel für ein genehmigtes HFE-Schreiben nicht pauschal auf diese spätere Phase und stornieren Sie keinen Wohnungsantrag allein aufgrund dieser Checkliste."
-          ],
-          "sources": [
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/application"
-            }
-          ]
-        },
-        {
-          "heading": "Die verschiedenen Geltungsdaten auseinanderhalten",
-          "paragraphs": [
-            "Für berechtigte Familien mit HFE-Antrag ab dem 24. August 2026 stieg die monatliche Haushaltseinkommensgrenze auf S$16.000; für berechtigte Alleinstehende ab 35 Jahren auf S$8.000. Diese Grenze ist weder Ihr Zuschussbetrag noch Ihr genehmigter Kredit.",
-            "Die zusätzliche Loschance je berechtigtem Kind mit singapurischer Staatsbürgerschaft beginnt mit der Verkaufsrunde Februar 2027. Sie gilt nicht rückwirkend für November 2026. Prüfen Sie die amtlichen Bedingungen für Ihren Haushalt."
-          ],
-          "sources": [
-            {
-              "title": "HDB: amtliche Hinweise",
-              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children"
-            }
-          ]
-        },
-        {
-          "heading": "Bedingt planen und den nächsten Schritt festhalten",
-          "paragraphs": [
-            "Führen Sie eine private Notiz mit fünf Feldern: tatsächliche Phase; Änderung und Datum; amtlicher Weg; gesendete Frage; ausstehende Antwort. Fiktives Beispiel: Nach einem November-Wohnungsantrag ändert sich das Haushaltseinkommen. Der Haushalt notiert die Phase nach der Runde und fragt HDB über MyRequest, statt anzunehmen, dass nichts nötig ist. Bewahren Sie Ausweisdokumente und Zugangsdaten nicht in geteilten Notizen auf.",
-            "Vergleichen Sie während der Wartezeit Arbeits- und Betreuungstrips, Wohnungstyp, veröffentlichten Preis und geschätzte Wartezeit. Nicht veröffentlichte Fakten bleiben unbekannt; prüfen Sie für eine spätere Runde amtliche Klassifizierung, Wohnungsmix, Preise und Termine erneut. Nutzen Sie bestätigte HFE- und Sparbeträge für die Finanzierung. Die unabhängige Karte und der illustrative DIA-Rechner stellen weder Schreiben aus noch reichen sie Anträge ein."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Mit bestätigten Haushaltswerten arbeiten",
-        "text": "Dieser unabhängige Leitfaden erläutert Planungsentscheidungen. Ihr HFE-Schreiben, HDB-Unterlagen und geltende amtliche Bedingungen bestimmen Berechtigung und Zahlungen. Klären Sie offene Änderungen mit HDB.",
-        "label": "Auf der Karte weiterplanen",
-        "href": "/"
-      },
-      "next": [
-        {
-          "title": "Eine Wartelistennummer oberhalb des Angebots verstehen",
-          "href": "/guides/bto-queue-number-beyond-flat-supply"
-        },
-        {
-          "title": "Eine bedingte Auswahlliste auf der Karte erstellen",
-          "href": "/"
-        },
-        {
-          "title": "DIA, HFE und den Zuschusszeitplan verstehen",
-          "href": "/guides/dia-hfe-and-housing-grants"
-        },
-        {
-          "title": "Bargeld und CPF nach Zahlungsmeilensteinen planen",
-          "href": "/guides/bto-cash-cpf-payment-timeline"
-        },
-        {
-          "title": "Alle BTO-Ratgeber",
-          "href": "/guides"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "HFE 准备",
       "title": "2026 年 11 月 BTO 的 HFE 清单：日期与家庭情况变更",
@@ -705,6 +282,288 @@
         },
         {
           "title": "全部 BTO 指南",
+          "href": "/guides"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Persediaan HFE",
+      "title": "Senarai semak HFE BTO November 2026 untuk tarikh dan perubahan keluarga",
+      "description": "Semak tempoh November yang sudah tamat, kesahan HFE serta cara mengubah permohonan tertunggak, surat diluluskan atau permohonan flat.",
+      "answer": "Permohonan BTO November 2026 sudah ditutup. Semak sama ada anda mempunyai draf, permohonan HFE tertunggak, surat diluluskan atau permohonan flat yang sudah dihantar. Cara membuat perubahan bergantung pada peringkat itu. Keputusan awal atau permohonan tertunggak tidak menggantikan surat HFE yang dikeluarkan.",
+      "sections": [
+        {
+          "heading": "Tarikh jualan November yang lalu",
+          "paragraphs": [
+            "Diterbitkan pada 18 Oktober 2026, dikemas kini dan sumber disemak pada 24 November 2026. HDB memindahkan jualan BTO terakhir 2026 dari Oktober ke November. Jualan berlangsung pada 4 hingga 11 November dan ditutup pada 11 November pukul 11:59 malam waktu Singapura.",
+            "Pada 4 November HDB mengulangi saranan menghantar HFE lengkap sebelum atau pada 25 September. Tarikh persediaan ini bukan tarikh tutup jualan atau jaminan pemprosesan. Khidmat HFE baharu digantung 4–11 November dan disambung pada 12 November. Surat sedia ada dan permohonan yang sudah dihantar tidak terjejas."
+          ],
+          "sources": [
+            {
+              "title": "Panduan rasmi HDB",
+              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise"
+            },
+            {
+              "title": "Pengumuman rasmi HDB",
+              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children"
+            }
+          ]
+        },
+        {
+          "heading": "Belum menerima surat?",
+          "paragraphs": [
+            "HDB menyatakan pemprosesan sehingga sebulan selepas semua dokumen diterima, mungkin lebih lama menjelang jualan. Kira dari penyerahan lengkap, bukan draf atau semakan awal. Surat sah diperlukan ketika memohon flat.",
+            "Buka My Flat Dashboard melalui HDB Flat Portal. Semak penyerahan Step 2, permintaan dokumen dan surat. Catat tarikh, jawab permintaan dan tanya HDB jika perlu. Bagi jualan Februari 2027, tarikh saranan HDB untuk menghantar semua dokumen HFE ialah 15 Disember 2026. Tarikh itu sudah berlalu. Surat HFE sah masih diperlukan ketika memohon flat."
+          ],
+          "sources": [
+            {
+              "title": "Panduan rasmi HDB",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
+            },
+            {
+              "title": "Maklumat HDB",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/application/frequently-asked-questions-on-sales-exercises"
+            },
+            {
+              "title": "Pengumuman HDB",
+              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise"
+            }
+          ]
+        },
+        {
+          "heading": "Sudah ada surat? Semak dahulu",
+          "paragraphs": [
+            "Surat HFE biasanya sah sembilan bulan dari tarikh dikeluarkan. Semak tarikh luput, pemohon, penghuni dan kelayakan. Baca arahan memohon semula kerana tiada pembaharuan automatik. Jika sudah digunakan untuk memohon flat, luput kemudian tidak semestinya memerlukan permohonan baharu.",
+            "Perubahan siling pendapatan Ogos 2026 sahaja tidak memerlukan tindakan bagi pemegang surat sah yang sudah layak. Lampiran B menawarkan permohonan baharu kepada yang melebihi had lama dan belum memohon flat. Tarikh baharu menentukan tempoh penilaian pendapatan. Baca lampiran sebelum membatalkan surat."
+          ],
+          "sources": [
+            {
+              "title": "Panduan rasmi HDB",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
+            },
+            {
+              "title": "Lampiran HDB",
+              "href": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children/Annex-B.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "Perubahan mengikut peringkat HFE",
+          "paragraphs": [
+            "Sebelum menghantar Step 2, gunakan Back atau Return to Step 1 mengikut skrin. Untuk mengubah permohonan HFE yang sedang diproses, HDB meminta pembatalan dan permohonan baharu melalui Steps 1 dan 2. Bezakan pembetulan daripada permintaan dokumen tambahan.",
+            "Selepas kelulusan tetapi sebelum memohon flat, perubahan pendapatan sahaja tidak memerlukan tindakan. Perubahan tersenarai pada ahli keluarga, status pemohon atau penghuni, perkahwinan, kewarganegaraan atau pemilikan hartanah persendirian memerlukan pembatalan dan surat baharu. Selepas memohon flat, tulis melalui MyRequest@HDB dengan rujukan HFE dan nombor pendaftaran jualan. Gunakan e-Service berasingan bagi butiran hubungan."
+          ],
+          "sources": [
+            {
+              "title": "Panduan rasmi HDB",
+              "href": "https://www.hdb.gov.sg/hdb-flat-portal/HFE/get-help/HFE-letter-application-process"
+            },
+            {
+              "title": "Arahan perubahan HDB",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
+            }
+          ]
+        },
+        {
+          "heading": "Selepas memohon flat",
+          "paragraphs": [
+            "HDB membezakan semasa dan selepas jualan. Ubah butiran hubungan atau surat-menyurat dalam My Flat Dashboard. Selepas jualan, bandar, jenis flat dan skim keutamaan diminta tidak boleh diubah. Cara batal dan mohon semula semasa jualan tidak terpakai selepasnya.",
+            "Selepas jualan, laporkan perubahan keluarga atau kewangan melalui MyRequest@HDB. HDB memutuskan sama ada pembelian boleh diteruskan. Hilang kelayakan boleh membatalkan permohonan dan HFE dengan kesan mengikut peringkat. Jangan guna aturan pendapatan terdahulu atau batalkan permohonan berdasarkan senarai ini sahaja."
+          ],
+          "sources": [
+            {
+              "title": "Panduan rasmi HDB",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/application"
+            }
+          ]
+        },
+        {
+          "heading": "Tarikh kuat kuasa berbeza",
+          "paragraphs": [
+            "Mulai 24 Ogos 2026, siling pendapatan bulanan isi rumah untuk permohonan HFE meningkat kepada S$16,000 bagi keluarga layak dan S$8,000 bagi bujang layak berumur sekurang-kurangnya 35 tahun. Angka ini bukan jumlah geran atau pinjaman diluluskan.",
+            "Peluang undian tambahan bagi setiap anak warganegara Singapura yang layak bermula dengan jualan Februari 2027. Ia tidak terpakai untuk November 2026. Semak syarat keluarga anda."
+          ],
+          "sources": [
+            {
+              "title": "Panduan rasmi HDB",
+              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children"
+            }
+          ]
+        },
+        {
+          "heading": "Rancang langkah seterusnya",
+          "paragraphs": [
+            "Catat secara sulit peringkat, perubahan dan tarikh, saluran rasmi, soalan dan jawapan tertunggak. Contohnya, jika pendapatan berubah selepas permohonan November, sebut peringkat selepas jualan dan tanya HDB melalui MyRequest. Jangan kongsi dokumen atau maklumat log masuk.",
+            "Sementara menunggu, bandingkan perjalanan kerja dan penjagaan, jenis flat, harga dan anggaran menunggu. Biarkan maklumat belum diterbitkan sebagai tidak diketahui. Semak semula klasifikasi, jenis, harga dan tarikh bagi jualan akan datang. Gunakan angka HFE dan simpanan sebenar. Peta bebas dan kalkulator DIA tidak mengeluarkan surat atau menghantar permohonan."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Gunakan angka disahkan",
+        "text": "Rujuk surat HFE, dokumen dan syarat rasmi HDB untuk kelayakan dan bayaran. Sahkan persoalan dengan HDB. Panduan ini bebas.",
+        "label": "Teruskan dengan peta",
+        "href": "/"
+      },
+      "next": [
+        {
+          "title": "Nombor giliran melebihi bekalan",
+          "href": "/guides/bto-queue-number-beyond-flat-supply"
+        },
+        {
+          "title": "Bina senarai pendek bersyarat",
+          "href": "/"
+        },
+        {
+          "title": "Masa DIA, HFE dan geran",
+          "href": "/guides/dia-hfe-and-housing-grants"
+        },
+        {
+          "title": "Jadual tunai dan CPF",
+          "href": "/guides/bto-cash-cpf-payment-timeline"
+        },
+        {
+          "title": "Semua panduan BTO",
+          "href": "/guides"
+        }
+      ]
+    },
+    "ta": {
+      "category": "HFE ஆயத்தம்",
+      "title": "நவம்பர் 2026 BTO விண்ணப்பம், HFE தேதிகள், குடும்ப மாற்றங்கள்",
+      "description": "நவம்பர் காலக்கெடு, HFE செல்லுபடி, நிலுவை, ஒப்புதல், வீட்டுக்கு விண்ணப்பித்த பிறகு மாற்றம் செய்வது பற்றி அறியுங்கள்.",
+      "answer": "நவம்பர் 2026 BTO விண்ணப்பம் முடிந்தது. வரைவு, நிலுவையிலுள்ள HFE விண்ணப்பம், ஒப்புதல் கடிதம், சமர்ப்பித்த வீட்டு விண்ணப்பம் ஆகியவற்றில் எந்த நிலையில் உள்ளீர்கள் எனப் பாருங்கள். அதன்படி மாற்ற வழி மாறும். தொடக்க முடிவோ நிலுவை விண்ணப்பமோ HFE கடிதமாகாது.",
+      "sections": [
+        {
+          "heading": "கடந்த நவம்பர் விற்பனை",
+          "paragraphs": [
+            "18 அக்டோபர் 2026 அன்று வெளியானது. 24 நவம்பர் 2026 அன்று புதுப்பித்து ஆதாரங்கள் சரிபார்க்கப்பட்டன. 2026 இறுதி BTO விற்பனையை HDB அக்டோபரிலிருந்து நவம்பருக்கு மாற்றியது. நவம்பர் 4 முதல் 11 வரை நடந்த விற்பனை சிங்கப்பூர் நேரம் நவம்பர் 11 இரவு 11:59 மணிக்கு முடிந்தது.",
+            "செப்டம்பர் 25-க்குள் முழு HFE ஆவணங்களையும் அனுப்பும் பரிந்துரையை நவம்பர் 4 அன்று HDB மீண்டும் தெரிவித்தது. அது ஆயத்த நாள் மட்டுமே. விற்பனைக் கெடுவோ செயலாக்க உறுதியோ அல்ல. நவம்பர் 4–11 இடைநிறுத்திய புதிய HFE சேவை 12 அன்று மீண்டது. பழைய கடிதங்களும் அனுப்பிய விண்ணப்பங்களும் பாதிக்கப்படவில்லை."
+          ],
+          "sources": [
+            {
+              "title": "HDB வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise"
+            },
+            {
+              "title": "HDB அறிவிப்பு",
+              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children"
+            }
+          ]
+        },
+        {
+          "heading": "கடிதம் வரவில்லையா?",
+          "paragraphs": [
+            "அனைத்து ஆவணங்களும் கிடைத்தபின் ஒரு மாதம் வரை ஆகலாம். விற்பனை நெருங்கும்போது மேலும் தாமதமாகலாம். வரைவிலிருந்து கணக்கிடாதீர்கள். வீட்டுக்கு விண்ணப்பிக்கும்போது செல்லுபடியாகும் கடிதம் தேவை.",
+            "HDB Flat Portal வழியாக My Flat Dashboard திறந்து Step 2 அனுப்பப்பட்டதா, ஆவணக் கோரிக்கை அல்லது கடிதம் உள்ளதா எனப் பாருங்கள். தேதியைக் குறித்துப் பதிலளித்து சந்தேகத்தை HDB-யிடம் கேளுங்கள். பிப்ரவரி 2027 விற்பனைக்கு HFE ஆவணங்களை அனுப்ப HDB பரிந்துரைத்த 15 டிசம்பர் 2026 கடந்துவிட்டது. வீட்டுக்கு விண்ணப்பிக்கும்போது செல்லுபடியாகும் HFE கடிதம் இன்னும் தேவை."
+          ],
+          "sources": [
+            {
+              "title": "HDB வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
+            },
+            {
+              "title": "HDB தகவல்",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/application/frequently-asked-questions-on-sales-exercises"
+            },
+            {
+              "title": "HDB அறிவிப்பு",
+              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise"
+            }
+          ]
+        },
+        {
+          "heading": "கடிதம் இருந்தால் முதலில் பாருங்கள்",
+          "paragraphs": [
+            "HFE கடிதம் பொதுவாக வழங்கிய நாளிலிருந்து ஒன்பது மாதங்கள் செல்லும். முடிவு, விண்ணப்பதாரர், குடியிருப்போர், தகுதி பாருங்கள். தானாகப் புதுப்பிக்காது. மீண்டும் விண்ணப்பிக்கும் வழிமுறைகளைப் படியுங்கள். வீட்டுக்கு விண்ணப்பித்தபின் காலாவதியானால் உடனே மீண்டும் தொடங்க வேண்டும் என எண்ணாதீர்கள்.",
+            "ஆகஸ்ட் 2026 வருமான வரம்பு மாற்றத்தால் மட்டும் ஏற்கெனவே தகுதியும் செல்லும் கடிதமும் உள்ளவர் எதுவும் செய்யத் தேவையில்லை. பழைய வரம்பால் தகுதியிழந்து வீட்டுக்கு இன்னும் விண்ணப்பிக்காதவர் மீண்டும் விண்ணப்பிக்கலாம் என இணைப்பு B கூறுகிறது. புதிய தேதியே மதிப்பீட்டுக் காலத்தை நிர்ணயிக்கும். ரத்து செய்யுமுன் இணைப்பைப் படியுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
+            },
+            {
+              "title": "HDB இணைப்பு",
+              "href": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children/Annex-B.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "HFE நிலைப்படி மாற்றங்கள்",
+          "paragraphs": [
+            "Step 2 அனுப்புமுன் திரையில் Back அல்லது Return to Step 1 மூலம் திருத்துங்கள். நிலுவை HFE விண்ணப்பத்தை மாற்ற HDB படி ரத்து செய்து படிகள் 1, 2 மூலம் புதிதாக விண்ணப்பிக்கவும். கூடுதல் ஆவணக் கோரிக்கை வேறு.",
+            "ஒப்புதலுக்குப் பின் வீட்டுக்கு விண்ணப்பிக்குமுன் வருமானம் மட்டும் மாறினால் நடவடிக்கை தேவையில்லை. குடும்ப உறுப்பினர், விண்ணப்பதாரர் அல்லது குடியிருப்போர் நிலை, திருமணம், குடியுரிமை, தனியார் சொத்துரிமை தொடர்பான பட்டியலிட்ட மாற்றங்களுக்கு ரத்து செய்து புதிய கடிதம் பெற வேண்டும். வீட்டுக்கு விண்ணப்பித்த பிறகு HFE எண், விற்பனைப் பதிவு எண்ணுடன் MyRequest@HDB வழியாக எழுதுங்கள். தொடர்பு விவரங்களுக்குத் தனி மின்னணுச் சேவை உண்டு."
+          ],
+          "sources": [
+            {
+              "title": "HDB வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/hdb-flat-portal/HFE/get-help/HFE-letter-application-process"
+            },
+            {
+              "title": "HDB மாற்ற வழிமுறைகள்",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/application-for-an-hdb-flat-eligibility-hfe-letter"
+            }
+          ]
+        },
+        {
+          "heading": "வீட்டுக்கு விண்ணப்பித்த பிறகு",
+          "paragraphs": [
+            "விற்பனையின்போதும் பிறகும் விதிகள் வேறு. தொடர்பு, அஞ்சல் விவரங்களை My Flat Dashboard-ல் மாற்றலாம். விற்பனை முடிந்தால் நகரம், வீட்டு வகை, முன்னுரிமைத் திட்டத்தை மாற்ற முடியாது. விற்பனையின்போது ரத்து செய்து மீண்டும் விண்ணப்பிக்கும் முறையும் பொருந்தாது.",
+            "விற்பனைக்குப் பின் குடும்பம் அல்லது நிதி மாறினால் MyRequest@HDB மூலம் தெரிவியுங்கள். தொடரலாமா என HDB தீர்மானிக்கும். தகுதி இழந்தால் விண்ணப்பமும் கடிதமும் ரத்தாகலாம். விளைவு நிலையைப் பொறுத்தது. முந்தைய வருமான விதியைப் பயன்படுத்தவோ இந்தப் பட்டியலை மட்டும் வைத்து ரத்து செய்யவோ வேண்டாம்."
+          ],
+          "sources": [
+            {
+              "title": "HDB வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/application"
+            }
+          ]
+        },
+        {
+          "heading": "விதிகள் தொடங்கும் தேதிகள்",
+          "paragraphs": [
+            "24 ஆகஸ்ட் 2026 முதல் HFE விண்ணப்பங்களுக்கான மாதக் குடும்ப வருமான உச்சம் தகுதியுள்ள குடும்பத்துக்கு S$16,000 ஆகவும் 35 வயதும் அதற்கு மேலும் உள்ள தகுதியான தனிநபருக்கு S$8,000 ஆகவும் உயர்ந்தது. இது மானியமோ கடன் தொகையோ அல்ல.",
+            "தகுதிபெறும் ஒவ்வொரு சிங்கப்பூர்க் குடிமகன் குழந்தைக்குமான கூடுதல் குலுக்கல் வாய்ப்பு பிப்ரவரி 2027 விற்பனையில் தொடங்கும். நவம்பர் 2026-க்குப் பொருந்தாது. குடும்ப விதிகளைப் பாருங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children"
+            }
+          ]
+        },
+        {
+          "heading": "அடுத்த நடவடிக்கை",
+          "paragraphs": [
+            "நிலை, மாற்றமும் தேதியும், அதிகாரபூர்வ வழி, கேள்வி, எதிர்பார்க்கும் பதில் எனத் தனியே எழுதுங்கள். நவம்பர் விண்ணப்பத்திற்குப் பின் வருமானம் மாறினால் விற்பனை முடிந்ததைக் குறிப்பிட்டு MyRequest வழியாகக் கேளுங்கள். ஆவணங்களையும் உள்நுழைவு விவரங்களையும் பகிராதீர்கள்.",
+            "வேலை, பராமரிப்புப் பயணங்கள், வீட்டு வகை, விலை, காத்திருப்பை ஒப்பிடுங்கள். வெளியிடாததை ஊகிக்காமல் அடுத்த விற்பனைக்கு வகைப்பாடு, வகைகள், விலை, தேதி மீண்டும் பாருங்கள். உறுதியான HFE, சேமிப்புத் தொகையைப் பயன்படுத்துங்கள். வரைபடமும் DIA கணிப்பானும் கடிதம் வழங்கவோ விண்ணப்பிக்கவோ முடியாது."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "உறுதியான தொகைகள்",
+        "text": "தகுதி, கட்டணங்களுக்கு HFE கடிதம், HDB ஆவணங்கள், அதிகாரபூர்வ விதிகளைப் பாருங்கள். சந்தேகங்களை HDB-யிடம் கேளுங்கள். இது சுயாதீன வழிகாட்டி.",
+        "label": "வரைபடத்தில் திட்டமிடுங்கள்",
+        "href": "/"
+      },
+      "next": [
+        {
+          "title": "இருப்பை மீறும் வரிசை எண்",
+          "href": "/guides/bto-queue-number-beyond-flat-supply"
+        },
+        {
+          "title": "நிபந்தனைப் பட்டியல்",
+          "href": "/"
+        },
+        {
+          "title": "DIA, HFE, மானிய நேரம்",
+          "href": "/guides/dia-hfe-and-housing-grants"
+        },
+        {
+          "title": "ரொக்கம், CPF அட்டவணை",
+          "href": "/guides/bto-cash-cpf-payment-timeline"
+        },
+        {
+          "title": "அனைத்து BTO வழிகாட்டிகள்",
           "href": "/guides"
         }
       ]

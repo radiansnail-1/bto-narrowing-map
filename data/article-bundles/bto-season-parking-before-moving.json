@@ -82,240 +82,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Mudanza",
-      "title": "Aparcamiento de temporada para tu BTO: qué comprobar antes de comprar",
-      "description": "Comprueba el grupo de aparcamientos, disponibilidad, hogar, vehículo, periodo y confirmación oficial antes de depender del abono.",
-      "answer": "Usa el servicio oficial de HDB para comprobar el aparcamiento correcto y la disponibilidad actual. Confirma la categoría del hogar y vehículo, si corresponde una compra nueva o renovación y el periodo válido. Recoger las llaves no concede por sí solo derechos de aparcamiento; ni la cercanía ni una pantalla de solicitud confirman una compra completada.",
-      "sections": [
-        {
-          "heading": "Identifica el aparcamiento que necesitas",
-          "paragraphs": [
-            "Empieza por el bloque residencial y el lugar donde quieres aparcar. Anota el número o grupo que muestra HDB, tipo de vehículo, mes necesario y fecha de consulta. Usa la consulta oficial de disponibilidad; ver plazas vacías durante una visita no demuestra oferta. Puede cambiar: deja abierto un resultado sin aclarar y consulta a HDB el procedimiento correcto."
-          ],
-          "sources": [
-            {
-              "title": "HDB: guía de aparcamiento",
-              "href": "https://www.hdb.gov.sg/parking/applying-for-season-parking/apply-for-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Comprueba la categoría del hogar y vehículo",
-          "paragraphs": [
-            "HDB prioriza la asignación porque sus aparcamientos sirven principalmente a residentes. Distingue el primer coche del hogar de los posteriores y de los coches de no residentes. Confirma con HDB la categoría, relación con la persona propietaria del vehículo y documentos exigidos. Poseer un BTO no resuelve todas las condiciones ni garantiza disponibilidad. Usa la tarifa realmente indicada, no el recibo de otra familia."
-          ],
-          "sources": [
-            {
-              "title": "HDB: guía de aparcamiento",
-              "href": "https://www.hdb.gov.sg/parking/applying-for-season-parking/apply-for-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Elige el trámite y periodo correctos",
-          "paragraphs": [
-            "Comprueba si ya tienes un abono para el mismo vehículo y grupo de aparcamientos. La ayuda de HDB indica que, si la última compra fue en los tres meses anteriores y no hubo terminación, corresponde renovar en lugar de solicitar uno nuevo. Para trasladar un abono existente, consulta la guía específica de transferencia. No supongas que una solicitud nueva sirve para cambiar un registro existente."
-          ],
-          "sources": [
-            {
-              "title": "HDB: ayuda",
-              "href": "https://www.hdb.gov.sg/apply-for-new-season-parking/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Lee las fechas y límites de cancelación",
-          "paragraphs": [
-            "El abono se vende por meses naturales para uso prolongado. HDB distingue la primera compra del mes actual a tarifa completa de una compra más larga con el mes actual prorrateado y meses siguientes. El periodo inicial tiene restricciones de terminación y reembolso. Lee las condiciones vigentes y fechas mostradas antes de pagar, especialmente si puede cambiar la reforma o mudanza; no presupongas que devolverán los días sin usar."
-          ],
-          "sources": [
-            {
-              "title": "HDB: condiciones",
-              "href": "https://www.hdb.gov.sg/apply-for-new-season-parking/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Separa confirmaciones y preguntas pendientes",
-          "paragraphs": [
-            "Usa una hoja privada: grupo, vehículo, periodo solicitado, resultado oficial, fechas válidas, importe, fecha de consulta y siguiente acción. No compartas credenciales ni documentos de identidad en notas de planificación. Ejemplo ficticio: una familia ha consultado disponibilidad para el mes de mudanza, pero no ha completado la compra. Marca aparcamiento pendiente, no listo. Después, revisa el registro oficial y aclara discrepancias con HDB antes de depender de él. Where To BTO no vende abonos, reserva plazas ni verifica derechos."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Gestiona los suministros por separado",
-        "text": "El registro de aparcamiento no confirma electricidad, agua ni gas.",
-        "label": "Revisar suministros",
-        "href": "/guides/bto-utilities-before-renovation"
-      },
-      "next": [
-        {
-          "title": "Preparar la entrega de llaves",
-          "href": "/guides/bto-key-collection-preparation"
-        },
-        {
-          "title": "Comprobar servicios cercanos",
-          "href": "/guides/checking-amenities-near-a-bto"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Emménagement",
-      "title": "Stationnement de saison pour votre BTO : que vérifier avant l’achat ?",
-      "description": "Vérifiez groupe de parkings, disponibilité, foyer, véhicule, période et confirmation officielle avant de compter sur l’abonnement.",
-      "answer": "Consultez le service officiel HDB pour identifier le bon parking et sa disponibilité actuelle. Confirmez la catégorie du foyer et du véhicule, le choix entre nouvel achat et renouvellement, et la période de validité réelle. Recevoir les clés ne donne pas automatiquement un droit de stationnement ; ni un parking proche ni un écran de demande ne prouvent un achat achevé.",
-      "sections": [
-        {
-          "heading": "Identifier le parking nécessaire",
-          "paragraphs": [
-            "Partez du bloc résidentiel et du lieu où vous souhaitez stationner. Notez le numéro ou groupe affiché par HDB, le type de véhicule, le mois souhaité et la date de vérification. Utilisez la consultation officielle des disponibilités plutôt que les places vides vues sur place. La disponibilité évolue ; laissez toute réponse incertaine ouverte et demandez à HDB le bon parcours."
-          ],
-          "sources": [
-            {
-              "title": "HDB : guide du stationnement",
-              "href": "https://www.hdb.gov.sg/parking/applying-for-season-parking/apply-for-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Vérifier la catégorie du foyer et du véhicule",
-          "paragraphs": [
-            "HDB établit des priorités car ses parkings servent principalement les résidents. Ses indications distinguent la première voiture du foyer des suivantes et des véhicules de non-résidents. Confirmez auprès de HDB la catégorie, le lien avec le propriétaire du véhicule et les justificatifs demandés. Posséder un BTO ne règle pas toutes les conditions et ne garantit aucune disponibilité. Utilisez le tarif réellement proposé, pas le reçu d’un autre foyer."
-          ],
-          "sources": [
-            {
-              "title": "HDB : guide du stationnement",
-              "href": "https://www.hdb.gov.sg/parking/applying-for-season-parking/apply-for-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Choisir le bon traitement et la bonne période",
-          "paragraphs": [
-            "Vérifiez si vous possédez déjà un abonnement pour le même véhicule et groupe de parkings. Selon l’aide HDB, un achat effectué dans les trois mois précédents, sans résiliation, relève du renouvellement plutôt que d’une nouvelle demande. Pour déplacer un abonnement existant, consultez les règles distinctes de transfert. Une nouvelle demande n’est pas nécessairement la bonne façon de modifier un dossier."
-          ],
-          "sources": [
-            {
-              "title": "HDB : aide",
-              "href": "https://www.hdb.gov.sg/apply-for-new-season-parking/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Lire les dates et limites de résiliation",
-          "paragraphs": [
-            "Le stationnement de saison est vendu par mois civil pour un usage durable. HDB distingue un premier achat du mois courant au tarif intégral d’un achat plus long avec mois courant au prorata et mois suivants. La période initiale comporte des restrictions de résiliation et remboursement. Lisez les conditions actuelles et dates affichées avant paiement, surtout si travaux ou emménagement peuvent changer ; ne présumez pas le remboursement des jours inutilisés."
-          ],
-          "sources": [
-            {
-              "title": "HDB : conditions",
-              "href": "https://www.hdb.gov.sg/apply-for-new-season-parking/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Séparer confirmation et questions ouvertes",
-          "paragraphs": [
-            "Tenez une fiche privée : groupe, véhicule, période demandée, résultat officiel, dates valides, montant, date du contrôle et prochaine action. Gardez identifiants et pièces d’identité hors des notes partagées. Exemple fictif : un foyer a vérifié la disponibilité pour le mois d’emménagement, sans terminer l’achat. Notez « en attente », pas « prêt ». Après l’opération, vérifiez le dossier officiel et clarifiez toute différence avec HDB avant de vous y fier. Where To BTO ne vend pas d’abonnements, ne réserve pas de place et ne vérifie pas vos droits."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Suivre les services séparément",
-        "text": "Un dossier de stationnement ne confirme ni électricité, ni eau, ni gaz.",
-        "label": "Préparer les services",
-        "href": "/guides/bto-utilities-before-renovation"
-      },
-      "next": [
-        {
-          "title": "Préparer la remise des clés",
-          "href": "/guides/bto-key-collection-preparation"
-        },
-        {
-          "title": "Vérifier les équipements proches",
-          "href": "/guides/checking-amenities-near-a-bto"
-        }
-      ]
-    },
-    "de": {
-      "category": "Einzug",
-      "title": "Dauerparken für Ihre BTO-Wohnung: Was vor dem Kauf prüfen?",
-      "description": "Prüfen Sie Parkplatzgruppe, Verfügbarkeit, Haushalt, Fahrzeug, Zeitraum und amtliche Bestätigung vor der Nutzung.",
-      "answer": "Prüfen Sie beim offiziellen HDB-Parkdienst den richtigen Parkplatz und die aktuelle Verfügbarkeit. Klären Sie Haushalts- und Fahrzeugkategorie, Neukauf oder Verlängerung und den tatsächlichen Gültigkeitszeitraum. Die Schlüsselübergabe gewährt nicht automatisch Parkrechte; weder ein naher Parkplatz noch eine Antragsmaske bestätigt einen abgeschlossenen Kauf.",
-      "sections": [
-        {
-          "heading": "Den tatsächlich benötigten Parkplatz bestimmen",
-          "paragraphs": [
-            "Beginnen Sie mit Wohnblock und gewünschtem Parkort. Notieren Sie die von HDB angezeigte Parkplatznummer oder Gruppe, Fahrzeugart, benötigten Monat und Prüfdatum. Nutzen Sie die offizielle Verfügbarkeitsabfrage statt leerer Stellplätze bei einem Besuch. Die Verfügbarkeit kann sich ändern; lassen Sie unklare Ergebnisse offen und fragen Sie HDB nach dem passenden Verfahren."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Parkleitfaden",
-              "href": "https://www.hdb.gov.sg/parking/applying-for-season-parking/apply-for-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Haushalts- und Fahrzeugkategorie prüfen",
-          "paragraphs": [
-            "HDB priorisiert die Vergabe, da seine Parkplätze vor allem Bewohnern dienen. Die Hinweise unterscheiden das erste Auto eines Haushalts von weiteren Autos und Fahrzeugen von Nichtbewohnern. Bestätigen Sie Kategorie, Beziehung zum Fahrzeugeigentümer und verlangte Nachweise bei HDB. Eigentum an einer BTO-Wohnung klärt nicht jede Bedingung und garantiert keine Verfügbarkeit. Nutzen Sie den tatsächlich angezeigten Tarif statt der Quittung eines anderen Haushalts."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Parkleitfaden",
-              "href": "https://www.hdb.gov.sg/parking/applying-for-season-parking/apply-for-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Den passenden Vorgang und Zeitraum wählen",
-          "paragraphs": [
-            "Prüfen Sie, ob bereits ein Abonnement für dasselbe Fahrzeug und dieselbe Parkplatzgruppe besteht. Laut HDB-Hilfe ist bei einem Kauf innerhalb der letzten drei Monate ohne Kündigung eine Verlängerung statt eines Neuantrags vorgesehen. Bei einem Umzug mit bestehender Berechtigung lesen Sie die gesonderten Übertragungsregeln. Ein neuer Antrag ist nicht automatisch der richtige Weg für eine Änderung."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Hilfe",
-              "href": "https://www.hdb.gov.sg/apply-for-new-season-parking/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Daten und Kündigungsgrenzen lesen",
-          "paragraphs": [
-            "Dauerparken wird für langfristige Nutzung nach Kalendermonaten verkauft. HDB unterscheidet den Erstkauf des laufenden Monats zum vollen Tarif von einem längeren Kauf mit anteiligem laufendem Monat und Folgemonaten. Für den Anfangszeitraum gelten Kündigungs- und Erstattungsbeschränkungen. Lesen Sie aktuelle Bedingungen und angezeigte Daten vor der Zahlung, besonders bei veränderlichen Renovierungs- oder Einzugsterminen. Ungenutzte Tage werden nicht automatisch erstattet."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Bedingungen",
-              "href": "https://www.hdb.gov.sg/apply-for-new-season-parking/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Bestätigung und offene Fragen trennen",
-          "paragraphs": [
-            "Führen Sie eine private Liste: Parkplatzgruppe, Fahrzeug, beantragter Zeitraum, amtliches Ergebnis, Gültigkeitsdaten, Betrag, Prüfdatum und nächster Schritt. Zugangsdaten und Identitätsdokumente gehören nicht in geteilte Planungsnotizen. Fiktives Beispiel: Ein Haushalt hat die Verfügbarkeit für den Einzugsmonat geprüft, den Kauf jedoch nicht abgeschlossen. Vermerken Sie „offen“, nicht „bereit“. Prüfen Sie danach den amtlichen Datensatz und klären Sie Abweichungen mit HDB, bevor Sie darauf vertrauen. Where To BTO verkauft keine Berechtigungen, reserviert keine Stellplätze und prüft keine persönlichen Ansprüche."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Versorgung gesondert planen",
-        "text": "Ein Parknachweis bestätigt weder Strom noch Wasser oder Gas.",
-        "label": "Versorgung vorbereiten",
-        "href": "/guides/bto-utilities-before-renovation"
-      },
-      "next": [
-        {
-          "title": "Schlüsselübergabe vorbereiten",
-          "href": "/guides/bto-key-collection-preparation"
-        },
-        {
-          "title": "Nahe Einrichtungen prüfen",
-          "href": "/guides/checking-amenities-near-a-bto"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "入住准备",
       "title": "BTO 长期停车：购买前应核对什么？",
@@ -390,6 +156,162 @@
         },
         {
           "title": "核对附近设施",
+          "href": "/guides/checking-amenities-near-a-bto"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Berpindah masuk",
+      "title": "Pas parkir bermusim BTO yang pertama",
+      "description": "Semak kumpulan tempat letak kereta, kekosongan, keluarga, kenderaan, tempoh dan pengesahan rasmi sebelum membeli.",
+      "answer": "Gunakan khidmat HDB untuk menyemak lokasi dan kekosongan. Sahkan kategori isi rumah dan kenderaan, pembelian atau pembaharuan serta tempoh sah. Kunci BTO, tempat berdekatan dan skrin permohonan sahaja tidak memberi hak parkir.",
+      "sections": [
+        {
+          "heading": "Kenal pasti lokasi",
+          "paragraphs": [
+            "Catat blok, nombor atau kumpulan tempat letak kereta HDB, jenis kenderaan, bulan diperlukan dan tarikh semakan. Petak kosong semasa lawatan tidak menjamin kekosongan. Semak semula melalui HDB dan tanya jika keputusan belum jelas."
+          ],
+          "sources": [
+            {
+              "title": "Panduan parkir HDB",
+              "href": "https://www.hdb.gov.sg/parking/applying-for-season-parking/apply-for-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "Kategori keluarga dan kenderaan",
+          "paragraphs": [
+            "HDB mengutamakan penduduk dan membezakan kereta pertama, kereta tambahan dan kereta bukan penduduk. Sahkan kategori, hubungan dengan pemilik, dokumen dan kadar sebenar. Pemilikan flat tidak menjamin tempat. Jangan guna resit jiran."
+          ],
+          "sources": [
+            {
+              "title": "Panduan parkir HDB",
+              "href": "https://www.hdb.gov.sg/parking/applying-for-season-parking/apply-for-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "Pilih urusan yang sesuai",
+          "paragraphs": [
+            "Semak pas kenderaan dan kumpulan yang sama. Menurut HDB, jika dibeli dalam tiga bulan lalu dan belum ditamatkan, gunakan pembaharuan. Untuk pertukaran tempat, semak panduan pemindahan sebelum memohon semula."
+          ],
+          "sources": [
+            {
+              "title": "Bantuan parkir HDB",
+              "href": "https://www.hdb.gov.sg/apply-for-new-season-parking/get-help"
+            }
+          ]
+        },
+        {
+          "heading": "Tarikh dan pembatalan",
+          "paragraphs": [
+            "Pas jangka panjang dijual mengikut bulan kalendar. Pembelian pertama untuk bulan semasa sahaja dikenakan kadar penuh. Jika membeli bersama bulan berikutnya, kadar bulan semasa boleh dikira mengikut baki tempoh. Semak tarikh serta sekatan penamatan dan bayaran balik awal sebelum membayar. Hari tidak digunakan belum tentu dibayar balik jika jadual berubah."
+          ],
+          "sources": [
+            {
+              "title": "Syarat parkir HDB",
+              "href": "https://www.hdb.gov.sg/apply-for-new-season-parking/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "Simpan pengesahan",
+          "paragraphs": [
+            "Catat kumpulan, kenderaan, tempoh diminta, keputusan, tarikh sah, jumlah, tarikh semakan dan susulan secara sulit. Jangan kongsi maklumat log masuk atau IC. Contohnya, jika baru menyemak kekosongan, tandakan pembelian tertunggak. Selepas membeli, semak rekod dan selesaikan percanggahan dengan HDB. Where To BTO tidak menjual atau menempah tempat atau mengesahkan kelayakan."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Senarai utiliti berasingan",
+        "text": "Sahkan elektrik, air dan gas secara berasingan.",
+        "label": "Persediaan utiliti",
+        "href": "/guides/bto-utilities-before-renovation"
+      },
+      "next": [
+        {
+          "title": "Persediaan kunci",
+          "href": "/guides/bto-key-collection-preparation"
+        },
+        {
+          "title": "Kemudahan berdekatan",
+          "href": "/guides/checking-amenities-near-a-bto"
+        }
+      ]
+    },
+    "ta": {
+      "category": "குடிபுகுதல்",
+      "title": "BTO வீட்டுக்கான முதல் மாதாந்திர வாகன நிறுத்த அனுமதி",
+      "description": "நிறுத்துமிடத் தொகுதி, காலியிடம், குடும்பம், வாகனம், காலம், அதிகாரபூர்வ உறுதியைச் சரிபாருங்கள்.",
+      "answer": "HDB சேவையில் இடமும் இருப்பும் பாருங்கள். குடும்பம், வாகன வகை, புதிதாக வாங்க வேண்டுமா புதுப்பிக்க வேண்டுமா, செல்லுபடிக் காலம் ஆகியவற்றை உறுதிப்படுத்துங்கள். சாவி, அருகிலுள்ள இடம் அல்லது விண்ணப்பத் திரை மட்டும் நிறுத்தும் உரிமை தராது.",
+      "sections": [
+        {
+          "heading": "சரியான இடம்",
+          "paragraphs": [
+            "புளோக், HDB நிறுத்துமிட எண் அல்லது தொகுதி, வாகன வகை, மாதம், பார்த்த தேதி எழுதுங்கள். நேரில் காலியாகத் தெரிந்தாலும் இருப்பு மாறலாம். HDB சேவையில் பார்த்து சந்தேகத்தைக் கேளுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB நிறுத்த வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/parking/applying-for-season-parking/apply-for-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "குடும்பமும் வாகனமும்",
+          "paragraphs": [
+            "குடியிருப்பாளருக்கு முன்னுரிமை. முதல் கார், கூடுதல் கார், வெளியார் கார் என HDB வேறுபடுத்துகிறது. வகை, உரிமையாளருடன் உறவு, ஆவணங்கள், சொந்தக் கட்டணத்தை உறுதிசெய்யுங்கள். வீடு இருப்பதால் இடம் உறுதியாகாது. அண்டை வீட்டின் ரசீதை நம்பாதீர்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB நிறுத்த வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/parking/applying-for-season-parking/apply-for-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "எந்தச் சேவை தேவை?",
+          "paragraphs": [
+            "அதே வாகனம், தொகுதிக்கு கடந்த மூன்று மாதங்களில் வாங்கி ரத்து செய்யவில்லை என்றால் புதுப்பிக்க HDB அறிவுறுத்துகிறது. இடம் மாறினால் மீண்டும் விண்ணப்பிக்கும் முன் மாற்ற வழிகாட்டியைப் பாருங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB உதவி",
+              "href": "https://www.hdb.gov.sg/apply-for-new-season-parking/get-help"
+            }
+          ]
+        },
+        {
+          "heading": "தேதியும் ரத்தும்",
+          "paragraphs": [
+            "நீண்டகால அனுமதி மாத அடிப்படையில் விற்கப்படுகிறது. முதல் முறை நடப்பு மாதத்துக்கு மட்டும் முழுக் கட்டணம். அடுத்த மாதங்களையும் சேர்த்தால் நடப்பு மாத மீதி நாட்களுக்கேற்ப கணக்கிடலாம். செலுத்துமுன் தேதிகள், ஆரம்பகால ரத்து, பணத்திருப்ப வரம்புகளைப் பாருங்கள். குடியேற்றம் தள்ளிப்போனால் பயன்படுத்தாத நாட்களுக்கு பணம் கிடைக்கும் என எண்ணாதீர்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB விதிகள்",
+              "href": "https://www.hdb.gov.sg/apply-for-new-season-parking/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "உறுதியைப் பதிவு செய்யுங்கள்",
+          "paragraphs": [
+            "தொகுதி, வாகனம், கோரிய காலம், முடிவு, செல்லும் தேதிகள், தொகை, சோதித்த தேதி, அடுத்த செயலைத் தனியே எழுதுங்கள். உள்நுழைவு, அடையாள விவரம் பகிராதீர்கள். உதாரணமாக இருப்பு மட்டும் பார்த்தால் வாங்குவது நிலுவை. வாங்கியபின் பதிவில் வேறுபாடு இருந்தால் HDB-யிடம் தீருங்கள். இத்தளம் இடம் விற்கவோ ஒதுக்கவோ தகுதியை உறுதிசெய்யவோ முடியாது."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "பயனீட்டுச் சேவைகள் தனி",
+        "text": "மின்சாரம், தண்ணீர், எரிவாயுவைத் தனியே சரிபாருங்கள்.",
+        "label": "சேவைகளுக்கான ஏற்பாடுகள்",
+        "href": "/guides/bto-utilities-before-renovation"
+      },
+      "next": [
+        {
+          "title": "சாவி பெறுதல்",
+          "href": "/guides/bto-key-collection-preparation"
+        },
+        {
+          "title": "அருகிலுள்ள வசதிகள்",
           "href": "/guides/checking-amenities-near-a-bto"
         }
       ]

@@ -76,222 +76,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Mudanza",
-      "title": "Suministros del BTO antes de reformar: cuenta, servicio y gas",
-      "description": "Distingue la cuenta de SP, la disponibilidad de electricidad y agua y la cita independiente del gas antes de reformar o mudarte a un BTO.",
-      "answer": "Abre una cuenta de suministros con SP aunque elijas otra comercializadora de electricidad. Confirma la cuenta y la fecha prevista del servicio; comprueba electricidad y agua por separado del gas. SP indica que los BTO no necesitan cita para conectar electricidad y agua; City Energy gestiona aparte la activación del gas. Un acuse de solicitud no resuelve toda la preparación.",
-      "sections": [
-        {
-          "heading": "Empieza por la cuenta, no por la tarifa",
-          "paragraphs": [
-            "La guía de mudanza de HDB recomienda preparar los suministros antes de instalarse. Necesitas una cuenta de SP cualquiera que sea la comercializadora de electricidad. Usa el canal oficial y la lista actual de documentos de SP, que incluye identificación y prueba de propiedad o alquiler. Prevé el depósito de garantía con información vigente, no con una captura antigua. Esta guía no compara tarifas."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Distingue la excepción de cita para BTO",
-          "paragraphs": [
-            "SP distingue los BTO nuevos de las viviendas HDB de reventa y otros inmuebles: electricidad y agua de un BTO no requieren cita de conexión. Esta excepción no elimina la apertura de cuenta ni confirma el estado real de tu vivienda. Conserva la fecha confirmada con la cuenta. Si el tipo de inmueble o una instrucción no están claros, consulta a SP qué proceso corresponde."
-          ],
-          "sources": [
-            {
-              "title": "SP Group",
-              "href": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential"
-            }
-          ]
-        },
-        {
-          "heading": "Gestiona el gas por separado",
-          "paragraphs": [
-            "Si vas a utilizar gas canalizado, SP indica que City Energy gestiona su activación por separado después de confirmar la apertura de cuenta. Sigue las instrucciones oficiales actuales de contacto y cita. No deduzcas que el gas está listo porque haya electricidad, agua o un SMS de solicitud. Comprueba la cita real y los preparativos exigidos antes de programar trabajos que dependan del gas."
-          ],
-          "sources": [
-            {
-              "title": "SP Group",
-              "href": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential"
-            }
-          ]
-        },
-        {
-          "heading": "Conserva un registro breve",
-          "paragraphs": [
-            "Dedica una fila a la confirmación de cuenta, otra a electricidad y agua y otra al gas si lo necesitas. Anota prueba, fecha, duda pendiente, responsable y siguiente acción. Guarda en privado números de cuenta y documentos personales. Ejemplo ficticio: hay acuse de solicitud, pero la cita del gas no está confirmada. Esa fila sigue pendiente; una fecha prevista para instalar la cocina no la cierra."
-          ]
-        },
-        {
-          "heading": "Acuerda la entrega al contratista",
-          "paragraphs": [
-            "Pregunta al contratista qué suministros y acceso necesita cada trabajo y compáralos con lo confirmado. Separa esta preparación del registro del contratista, los permisos y la notificación de defectos: ninguna comprobación sustituye a las demás. Where To BTO organiza preguntas y datos publicados; no abre cuentas, certifica instalaciones ni autoriza obras. Usa las guías de contratistas y defectos para esas tareas."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Comprueba las autorizaciones aparte",
-        "text": "Preparar los suministros no demuestra que una reforma esté autorizada.",
-        "label": "Leer controles de contratista y permisos",
-        "href": "/guides/bto-renovation-contractor-permit-checks"
-      },
-      "next": [
-        {
-          "title": "Registrar defectos antes de reformar",
-          "href": "/guides/bto-defects-before-renovation"
-        },
-        {
-          "title": "Preparar el aviso de entrega de llaves",
-          "href": "/guides/bto-key-collection-preparation"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Emménagement",
-      "title": "Réseaux du BTO avant travaux : compte, fourniture et gaz",
-      "description": "Distinguez le compte SP, la disponibilité de l’électricité et de l’eau et le rendez-vous distinct pour le gaz avant des travaux ou un emménagement.",
-      "answer": "Ouvrez un compte de services SP même si vous choisissez un autre fournisseur d’électricité. Confirmez le compte et la date prévue de fourniture, puis vérifiez l’électricité et l’eau séparément du gaz. Selon SP, leur mise en service dans un BTO ne nécessite pas de rendez-vous ; City Energy organise séparément celle du gaz. Un accusé de demande ne règle pas toute la préparation.",
-      "sections": [
-        {
-          "heading": "Commencer par le compte, pas par une offre",
-          "paragraphs": [
-            "Le guide d’emménagement HDB recommande de préparer les services avant d’habiter le logement. Le compte SP reste nécessaire quel que soit le fournisseur d’électricité. Utilisez le canal officiel et la liste actuelle des pièces de SP, qui mentionne identité et justificatif de propriété ou de location. Prévoyez le dépôt de garantie d’après les informations actuelles, sans reprendre une ancienne capture. Ce guide ne compare pas les offres."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Comprendre l’exception de rendez-vous des BTO",
-          "paragraphs": [
-            "SP distingue les BTO neufs des logements HDB de revente et des autres biens : l’électricité et l’eau d’un BTO ne nécessitent pas de rendez-vous de mise en service. Cette exception ne supprime pas l’ouverture du compte et ne prouve pas l’état réel de votre logement. Conservez la date confirmée. Si le type de bien ou une instruction est ambigu, demandez à SP quelle procédure s’applique."
-          ],
-          "sources": [
-            {
-              "title": "SP Group",
-              "href": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential"
-            }
-          ]
-        },
-        {
-          "heading": "Traiter le gaz séparément",
-          "paragraphs": [
-            "Si le logement utilisera du gaz de ville, SP indique que City Energy gère séparément son activation après confirmation de l’ouverture du compte. Suivez les instructions officielles actuelles de contact et de rendez-vous. Ne déduisez pas la disponibilité du gaz de l’électricité, de l’eau ou d’un SMS de demande. Vérifiez le rendez-vous réel et les préparatifs requis avant de programmer les travaux qui en dépendent."
-          ],
-          "sources": [
-            {
-              "title": "SP Group",
-              "href": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential"
-            }
-          ]
-        },
-        {
-          "heading": "Tenir un petit registre de préparation",
-          "paragraphs": [
-            "Prévoyez une ligne pour la confirmation du compte, une pour l’électricité et l’eau, et une pour le gaz si nécessaire. Notez preuve, date, question ouverte, responsable et prochaine action. Gardez les numéros de compte et pièces personnelles privés. Exemple fictif : la demande a un accusé, mais le rendez-vous gaz reste à confirmer. Cette ligne reste ouverte ; une date prévue de pose de cuisine ne la clôt pas."
-          ]
-        },
-        {
-          "heading": "Convenir du relais avec l’entreprise",
-          "paragraphs": [
-            "Demandez à l’entreprise quels services et accès chaque intervention exige, puis comparez-les aux dispositions confirmées. Distinguez cette préparation de l’inscription de l’entreprise, des permis et du signalement des défauts : aucun contrôle ne remplace les autres. Where To BTO organise questions et faits publiés ; il n’ouvre pas de comptes, ne certifie pas les installations et n’autorise pas de travaux. Consultez les guides distincts sur l’entreprise et les défauts."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Vérifier les autorisations séparément",
-        "text": "Les dispositions de fourniture ne prouvent pas qu’une rénovation est autorisée.",
-        "label": "Lire les contrôles entreprise et permis",
-        "href": "/guides/bto-renovation-contractor-permit-checks"
-      },
-      "next": [
-        {
-          "title": "Documenter les défauts avant travaux",
-          "href": "/guides/bto-defects-before-renovation"
-        },
-        {
-          "title": "Préparer l’avis de remise des clés",
-          "href": "/guides/bto-key-collection-preparation"
-        }
-      ]
-    },
-    "de": {
-      "category": "Einzug",
-      "title": "BTO-Versorgung vor der Renovierung: Konto, Strom, Wasser und Gas",
-      "description": "Trennen Sie das SP-Konto von der Strom- und Wasserbereitschaft und einem gesonderten Gastermin vor Renovierung oder Einzug in eine BTO-Wohnung.",
-      "answer": "Eröffnen Sie ein SP-Versorgungskonto, auch wenn Sie einen anderen Stromanbieter wählen. Bestätigen Sie Konto und vorgesehenen Versorgungsbeginn und prüfen Sie Strom und Wasser getrennt vom Gas. Laut SP ist für Strom und Wasser in BTO-Wohnungen kein Einschalttermin nötig; City Energy organisiert die Gasaktivierung separat. Eine Eingangsbestätigung erledigt nicht sämtliche Vorbereitungen.",
-      "sections": [
-        {
-          "heading": "Mit dem Konto beginnen, nicht mit einem Tarif",
-          "paragraphs": [
-            "HDB empfiehlt im Einzugsleitfaden, die Versorgung vor dem Einzug vorzubereiten. Unabhängig vom Stromanbieter benötigen Sie ein SP-Konto. Nutzen Sie den offiziellen Weg und die aktuelle Dokumentenliste von SP; genannt werden Identitäts- und Eigentums- oder Mietnachweis. Planen Sie die Sicherheitsleistung anhand aktueller Angaben statt eines alten Bildschirmfotos. Dieser Leitfaden vergleicht keine Tarife."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Die BTO-Ausnahme beim Einschalttermin prüfen",
-          "paragraphs": [
-            "SP unterscheidet neue BTO-Wohnungen von HDB-Wiederverkaufswohnungen und anderen Wohnimmobilien: Für BTO-Strom und -Wasser ist kein Einschalttermin erforderlich. Diese Ausnahme ersetzt weder die Kontoeröffnung noch den Nachweis des tatsächlichen Zustands Ihrer Wohnung. Bewahren Sie das bestätigte Datum beim Kontonachweis auf. Ist der Immobilientyp oder eine Anweisung unklar, fragen Sie SP nach dem passenden Verfahren."
-          ],
-          "sources": [
-            {
-              "title": "SP Group",
-              "href": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential"
-            }
-          ]
-        },
-        {
-          "heading": "Gas als eigenen Vorgang behandeln",
-          "paragraphs": [
-            "Wenn Sie Leitungsgas nutzen werden, wird dessen Aktivierung laut SP nach bestätigter Kontoeröffnung separat von City Energy organisiert. Folgen Sie den aktuellen offiziellen Kontakt- und Terminhinweisen. Leiten Sie Gasbereitschaft weder aus Strom oder Wasser noch aus einer Antrags-SMS ab. Prüfen Sie den tatsächlichen Termin und erforderliche Vorbereitungen, bevor davon abhängige Arbeiten eingeplant werden."
-          ],
-          "sources": [
-            {
-              "title": "SP Group",
-              "href": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential"
-            }
-          ]
-        },
-        {
-          "heading": "Eine kurze Bereitschaftsliste führen",
-          "paragraphs": [
-            "Führen Sie je eine Zeile für Kontobestätigung, Strom/Wasser und gegebenenfalls Gas. Notieren Sie Nachweis, Datum, offene Frage, verantwortliche Person und nächsten Schritt. Kontonummern und persönliche Dokumente bleiben privat. Fiktives Beispiel: Der Antrag wurde bestätigt, der Gastermin jedoch nicht. Die Gaszeile bleibt offen; ein geplanter Kücheneinbau schließt sie nicht ab."
-          ]
-        },
-        {
-          "heading": "Die Übergabe an das Unternehmen klären",
-          "paragraphs": [
-            "Fragen Sie das Unternehmen, welche Versorgung und welcher Zugang für jede Arbeit erforderlich sind, und vergleichen Sie dies mit den bestätigten Vorkehrungen. Trennen Sie Versorgung von Unternehmenseintrag, Renovierungsgenehmigung und Mängelmeldung; keine Prüfung ersetzt die anderen. Where To BTO ordnet Planungsfragen und veröffentlichte Fakten. Es eröffnet keine Konten, zertifiziert keine Anlagen und genehmigt keine Arbeiten. Nutzen Sie dafür die gesonderten Unternehmens- und Mängelleitfäden."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Genehmigungen gesondert prüfen",
-        "text": "Geregelte Versorgung belegt keine Genehmigung für geplante Renovierungsarbeiten.",
-        "label": "Unternehmens- und Genehmigungsprüfung lesen",
-        "href": "/guides/bto-renovation-contractor-permit-checks"
-      },
-      "next": [
-        {
-          "title": "Mängel vor der Renovierung dokumentieren",
-          "href": "/guides/bto-defects-before-renovation"
-        },
-        {
-          "title": "Schreiben zur Schlüsselübergabe vorbereiten",
-          "href": "/guides/bto-key-collection-preparation"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "入住准备",
       "title": "BTO 装修前的水电煤准备：账户、供给与煤气预约",
@@ -360,6 +144,150 @@
         },
         {
           "title": "准备领取钥匙通知",
+          "href": "/guides/bto-key-collection-preparation"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Berpindah masuk",
+      "title": "Utiliti BTO sebelum ubah suai, dari akaun hingga gas",
+      "description": "Semak akaun SP, bekalan elektrik dan air serta janji temu gas secara berasingan sebelum berpindah atau mengubah suai.",
+      "answer": "Buka akaun SP walaupun memilih peruncit elektrik lain. Sahkan akaun dan tarikh bekalan. Menurut SP, elektrik dan air BTO tidak memerlukan janji temu pengaktifan. Urus gas melalui City Energy secara berasingan. Resit permohonan sahaja belum mencukupi.",
+      "sections": [
+        {
+          "heading": "Buka akaun dahulu",
+          "paragraphs": [
+            "HDB menyarankan utiliti disediakan sebelum berpindah. Apa pun pelan elektrik anda, ikut senarai rasmi SP termasuk pengenalan diri dan bukti pemilikan atau sewaan. Semak deposit keselamatan terkini. Panduan ini tidak membandingkan pelan."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Panduan MyNiceHome",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "Janji temu untuk BTO",
+          "paragraphs": [
+            "Pengecualian janji temu elektrik dan air untuk BTO baharu tidak menggantikan akaun atau mengesahkan bekalan. Simpan tarikh sah bersama rekod akaun. Untuk flat jualan semula atau rumah lain, tanya SP tentang prosedurnya."
+          ],
+          "sources": [
+            {
+              "title": "Panduan SP Group",
+              "href": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential"
+            }
+          ]
+        },
+        {
+          "heading": "Gas berpaip",
+          "paragraphs": [
+            "Selepas akaun disahkan, ikut arahan City Energy untuk janji temu gas jika diperlukan. Elektrik, air atau SMS permohonan tidak membuktikan gas tersedia. Sahkan tarikh dan persediaan sebelum menjadualkan kerja berkaitan."
+          ],
+          "sources": [
+            {
+              "title": "Arahan SP Group",
+              "href": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential"
+            }
+          ]
+        },
+        {
+          "heading": "Rekod ringkas",
+          "paragraphs": [
+            "Asingkan akaun, elektrik dan air serta gas jika perlu. Catat bukti, tarikh, soalan, orang dan tindakan. Rahsiakan nombor akaun dan dokumen. Contohnya, walaupun permohonan diterima dan tarikh pemasangan dapur ditetapkan, biarkan gas tertunggak sehingga janji temu disahkan."
+          ]
+        },
+        {
+          "heading": "Selaraskan dengan kontraktor",
+          "paragraphs": [
+            "Padankan bekalan dan akses diperlukan dengan aturan disahkan. Rujuk panduan berasingan tentang pendaftaran kontraktor, kebenaran dan laporan kecacatan. Where To BTO membantu perancangan tanpa membuka akaun, memperakui pemasangan atau meluluskan kerja."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Semak izin berasingan",
+        "text": "Bekalan utiliti tidak memberi kebenaran ubah suai.",
+        "label": "Semak kontraktor dan permit",
+        "href": "/guides/bto-renovation-contractor-permit-checks"
+      },
+      "next": [
+        {
+          "title": "Catat kecacatan sebelum ubah suai",
+          "href": "/guides/bto-defects-before-renovation"
+        },
+        {
+          "title": "Semak notis pengambilan kunci",
+          "href": "/guides/bto-key-collection-preparation"
+        }
+      ]
+    },
+    "ta": {
+      "category": "குடிபுகுதல்",
+      "title": "BTO சீரமைப்புக்கு முன் மின்சாரம், தண்ணீர், எரிவாயு",
+      "description": "குடிபுகும் அல்லது சீரமைக்கும் முன் SP கணக்கு, மின்சாரம், தண்ணீர், எரிவாயுச் சந்திப்பைத் தனியே பாருங்கள்.",
+      "answer": "வேறு மின்சார நிறுவனத்தைத் தேர்ந்தாலும் SP கணக்கைத் திறந்து வழங்கல் தேதியை உறுதிசெய்யுங்கள். BTO மின்சாரம், தண்ணீரைத் தொடங்கச் சந்திப்பு தேவையில்லை என SP கூறுகிறது. எரிவாயுவுக்கு City Energy மூலம் தனி ஏற்பாடு தேவை. விண்ணப்ப ரசீது மட்டும் போதாது.",
+      "sections": [
+        {
+          "heading": "முதலில் கணக்கு",
+          "paragraphs": [
+            "குடியேறுமுன் ஏற்பாடு செய்ய HDB பரிந்துரைக்கிறது. எந்த மின் திட்டமானாலும் SP பட்டியல்படி அடையாளம், உரிமை அல்லது வாடகைச் சான்று தயாரித்து நடப்பு வைப்புத் தொகையைப் பாருங்கள். இங்கு திட்ட ஒப்பீடு இல்லை."
+          ],
+          "sources": [
+            {
+              "title": "HDB · MyNiceHome வழிகாட்டி",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "BTO சந்திப்பு விதி",
+          "paragraphs": [
+            "புதிய BTO-க்கு மின், நீர் சந்திப்பு விலக்கு இருந்தாலும் கணக்கும் வழங்கல் உறுதியும் தேவை. தேதியைக் கணக்குடன் வையுங்கள். மறுவிற்பனை அல்லது வேறு வீட்டுக்கு SP-யிடம் நடைமுறையைக் கேளுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "SP Group வழிகாட்டி",
+              "href": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential"
+            }
+          ]
+        },
+        {
+          "heading": "குழாய் எரிவாயு",
+          "paragraphs": [
+            "கணக்கு உறுதியானபின் தேவைப்பட்டால் City Energy வழியாக எரிவாயுச் சந்திப்பை ஏற்பாடு செய்யுங்கள். மின்சாரம், நீர் அல்லது குறுஞ்செய்தி எரிவாயு உறுதியாகாது. அதைச் சார்ந்த வேலைக்கு முன் தேதியையும் ஏற்பாடுகளையும் பாருங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "SP Group வழிமுறை",
+              "href": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential"
+            }
+          ]
+        },
+        {
+          "heading": "சிறு பட்டியல்",
+          "paragraphs": [
+            "கணக்கு, மின், நீர், தேவையெனில் எரிவாயு எனப் பிரித்து ஆதாரம், தேதி, கேள்வி, நபர், செயலை எழுதுங்கள். கணக்கு எண், ஆவணங்களைப் பாதுகாக்கவும். உதாரணமாக விண்ணப்பம் கிடைத்தும் சமையலறை வேலைக்கு நாள் வைத்தும் எரிவாயுச் சந்திப்பு உறுதியாகும்வரை நிலுவையே."
+          ]
+        },
+        {
+          "heading": "குத்தகையாளருடன் பேசுங்கள்",
+          "paragraphs": [
+            "பணிக்கான சேவை, நுழைவுத் தேவையை ஏற்பாடுகளுடன் ஒப்பிடுங்கள். குத்தகையாளர் பதிவு, அனுமதி, குறைப் புகாருக்குத் தனி வழிகாட்டிகளைப் பாருங்கள். இத்தளம் கணக்கு தொடங்கவோ நிறுவல் சான்று அல்லது அனுமதி தரவோ முடியாது."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "தனி அனுமதி",
+        "text": "சேவை கிடைத்தால் சீரமைப்பு அனுமதி கிடைத்ததாகாது.",
+        "label": "குத்தகையாளரும் அனுமதியும்",
+        "href": "/guides/bto-renovation-contractor-permit-checks"
+      },
+      "next": [
+        {
+          "title": "சீரமைப்புக்கு முன் குறைப் பதிவு",
+          "href": "/guides/bto-defects-before-renovation"
+        },
+        {
+          "title": "சாவி பெறும் கடிதம்",
           "href": "/guides/bto-key-collection-preparation"
         }
       ]

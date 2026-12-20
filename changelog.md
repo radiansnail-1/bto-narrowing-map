@@ -250,3 +250,9 @@ https://github.com/radiansnail-1/bto-narrowing-map/pull/45 updates https://where
 ## 20 December 2026 — HFE checklist wording
 
 PR #47 clarifies the passed 15 December 2026 preparation date for the February 2027 exercise in the five current HFE checklist versions. The guidance still points readers to My Flat Dashboard and explains the valid-letter requirement.
+
+## 20 December 2026 · Singapore languages
+
+Prepared English, Simplified Chinese, Malay and Tamil for the 14 multilingual guides and Tampines Bliss. The existing English and Chinese copy, source dates and URLs are unchanged. Malay and Tamil have their own guide directories. Retired Spanish, French and German links redirect to the corresponding English page. The map and calculators remain in English.
+
+The local production build passed checks on all 104 sitemap pages, 45 redirects and 60 localized guide and project pages at three widths. Hosted release and live checks remain pending. After release, check the new language pages for crawl access and review their search queries after 7 and 28 complete Pacific days. Keep historic traffic to retired routes separate.

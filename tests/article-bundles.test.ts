@@ -4,7 +4,7 @@ import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ARTICLE_BUNDLES, ARTICLE_LANGUAGES, articlePath, loadArticleBundles, validateArticleBundle } from '@/data/article-bundles';
-import { localizedArticleMetadata } from '@/components/LocalizedArticle';
+import { localizedArticleMetadata, relatedPath } from '@/components/LocalizedArticle';
 import { generateStaticParams as englishParams } from '@/app/(main)/(content)/guides/[guide]/page';
 import { generateStaticParams as localizedParams } from '@/app/(localized)/[language]/guides/[guide]/page';
 import { generateStaticParams as languageParams } from '@/app/(localized)/[language]/layout';
@@ -14,30 +14,34 @@ import { projectById } from '@/data/bto-projects';
 import { matchProject } from '@/lib/matching';
 import type { ExplorerAnswers } from '@/lib/types';
 
-const fixture = () => ({ ...structuredClone(ARTICLE_BUNDLES[0]), slug: 'new-five-language-fixture' });
-describe('five-language article publishing', () => {
+const fixture = () => ({ ...structuredClone(ARTICLE_BUNDLES[0]), slug: 'new-four-language-fixture' });
+describe('four-language article publishing', () => {
   it('loads a new complete bundle without imports, template changes or a 13-language catalog', () => {
     const b = fixture(), directory = mkdtempSync(join(tmpdir(), 'bto-article-'));
     try { writeFileSync(join(directory, `${b.slug}.json`), JSON.stringify(b)); expect(loadArticleBundles(directory)).toEqual([b]); }
     finally { rmSync(directory, { recursive: true }); }
   });
   it('rejects missing languages, English fallbacks, incomplete sections and unsafe links', () => {
-    const missing = fixture(); delete (missing.translations as Partial<typeof missing.translations>).fr;
+    expect(ARTICLE_LANGUAGES).toEqual(['en', 'zh-Hans', 'ms', 'ta']);
+    const extra = fixture();
+    Object.assign(extra.translations, { de: extra.translations.en });
+    expect(() => validateArticleBundle(extra)).toThrow(/complete en/);
+    const missing = fixture(); delete (missing.translations as Partial<typeof missing.translations>).ta;
     expect(() => validateArticleBundle(missing)).toThrow(/complete en/);
-    const repeated = fixture(); repeated.translations.fr = structuredClone(repeated.translations.en);
+    const repeated = fixture(); repeated.translations.ta = structuredClone(repeated.translations.en);
     expect(() => validateArticleBundle(repeated)).toThrow(/fallback/);
-    const copiedDescription = fixture(); copiedDescription.translations.fr.description = copiedDescription.translations.en.description;
+    const copiedDescription = fixture(); copiedDescription.translations.ta.description = copiedDescription.translations.en.description;
     expect(() => validateArticleBundle(copiedDescription)).toThrow(/fallback/);
-    const copiedParagraph = fixture(); copiedParagraph.translations.fr.sections[0].paragraphs[0] = copiedParagraph.translations.en.sections[0].paragraphs[0];
+    const copiedParagraph = fixture(); copiedParagraph.translations.ta.sections[0].paragraphs[0] = copiedParagraph.translations.en.sections[0].paragraphs[0];
     expect(() => validateArticleBundle(copiedParagraph)).toThrow(/fallback/);
-    const partial = fixture(); partial.translations.es.sections.pop();
+    const partial = fixture(); partial.translations.ms.sections.pop();
     expect(() => validateArticleBundle(partial)).toThrow(/section count/);
-    const unsafe = fixture(); unsafe.translations.de.callout.href = 'https://user:password@example.com/';
+    const unsafe = fixture(); unsafe.translations.ms.callout.href = 'https://user:password@example.com/';
     expect(() => validateArticleBundle(unsafe)).toThrow(/callout/);
     const badDate = fixture(); badDate.publishedDate = '2026-02-30';
     expect(() => validateArticleBundle(badDate)).toThrow(/invalid publishedDate/);
   });
-  it('routes a new article in all five languages with self canonicals and reciprocal alternates', () => {
+  it('routes a new article in all four languages with self canonicals and reciprocal alternates', () => {
     const b = fixture(); ARTICLE_BUNDLES.push(b);
     try {
       expect(englishParams()).toContainEqual({ guide: b.slug });
@@ -50,6 +54,16 @@ describe('five-language article publishing', () => {
         expect(metadata.alternates?.languages).toEqual({ ...Object.fromEntries(ARTICLE_LANGUAGES.map(code => [code, articlePath(b.slug, code)])), 'x-default': articlePath(b.slug) });
       }
     } finally { ARTICLE_BUNDLES.pop(); }
+  });
+  it('keeps navigation in the selected language when the destination is translated', () => {
+    const slug = 'bto-key-collection-preparation';
+    for (const language of ARTICLE_LANGUAGES) {
+      expect(relatedPath(articlePath(slug), language)).toBe(articlePath(slug, language));
+      expect(relatedPath('/tools', language)).toBe('/tools');
+      expect(relatedPath('/guides/start-here', language)).toBe('/guides/start-here');
+    }
+    expect(relatedPath('/guides', 'zh-Hans')).toBe('/zh');
+    expect(relatedPath('/guides', 'ta')).toBe('/ta');
   });
   it('keeps the existing English guide once and adds each translated canary to the sitemap', () => {
     const b = ARTICLE_BUNDLES.find(bundle => bundle.slug === 'handling-unpublished-bto-information')!, entries = sitemap();
@@ -70,7 +84,7 @@ describe('HFE same-URL migration', () => {
     expect(b.publishedDate).toBe('2026-10-18');
     expect(b.updatedDate).toBe('2026-12-20');
     expect(b.checkedDate).toBe('2026-11-24');
-    const dates = { en: '18 October 2026', es: '18 de octubre de 2026', fr: '18 octobre 2026', de: '18. Oktober 2026', 'zh-Hans': '2026 年 10 月 18 日' };
+    const dates = { en: '18 October 2026', ms: '18 Oktober 2026', ta: '18 அக்டோபர் 2026', 'zh-Hans': '2026 年 10 月 18 日' };
     const entries = sitemap();
     for (const language of ARTICLE_LANGUAGES) {
       const copy = b.translations[language];
@@ -159,12 +173,12 @@ describe('Tampines Bliss location boundaries', () => {
     expect(tampinesBliss.translations.en.answer).toContain('Tampines Street 22');
     expect(tampinesBliss.translations.en.sections[3].paragraphs[0]).toContain('market');
   });
-  it('has complete five-language source parity, reciprocal metadata and exactly one sitemap entry per URL', () => {
+  it('has complete four-language source parity, reciprocal metadata and exactly one sitemap entry per URL', () => {
     validateArticleBundle(tampinesBliss);
     for (const language of ARTICLE_LANGUAGES) {
       const metadata = projectLocationMetadata(language);
       expect(metadata.alternates?.canonical).toBe(projectPath(language));
-      expect(Object.keys(metadata.alternates?.languages || {})).toHaveLength(6);
+      expect(Object.keys(metadata.alternates?.languages || {})).toEqual([...ARTICLE_LANGUAGES, 'x-default']);
       expect(sitemap().filter(entry => new URL(entry.url).pathname === projectPath(language))).toHaveLength(1);
       expect(tampinesBliss.translations[language].sections).toHaveLength(4);
     }

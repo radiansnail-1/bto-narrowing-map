@@ -1,3 +1,4 @@
+import { homeAlternates } from '@/lib/languages';
 import type { Metadata } from 'next';
 import { Analytics } from '@vercel/analytics/next';
 import { WebsiteReferrals } from '@/components/WebsiteReferrals';
@@ -10,13 +11,14 @@ export const metadata: Metadata = {
   title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
-  alternates: { canonical: '/', languages: { 'en-SG': '/', 'zh-Hans': '/zh', 'x-default': '/' } },
+  alternates: { canonical: '/', languages: homeAlternates },
   openGraph: {
     title: SITE_NAME,
     description: SITE_DESCRIPTION,
     url: '/',
     siteName: SITE_NAME,
     locale: 'en_SG',
+    alternateLocale: ['zh_CN', 'ms_SG', 'ta_SG'],
     type: 'website',
   },
   twitter: { card: 'summary', title: SITE_NAME, description: SITE_DESCRIPTION },

@@ -99,291 +99,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Vivir en tu BTO",
-      "title": "Renovar el aparcamiento HDB: fechas y vigencia confirmada",
-      "description": "Comprueba vencimiento, próxima fecha de reserva, resultado y periodo válido antes de depender de otro mes de aparcamiento.",
-      "answer": "Consulta el registro vigente de HDB y su vencimiento; después usa la vía y fecha de renovación indicadas para ese registro. Confirma la operación completada y el nuevo periodo válido. Un recordatorio, una solicitud automática o un pago previsto no demuestran que el mes siguiente esté cubierto.",
-      "sections": [
-        {
-          "heading": "Empieza por el registro existente",
-          "paragraphs": [
-            "Reúne vehículo, grupo de aparcamientos y vencimiento actual. HDB remite al historial de operaciones para conocer la próxima fecha de reserva. Revisa el registro que utilizas, no un recibo de otro vehículo o vivienda anterior. Si cambia el vehículo o aparcamiento, consulta la guía específica de transferencia; renovar no implica realizar ese cambio."
-          ],
-          "sources": [
-            {
-              "title": "HDB: renovación",
-              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Consulta la próxima fecha de reserva",
-          "paragraphs": [
-            "HDB vende renovaciones por adelantado; el momento depende de la categoría y demanda. Usa tu fecha real, sin suponer que todos pueden renovar el mismo día. Programa una acción antes del vencimiento. Si no puedes renovar el mes mostrado, comprueba si ya está cubierto: la ayuda de HDB lo identifica como una posible causa. Consulta a HDB si no entiendes el resultado."
-          ],
-          "sources": [
-            {
-              "title": "HDB: renovación",
-              "href": "https://www.hdb.gov.sg/renew-season-parking/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Separa el sistema automático de la renovación completada",
-          "paragraphs": [
-            "HDB permite renovación manual y automática mediante GIRO o tarjeta. Para un sistema automático, lee la aprobación y la información sobre el primer cargo. Separa configuración, resultado del pago y periodo cubierto. Si no puedes confirmar el siguiente periodo, revisa el registro oficial y pregunta a HDB qué hacer; no repitas pagos porque tu hoja esté incompleta."
-          ],
-          "sources": [
-            {
-              "title": "HDB: renovación",
-              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Cancelar GIRO es una acción separada",
-          "paragraphs": [
-            "Orientación sobre cancelación comprobada el 2 de diciembre de 2026: HDB indica que terminar el abono de aparcamiento no cancela el acuerdo GIRO. Si ya no deseas la renovación automática por GIRO, usa el servicio de cancelación separado de HDB. Para cambiar entre modalidades de pago recurrente, HDB indica que debes cancelar el acuerdo existente antes de solicitar el nuevo. Si pagas con tarjeta, usa la gestión de tarjeta.",
-            "Ejemplo ficticio: un hogar tiene confirmación de que terminó su abono, pero no ha comprobado el resultado de cancelar GIRO. Registra la vigencia del aparcamiento y el acuerdo de pago recurrente como dos estados distintos; deja el segundo pendiente hasta confirmarlo. No supongas que un recibo resuelve ambos ni que cancelar el pago automático termina por sí solo el aparcamiento ya comprado. Consulta a HDB cualquier cargo o periodo sin aclarar."
-          ],
-          "sources": [
-            {
-              "title": "HDB: renovación",
-              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
-            },
-            {
-              "title": "HDB: gestionar renovación GIRO",
-              "href": "https://services2.hdb.gov.sg/webapp/BN22AWISPSWeb/BN22GIRONavigation.jsp"
-            }
-          ]
-        },
-        {
-          "heading": "Si renuevas tarde, comprueba la vigencia real",
-          "paragraphs": [
-            "La ayuda de HDB indica que renovar tarde sigue costando el mes completo. Antes de renovar, un abono vencido no permite usar plazas reservadas a titulares; se aplican cargos de corta duración que no se reembolsan. Sus condiciones ilustran que renovar el 15 de junio da vigencia del 15 al 30 de junio, aunque se pague el mes entero. Un pago posterior no autoriza retroactivamente los días anteriores."
-          ],
-          "sources": [
-            {
-              "title": "HDB: renovación",
-              "href": "https://www.hdb.gov.sg/renew-season-parking/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Guarda una confirmación sencilla",
-          "paragraphs": [
-            "Usa una hoja privada con cinco campos: vencimiento actual, próxima fecha de reserva, acción, nuevo periodo confirmado y duda pendiente. Ejemplo ficticio: un hogar pidió renovación automática, pero no comprobó el primer cargo ni el nuevo periodo. Marca el mes siguiente como sin confirmar y consulta HDB, sin copiar las fechas anteriores. No incluyas credenciales ni identificación en notas compartidas. Where To BTO no renueva abonos ni confirma derechos personales."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "¿Es tu primera compra?",
-        "text": "Usa la lista separada para comprobar disponibilidad y categoría del hogar.",
-        "label": "Leer preparación de la compra",
-        "href": "/guides/bto-season-parking-before-moving"
-      },
-      "next": [
-        {
-          "title": "Preparar suministros por separado",
-          "href": "/guides/bto-utilities-before-renovation"
-        },
-        {
-          "title": "Comprobar servicios cercanos",
-          "href": "/guides/checking-amenities-near-a-bto"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Vivre dans votre BTO",
-      "title": "Renouveler le stationnement HDB : dates et validité confirmée",
-      "description": "Vérifiez expiration, prochaine date de réservation, résultat et période valide avant de compter sur un mois supplémentaire.",
-      "answer": "Consultez le dossier HDB existant et son expiration, puis utilisez le parcours et la date de renouvellement indiqués pour ce dossier. Confirmez l’opération achevée et la nouvelle période valide. Un rappel, une demande automatique ou un paiement prévu ne prouvent pas que le mois suivant est couvert.",
-      "sections": [
-        {
-          "heading": "Partir du dossier existant",
-          "paragraphs": [
-            "Regroupez véhicule, groupe de parkings et expiration actuelle. HDB renvoie les titulaires à l’historique des opérations pour connaître la prochaine date de réservation. Vérifiez le dossier réellement utilisé, pas le reçu d’un autre véhicule ou ancien logement. Si le véhicule ou parking change, consultez les règles distinctes de transfert ; renouveler ne réalise pas nécessairement ce changement."
-          ],
-          "sources": [
-            {
-              "title": "HDB : renouvellement",
-              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Vérifier la prochaine date de réservation",
-          "paragraphs": [
-            "HDB vend les renouvellements à l’avance, selon l’admissibilité et la demande. Utilisez votre date réelle plutôt que de supposer une même date pour tous. Prévoyez une action avant expiration. Si le mois affiché ne peut être renouvelé, vérifiez s’il est déjà couvert : l’aide HDB cite cette possibilité. Interrogez HDB si le résultat reste inexpliqué."
-          ],
-          "sources": [
-            {
-              "title": "HDB : renouvellement",
-              "href": "https://www.hdb.gov.sg/renew-season-parking/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Séparer automatisation et renouvellement achevé",
-          "paragraphs": [
-            "HDB propose le renouvellement manuel et automatique par GIRO ou carte bancaire. Pour un dispositif automatique, lisez l’approbation et les informations du premier prélèvement. Distinguez configuration, résultat du paiement et période couverte. Sans confirmation du prochain mois, consultez le dossier officiel et demandez à HDB quoi faire ; ne multipliez pas les paiements parce que votre fiche est incomplète."
-          ],
-          "sources": [
-            {
-              "title": "HDB : renouvellement",
-              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "L’annulation de GIRO est une démarche distincte",
-          "paragraphs": [
-            "Consignes d’annulation vérifiées le 2 décembre 2026 : HDB précise que résilier le stationnement de saison n’annule pas l’accord GIRO. Si vous ne souhaitez plus de renouvellement automatique par GIRO, utilisez le service d’annulation distinct de HDB. Pour changer de mode de paiement récurrent, HDB demande d’annuler l’accord existant avant de demander le nouveau. Pour un accord par carte bancaire, utilisez la gestion de carte.",
-            "Exemple fictif : un foyer a reçu confirmation de la fin de son stationnement, mais n’a pas vérifié le résultat de l’annulation GIRO. Consignez séparément la validité du stationnement et l’accord de paiement récurrent ; laissez le second en attente jusqu’à confirmation. Ne supposez pas qu’un reçu règle les deux, ni que l’annulation du paiement automatique met elle-même fin au stationnement déjà acheté. Interrogez HDB sur tout prélèvement ou période non clarifié."
-          ],
-          "sources": [
-            {
-              "title": "HDB : renouvellement",
-              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
-            },
-            {
-              "title": "HDB : gérer le renouvellement GIRO",
-              "href": "https://services2.hdb.gov.sg/webapp/BN22AWISPSWeb/BN22GIRONavigation.jsp"
-            }
-          ]
-        },
-        {
-          "heading": "En cas de retard, vérifier la validité réelle",
-          "paragraphs": [
-            "Selon l’aide HDB, un renouvellement tardif reste facturé au mois complet. Avant renouvellement, un abonnement expiré n’autorise pas les places réservées aux titulaires ; les frais de courte durée s’appliquent sans remboursement. Les conditions donnent l’exemple d’un renouvellement le 15 juin, valide du 15 au 30 juin malgré le tarif mensuel intégral. Un paiement ultérieur n’autorise pas rétroactivement les jours antérieurs."
-          ],
-          "sources": [
-            {
-              "title": "HDB : renouvellement",
-              "href": "https://www.hdb.gov.sg/renew-season-parking/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Tenir une petite fiche de confirmation",
-          "paragraphs": [
-            "Tenez une fiche privée avec cinq champs : expiration actuelle, prochaine réservation, action, nouvelle période confirmée et question ouverte. Exemple fictif : un foyer a demandé le renouvellement automatique sans vérifier premier prélèvement ni période suivante. Notez le mois suivant non confirmé et consultez HDB, sans recopier les anciennes dates. Gardez identifiants et pièces d’identité hors des notes partagées. Where To BTO ne renouvelle pas les abonnements et ne confirme aucun droit personnel."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Premier achat ?",
-        "text": "Utilisez la liste distincte pour la disponibilité et la catégorie du foyer.",
-        "label": "Préparer le premier achat",
-        "href": "/guides/bto-season-parking-before-moving"
-      },
-      "next": [
-        {
-          "title": "Préparer les services séparément",
-          "href": "/guides/bto-utilities-before-renovation"
-        },
-        {
-          "title": "Vérifier les équipements proches",
-          "href": "/guides/checking-amenities-near-a-bto"
-        }
-      ]
-    },
-    "de": {
-      "category": "Wohnen in Ihrer BTO-Wohnung",
-      "title": "HDB-Dauerparken verlängern: Daten und bestätigte Gültigkeit prüfen",
-      "description": "Prüfen Sie Ablauf, nächsten Buchungstermin, Ergebnis und gültigen Zeitraum, bevor Sie mit einem weiteren Parkmonat rechnen.",
-      "answer": "Prüfen Sie den bestehenden HDB-Parkdatensatz und seinen Ablauf. Nutzen Sie dann das dafür angezeigte Verlängerungsverfahren und Buchungsdatum. Bestätigen Sie den abgeschlossenen Vorgang und den neuen Zeitraum. Eine Erinnerung, ein Antrag auf automatische Verlängerung oder eine geplante Zahlung beweist keine Deckung des Folgemonats.",
-      "sections": [
-        {
-          "heading": "Mit dem bestehenden Datensatz beginnen",
-          "paragraphs": [
-            "Halten Sie Fahrzeug, Parkplatzgruppe und aktuelles Ablaufdatum zusammen. HDB verweist für das nächste Buchungsdatum auf den Verlauf der Parkvorgänge. Prüfen Sie den tatsächlich genutzten Datensatz statt einer Quittung für ein anderes Fahrzeug oder die frühere Wohnung. Bei Fahrzeug- oder Parkplatzwechsel lesen Sie die gesonderten Übertragungsregeln; eine Verlängerung führt diesen Wechsel nicht automatisch aus."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Verlängerung",
-              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Den nächsten Buchungstermin prüfen",
-          "paragraphs": [
-            "HDB verkauft Verlängerungen im Voraus; der Zeitpunkt hängt von Berechtigung und Nachfrage ab. Nutzen Sie Ihren tatsächlichen Buchungstermin statt desselben Datums für alle Haushalte. Planen Sie vor Ablauf eine Handlung ein. Lässt sich der angezeigte Monat nicht verlängern, prüfen Sie, ob er bereits gedeckt ist: Die HDB-Hilfe nennt dies als möglichen Grund. Unklare Ergebnisse klären Sie mit HDB."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Verlängerung",
-              "href": "https://www.hdb.gov.sg/renew-season-parking/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Automatik und abgeschlossene Verlängerung trennen",
-          "paragraphs": [
-            "HDB bietet manuelle sowie automatische Verlängerung über GIRO oder Kreditkarte. Lesen Sie bei einer automatischen Regelung die Genehmigung und Angaben zur ersten Abbuchung. Erfassen Sie Einrichtung, Zahlungsergebnis und Parkzeitraum getrennt. Können Sie den Folgemonat nicht bestätigen, prüfen Sie den amtlichen Datensatz und fragen Sie HDB nach der nötigen Handlung; zahlen Sie nicht wiederholt wegen einer unvollständigen Planungsliste."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Verlängerung",
-              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "GIRO muss gesondert gekündigt werden",
-          "paragraphs": [
-            "Kündigungshinweise geprüft am 2. Dezember 2026: Laut HDB kündigt die Beendigung des Dauerparkens nicht die GIRO-Vereinbarung. Möchten Sie keine automatische Verlängerung per GIRO mehr, nutzen Sie HDBs gesonderten Kündigungsdienst. Beim Wechsel zwischen wiederkehrenden Zahlungsarten soll die bestehende Vereinbarung vor dem Antrag auf die neue gekündigt werden. Für eine Kreditkartenvereinbarung nutzen Sie die Kreditkartenverwaltung.",
-            "Fiktives Beispiel: Ein Haushalt hat die Beendigung seines Dauerparkens bestätigt bekommen, das Ergebnis der GIRO-Kündigung aber noch nicht geprüft. Erfassen Sie Parkgültigkeit und wiederkehrende Zahlungsvereinbarung als zwei getrennte Statusangaben; die zweite bleibt bis zur Bestätigung offen. Eine Quittung klärt nicht automatisch beides. Auch beendet die Kündigung der automatischen Zahlung nicht von selbst bereits gekauftes Dauerparken. Unklare Abbuchungen oder Zeiträume klären Sie mit HDB."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Verlängerung",
-              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
-            },
-            {
-              "title": "HDB: GIRO-Verlängerung verwalten",
-              "href": "https://services2.hdb.gov.sg/webapp/BN22AWISPSWeb/BN22GIRONavigation.jsp"
-            }
-          ]
-        },
-        {
-          "heading": "Bei Verspätung die tatsächliche Gültigkeit prüfen",
-          "paragraphs": [
-            "Laut HDB-Hilfe kostet auch eine verspätete Verlängerung den vollen Monat. Vor der Verlängerung erlaubt eine abgelaufene Berechtigung keine reservierten Dauerparkplätze; Kurzparkgebühren fallen an und werden nicht erstattet. Die Bedingungen zeigen: Verlängerung am 15. Juni gilt vom 15. bis 30. Juni trotz vollem Monatspreis. Eine spätere Zahlung erlaubt frühere Tage nicht rückwirkend."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Verlängerung",
-              "href": "https://www.hdb.gov.sg/renew-season-parking/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Eine kurze Bestätigungsliste führen",
-          "paragraphs": [
-            "Nutzen Sie eine private Liste mit fünf Feldern: bisheriger Ablauf, nächster Buchungstermin, Handlung, bestätigter neuer Zeitraum und offene Frage. Fiktives Beispiel: Ein Haushalt hat die automatische Verlängerung beantragt, aber erste Abbuchung und Folgemonat nicht geprüft. Markieren Sie den nächsten Monat als unbestätigt und prüfen Sie HDBs Datensatz, statt alte Daten zu übernehmen. Zugangsdaten und Ausweise gehören nicht in geteilte Notizen. Where To BTO verlängert keine Parkrechte und bestätigt keine persönlichen Ansprüche."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Erster Kauf?",
-        "text": "Nutzen Sie die gesonderte Checkliste für Verfügbarkeit und Haushaltskategorie.",
-        "label": "Erstkauf vorbereiten",
-        "href": "/guides/bto-season-parking-before-moving"
-      },
-      "next": [
-        {
-          "title": "Versorgung gesondert vorbereiten",
-          "href": "/guides/bto-utilities-before-renovation"
-        },
-        {
-          "title": "Nahe Einrichtungen prüfen",
-          "href": "/guides/checking-amenities-near-a-bto"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "BTO 入住生活",
       "title": "HDB 长期停车续期：核对日期与已确认的有效期间",
@@ -475,6 +190,196 @@
         },
         {
           "title": "核对附近设施",
+          "href": "/guides/checking-amenities-near-a-bto"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Kehidupan di BTO",
+      "title": "Pembaharuan parkir bermusim HDB dan tempoh sah",
+      "description": "Semak tarikh luput, tarikh tempahan berikut, keputusan dan tempoh sebenar bagi bulan hadapan.",
+      "answer": "Buka rekod HDB. Ikut tarikh tempahan dan kaedah pembaharuan anda. Sahkan transaksi selesai dan tempoh baharu. Peringatan, permohonan automatik atau rancangan membayar sahaja tidak menjamin bulan berikutnya.",
+      "sections": [
+        {
+          "heading": "Rujuk rekod semasa",
+          "paragraphs": [
+            "Semak kenderaan, kumpulan parkir dan tarikh luput. Rujuk sejarah transaksi HDB untuk tarikh tempahan seterusnya. Elakkan resit lama atau kenderaan lain. Baca panduan pemindahan jika menukar kenderaan atau lokasi."
+          ],
+          "sources": [
+            {
+              "title": "Panduan pembaharuan HDB",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "Tarikh tempahan berikut",
+          "paragraphs": [
+            "HDB menawarkan pembaharuan awal mengikut kelayakan dan permintaan. Tandakan tarikh sendiri sebelum luput. Jika bulan tertentu tidak boleh diperbaharui, semak jika sudah dibayar. Hubungi HDB jika masih tidak jelas."
+          ],
+          "sources": [
+            {
+              "title": "Panduan pembaharuan HDB",
+              "href": "https://www.hdb.gov.sg/renew-season-parking/get-help"
+            }
+          ]
+        },
+        {
+          "heading": "Sahkan pembaharuan automatik",
+          "paragraphs": [
+            "Perbaharui sendiri atau secara automatik dengan GIRO atau kad kredit. Semak kelulusan dan potongan pertama. Asingkan pendaftaran, hasil bayaran dan tempoh sah. Jika ragu, semak rekod HDB dan tanya dahulu supaya tidak membayar dua kali."
+          ],
+          "sources": [
+            {
+              "title": "Panduan pembaharuan HDB",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "Batalkan GIRO secara berasingan",
+          "paragraphs": [
+            "Semakan 2 Disember 2026. Menamatkan parkir tidak membatalkan GIRO. Gunakan khidmat pembatalan HDB. Batalkan aturan berulang lama sebelum memohon kaedah baharu. Untuk kad kredit, gunakan khidmat pengurusan kad.",
+            "Contohnya, parkir sudah tamat tetapi pembatalan GIRO belum disahkan. Biarkan status kedua tertunggak. Membatalkan bayaran automatik juga tidak semestinya menamatkan tempoh dibeli. Tanya HDB tentang caj atau tarikh yang diragui."
+          ],
+          "sources": [
+            {
+              "title": "Panduan pembaharuan HDB",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            },
+            {
+              "title": "HDB · Urus GIRO",
+              "href": "https://services2.hdb.gov.sg/webapp/BN22AWISPSWeb/BN22GIRONavigation.jsp"
+            }
+          ]
+        },
+        {
+          "heading": "Jika lewat memperbaharui",
+          "paragraphs": [
+            "Kadar sebulan penuh tetap dikenakan. Selepas luput, jangan gunakan petak khas pemegang pas. Caj jangka pendek tidak dibayar balik. Contoh HDB bagi pembaharuan pada 15 Jun hanya sah dari 15 hingga 30 Jun. Bayaran lewat tidak meliputi hari sebelumnya."
+          ],
+          "sources": [
+            {
+              "title": "Panduan pembaharuan HDB",
+              "href": "https://www.hdb.gov.sg/renew-season-parking/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "Rekod lima perkara",
+          "paragraphs": [
+            "Catat tarikh luput, tarikh tempahan berikut, tindakan, tempoh disahkan dan soalan. Jika baru memohon pembaharuan automatik, semak potongan pertama dan tempoh dengan HDB. Jangan salin tarikh bulan lalu atau kongsi butiran log masuk dan IC. Where To BTO tidak memperbaharui pas atau menentukan kelayakan."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Kali pertama membeli?",
+        "text": "Semak kekosongan dan syarat keluarga dahulu.",
+        "label": "Panduan pembelian pertama",
+        "href": "/guides/bto-season-parking-before-moving"
+      },
+      "next": [
+        {
+          "title": "Urus utiliti berasingan",
+          "href": "/guides/bto-utilities-before-renovation"
+        },
+        {
+          "title": "Kemudahan berdekatan",
+          "href": "/guides/checking-amenities-near-a-bto"
+        }
+      ]
+    },
+    "ta": {
+      "category": "BTO வீட்டில் வாழ்க்கை",
+      "title": "HDB மாதாந்திர வாகன நிறுத்த அனுமதியைப் புதுப்பித்தல்",
+      "description": "அடுத்த மாதத்திற்கான முடிவுத் தேதி, முன்பதிவு நாள், முடிவு, செல்லும் காலத்தைப் பாருங்கள்.",
+      "answer": "HDB பதிவின் முடிவுத் தேதியையும் அடுத்த முன்பதிவு நாளையும் பார்த்து புதுப்பியுங்கள். பரிவர்த்தனையையும் புதிய காலத்தையும் உறுதிசெய்யுங்கள். நினைவூட்டல், தானியக்க விண்ணப்பம் அல்லது செலுத்தும் எண்ணம் மட்டும் போதாது.",
+      "sections": [
+        {
+          "heading": "நடப்புப் பதிவு",
+          "paragraphs": [
+            "வாகனம், இடத் தொகுதி, முடிவுத் தேதியைப் பாருங்கள். பழைய ரசீதுக்குப் பதில் HDB பரிவர்த்தனை வரலாற்றில் அடுத்த தேதியைப் பாருங்கள். வாகனமோ இடமோ மாறினால் மாற்ற வழிகாட்டியைப் படியுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB புதுப்பிப்பு வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "அடுத்த முன்பதிவு",
+          "paragraphs": [
+            "தகுதி, தேவைப்படி முன்கூட்டியே புதுப்பிக்கும் நாள் மாறும். முடிவுக்கு முன் உங்களுக்கான நாளைக் குறியுங்கள். ஒரு மாதத்தைப் புதுப்பிக்க முடியாவிட்டால் ஏற்கெனவே வாங்கியுள்ளீர்களா எனப் பார்த்து இல்லாவிட்டால் HDB-யைக் கேளுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB புதுப்பிப்பு வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/renew-season-parking/get-help"
+            }
+          ]
+        },
+        {
+          "heading": "தானியக்கப் புதுப்பிப்பு",
+          "paragraphs": [
+            "நேரடியாகவோ GIRO அல்லது கடன் அட்டை மூலம் தானாகவோ புதுப்பிக்கலாம். ஒப்புதலும் முதல் பிடித்தமும் பாருங்கள். பதிவு, கட்டணம், காலம் தனித்தனி. சந்தேகம் இருந்தால் மீண்டும் செலுத்தாமல் HDB-யிடம் விசாரியுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB புதுப்பிப்பு வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "GIRO ரத்து தனி",
+          "paragraphs": [
+            "2 டிசம்பர் 2026 நிலவரப்படி நிறுத்த அனுமதியை முடித்தாலும் GIRO தொடரும். HDB ரத்துச் சேவையைப் பயன்படுத்துங்கள். தொடர் கட்டண முறையை மாற்றுமுன் பழையதை ரத்து செய்யுங்கள். கடன் அட்டைக்கு அட்டை நிர்வாகச் சேவையைப் பயன்படுத்துங்கள்.",
+            "எடுத்துக்காட்டாக அனுமதி முடிந்தும் GIRO ரத்து உறுதியாகவில்லை என்றால் இரண்டாவதை நிலுவையில் வையுங்கள். தானியக்கக் கட்டணத்தை நிறுத்தினால் வாங்கிய காலமும் முடியும் எனக் கருதாதீர்கள். கட்டணம் அல்லது தேதிக்கு HDB-யைக் கேளுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB புதுப்பிப்பு வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/parking/renewing-season-parking/renew-season-parking"
+            },
+            {
+              "title": "HDB · GIRO நிர்வாகம்",
+              "href": "https://services2.hdb.gov.sg/webapp/BN22AWISPSWeb/BN22GIRONavigation.jsp"
+            }
+          ]
+        },
+        {
+          "heading": "தாமதமானால்",
+          "paragraphs": [
+            "தாமதித்தாலும் முழு மாதக் கட்டணம். காலாவதியானபின் ஒதுக்கப்பட்ட இடம் பயன்படுத்த முடியாது. குறுகிய காலக் கட்டணம் திரும்பக் கிடைக்காது. HDB உதாரணத்தில் ஜூன் 15 அன்று புதுப்பித்தால் ஜூன் 15 முதல் 30 வரை மட்டுமே செல்லும். முந்தைய நாட்களுக்குப் பொருந்தாது."
+          ],
+          "sources": [
+            {
+              "title": "HDB புதுப்பிப்பு வழிகாட்டி",
+              "href": "https://www.hdb.gov.sg/renew-season-parking/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "ஐந்து விவரங்கள்",
+          "paragraphs": [
+            "முடிவு, அடுத்த முன்பதிவு, செயல், உறுதியான காலம், கேள்வி என எழுதுங்கள். தானியக்க விண்ணப்பம் மட்டுமே செய்திருந்தால் முதல் பிடித்தத்தையும் காலத்தையும் HDB-யில் பாருங்கள். பழைய தேதியை நகலெடுக்கவோ அடையாள, உள்நுழைவு விவரங்களைப் பகிரவோ வேண்டாம். இத்தளம் புதுப்பிக்கவோ தகுதி தீர்மானிக்கவோ முடியாது."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "முதல்முறை வாங்குகிறீர்களா?",
+        "text": "காலியிடமும் குடும்ப விதிகளும் பாருங்கள்.",
+        "label": "முதல் கொள்முதல்",
+        "href": "/guides/bto-season-parking-before-moving"
+      },
+      "next": [
+        {
+          "title": "பயனீட்டுச் சேவைகள்",
+          "href": "/guides/bto-utilities-before-renovation"
+        },
+        {
+          "title": "அருகிலுள்ள வசதிகள்",
           "href": "/guides/checking-amenities-near-a-bto"
         }
       ]

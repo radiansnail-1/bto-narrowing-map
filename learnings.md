@@ -1,14 +1,12 @@
+## 20 December 2026 — Singapore languages
+
+Use the shared language definitions for multilingual bundles, routes, navigation, schema, reciprocal alternates and the sitemap. English has no path prefix. The Simplified Chinese directory is `/zh` and individual pages use `/zh-Hans`. Malay and Tamil use `/ms` and `/ta`. Retired German, French and Spanish page URLs redirect to their English equivalents and stay out of the sitemap.
+
+Keep citations and navigation targets aligned across translations. Check long Tamil and Malay labels at narrow widths. A language migration does not count as a new article or reset a source-review date. The original guide on unpublished BTO information retains its 29 August publication and source-review dates and the 28 October Chinese translation update.
+
 ## 18 December 2026 — English guide discovery
 
 The planning tools previously offered no direct route to these four handover guides. Verify links in the rendered page outside directory navigation. A crawlable link alone cannot establish indexing.
-
-## Five-language daily publishing readiness — 28 October 2026
-
-PR #16: https://github.com/radiansnail-1/bto-narrowing-map/pull/16 . The owner requested a working content-driven publisher before 29 October. New articles live in data/article-bundles/<slug>.json with complete en/es/fr/de/zh-Hans copy; the build discovers records and generates five static pages, self-canonicals, reciprocal language links, schema and sitemap entries. Add content records rather than daily template edits. Existing English routes and the /zh product page stay intact.
-
-The original handling-unpublished-bto-information article is the five-language canary. Original publication/source-review dates stay 29 August; translation update is 28 October. No new scheduled article slot or housing/finance fact is counted. Root layouts use route groups so html lang is correct without request headers or dynamic rendering. Exact-head CI includes existing 19 browser checks and an ordinary production build.
-
-Local validation: lint, 93 unit tests and ordinary production build passed; 55 static pages include the four translated routes. Partial copied-English text, incomplete copy, invalid dates, unsafe links and differing citation/navigation targets fail validation. Chinese phone/French desktop canary layout and language navigation passed source-built browser review; remote checks, merge and exact-source Ready release remain required. Preserve unrelated prior TODOs and dated history below.
 
 # Learnings
 

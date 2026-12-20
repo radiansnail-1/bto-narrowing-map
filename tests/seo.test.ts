@@ -4,7 +4,7 @@ import { FAQ_ITEMS } from '@/data/faq';
 import { btoProjects } from '@/data/bto-projects';
 import { GUIDES } from '@/data/guides';
 import { REDDIT_GUIDES } from '@/data/reddit-guides';
-import { metadata as chineseMetadata } from '@/app/(main)/(content)/zh/page';
+import { metadata as chineseMetadata } from '@/app/(localized)/zh/page';
 import { metadata as toolsMetadata } from '@/app/(main)/(content)/tools/page';
 
 describe('crawlable site surface', () => {
@@ -36,7 +36,7 @@ describe('crawlable site surface', () => {
     expect(paths).toContain('/zh');
     expect(paths).toContain('/tools');
     expect(chineseMetadata.alternates?.canonical).toBe('/zh');
-    expect(chineseMetadata.alternates?.languages).toMatchObject({ 'en-SG': '/', 'zh-Hans': '/zh' });
+    expect(chineseMetadata.alternates?.languages).toMatchObject({ 'en-SG': '/', 'zh-Hans': '/zh', ms: '/ms', ta: '/ta', 'x-default': '/' });
     expect(chineseMetadata.openGraph).toMatchObject({ locale: 'zh_CN', url: '/zh' });
     expect(toolsMetadata.alternates?.canonical).toBe('/tools');
     expect(toolsMetadata.title).toContain('BTO Calculators');

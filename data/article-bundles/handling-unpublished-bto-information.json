@@ -62,180 +62,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Próximos lanzamientos",
-      "title": "Cómo tratar la información de BTO que HDB aún no ha publicado",
-      "description": "Qué datos pueden faltar antes de un lanzamiento de viviendas y cómo comparar proyectos futuros sin inventar una precisión que las fuentes no permiten.",
-      "answer": "Mantén visibles los datos que faltan. No conviertas un anuncio preliminar en un proyecto más preciso de lo que permite su fuente.",
-      "sections": [
-        {
-          "heading": "Una zona anunciada no es una ficha de proyecto completa",
-          "paragraphs": [
-            "HDB puede anunciar una localidad o una oferta futura de viviendas antes de publicar el nombre del proyecto, la ubicación exacta, la clasificación, la combinación de tipos de vivienda, los precios iniciales o el plazo de espera estimado. La información preliminar sirve para planificar, pero no responde a todas las preguntas de una comparación."
-          ]
-        },
-        {
-          "heading": "«Desconocido» no significa «no»",
-          "paragraphs": [
-            "Si no se ha publicado una coordenada o un precio, el proyecto no debería incumplir ese criterio. Where To BTO mantiene un resultado neutral hasta que haya un valor respaldado por una fuente."
-          ]
-        },
-        {
-          "heading": "No tomes prestados datos de un proyecto cercano",
-          "paragraphs": [
-            "Dos proyectos de la misma localidad pueden tener distintos tipos de vivienda, clasificaciones, precios, plazos de espera y vías de acceso. Un lanzamiento anterior puede aportar contexto, pero sus datos no deben copiarse a un proyecto futuro."
-          ]
-        },
-        {
-          "heading": "Mantén una lista de preguntas con fecha",
-          "paragraphs": [
-            "Para cada posible lanzamiento, anota los datos que faltan y que podrían cambiar tu decisión. Vuelve a comprobarlos cuando se publique la documentación del ejercicio de venta, en lugar de depender de una captura antigua o de la memoria."
-          ]
-        },
-        {
-          "heading": "Usa la página actual de HDB como punto de comprobación antes de decidir",
-          "paragraphs": [
-            "Antes de presentar una solicitud, confirma en HDB la página del proyecto, los tipos de vivienda, los requisitos de acceso, los precios, el calendario estimado y las fechas de solicitud. Un sitio de comparación puede organizar datos publicados, pero no debe sustituir el proceso oficial de la operación."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Consulta lo que se sabe hoy",
-        "text": "Las páginas de proyectos distinguen los valores publicados de los campos que HDB aún no ha divulgado y enlazan con sus fuentes.",
-        "href": "/bto-projects",
-        "label": "Consultar fichas de proyectos"
-      },
-      "next": [
-        {
-          "href": "/guides/november-2026-bto-hfe-checklist",
-          "title": "Comprueba tu preparación del HFE para noviembre de 2026"
-        },
-        {
-          "href": "/guides/understanding-bto-price-and-wait-data",
-          "title": "Lee con cuidado los precios y los plazos de espera"
-        },
-        {
-          "href": "/methodology",
-          "title": "Cómo afectan los datos desconocidos a la comparación"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Prochains lancements",
-      "title": "Comment traiter les informations BTO que HDB n’a pas encore publiées",
-      "description": "Quels renseignements peuvent manquer avant une mise en vente et comment comparer les projets à venir sans leur attribuer une précision injustifiée.",
-      "answer": "Rendez les informations manquantes visibles. Ne donnez pas à un projet annoncé une précision que sa source ne permet pas.",
-      "sections": [
-        {
-          "heading": "Une zone annoncée ne constitue pas une fiche de projet complète",
-          "paragraphs": [
-            "HDB peut annoncer une ville ou une offre future de logements avant de publier le nom du projet, son emplacement exact, sa classification, les types de logements, les prix de départ ou le délai d’attente estimé. Ces premières informations sont utiles à la planification, mais elles ne répondent pas à toutes les questions de comparaison."
-          ]
-        },
-        {
-          "heading": "« Inconnu » ne signifie pas « non »",
-          "paragraphs": [
-            "Si des coordonnées ou un prix n’ont pas été publiés, le projet ne devrait pas être considéré comme ne répondant pas à ce critère. Where To BTO conserve un résultat neutre tant qu’aucune valeur étayée n’est disponible."
-          ]
-        },
-        {
-          "heading": "Ne reprenez pas les données d’un projet voisin",
-          "paragraphs": [
-            "Deux projets d’une même ville peuvent avoir des types de logements, des classifications, des prix, des délais d’attente et des accès différents. Une vente précédente peut fournir du contexte, mais ses données ne doivent pas être attribuées à un projet à venir."
-          ]
-        },
-        {
-          "heading": "Tenez une liste de questions datée",
-          "paragraphs": [
-            "Pour chaque lancement possible, notez les informations manquantes susceptibles de changer votre décision. Vérifiez-les à nouveau lors de la publication des documents de vente, plutôt que de vous fier à une ancienne capture d’écran ou à votre mémoire."
-          ]
-        },
-        {
-          "heading": "Consultez la page actuelle de HDB avant de décider",
-          "paragraphs": [
-            "Avant de déposer une demande, confirmez auprès de HDB la page du projet, les types de logements, les conditions d’éligibilité, les prix, le calendrier estimé et les dates de candidature. Un comparateur peut organiser les informations publiées, mais ne doit pas remplacer les démarches officielles."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Consultez les informations connues aujourd’hui",
-        "text": "Les pages de projets distinguent les valeurs publiées des champs que HDB n’a pas encore renseignés et renvoient à leurs sources.",
-        "href": "/bto-projects",
-        "label": "Consulter les fiches des projets"
-      },
-      "next": [
-        {
-          "href": "/guides/november-2026-bto-hfe-checklist",
-          "title": "Vérifier votre préparation HFE pour novembre 2026"
-        },
-        {
-          "href": "/guides/understanding-bto-price-and-wait-data",
-          "title": "Lire attentivement les prix et les délais d’attente"
-        },
-        {
-          "href": "/methodology",
-          "title": "Comprendre l’effet des informations inconnues sur la comparaison"
-        }
-      ]
-    },
-    "de": {
-      "category": "Künftige Verkaufsstarts",
-      "title": "So gehen Sie mit BTO-Informationen um, die HDB noch nicht veröffentlicht hat",
-      "description": "Welche Angaben vor einem Verkaufsstart fehlen können und wie Sie künftige Projekte vergleichen, ohne eine unbelegte Genauigkeit vorzutäuschen.",
-      "answer": "Machen Sie fehlende Angaben sichtbar. Schreiben Sie einer frühen Ankündigung keine genaueren Projektdaten zu, als ihre Quelle hergibt.",
-      "sections": [
-        {
-          "heading": "Ein angekündigtes Gebiet ist noch kein vollständiger Projektdatensatz",
-          "paragraphs": [
-            "HDB kann einen Ort oder ein künftiges Wohnungsangebot ankündigen, bevor Projektname, genauer Standort, Einstufung, Wohnungstypen, Einstiegspreise oder voraussichtliche Wartezeit veröffentlicht werden. Frühe Angaben helfen bei der Planung, beantworten aber nicht jede Vergleichsfrage."
-          ]
-        },
-        {
-          "heading": "„Unbekannt“ bedeutet nicht „nein“",
-          "paragraphs": [
-            "Wurden eine Koordinate oder ein Preis noch nicht veröffentlicht, sollte das Projekt bei diesem Kriterium nicht als ungeeignet gelten. Where To BTO hält das Ergebnis neutral, bis ein belegbarer Wert verfügbar ist."
-          ]
-        },
-        {
-          "heading": "Übernehmen Sie keine Fakten eines benachbarten Projekts",
-          "paragraphs": [
-            "Zwei Projekte im selben Ort können unterschiedliche Wohnungstypen, Einstufungen, Preise, Wartezeiten und Zugangswege haben. Ein früherer Verkaufsstart kann Kontext liefern; seine Daten sollten jedoch nicht auf ein künftiges Projekt übertragen werden."
-          ]
-        },
-        {
-          "heading": "Führen Sie eine datierte Fragenliste",
-          "paragraphs": [
-            "Notieren Sie für jeden möglichen Verkaufsstart die fehlenden Angaben, die Ihre Entscheidung beeinflussen würden. Prüfen Sie sie erneut, sobald die Unterlagen zur Verkaufsrunde erscheinen, statt sich auf einen alten Screenshot oder Ihre Erinnerung zu verlassen."
-          ]
-        },
-        {
-          "heading": "Prüfen Sie die aktuelle HDB-Seite vor der Entscheidung",
-          "paragraphs": [
-            "Bestätigen Sie vor einem Antrag auf der HDB-Seite das Projekt, die Wohnungstypen, Anspruchsvoraussetzungen, Preise, den geschätzten Zeitplan und die Antragsfristen. Eine Vergleichsseite kann veröffentlichte Fakten ordnen, sollte den offiziellen Ablauf der Transaktion aber nicht ersetzen."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Sehen Sie nach, was heute bekannt ist",
-        "text": "Die Projektseiten trennen veröffentlichte Werte von Angaben, die HDB noch nicht freigegeben hat, und verlinken die Quellen.",
-        "href": "/bto-projects",
-        "label": "Projektdaten ansehen"
-      },
-      "next": [
-        {
-          "href": "/guides/november-2026-bto-hfe-checklist",
-          "title": "HFE-Vorbereitung für November 2026 prüfen"
-        },
-        {
-          "href": "/guides/understanding-bto-price-and-wait-data",
-          "title": "Preise und Wartezeiten sorgfältig lesen"
-        },
-        {
-          "href": "/methodology",
-          "title": "Den Einfluss unbekannter Angaben auf den Vergleich verstehen"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "即将推出的项目",
       "title": "如何处理建屋发展局尚未公布的 BTO 资料",
@@ -291,6 +117,122 @@
         {
           "href": "/methodology",
           "title": "了解未知资料如何影响筛选结果"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Jualan akan datang",
+      "title": "Cara menilai maklumat BTO yang belum diterbitkan HDB",
+      "description": "Bandingkan projek akan datang dengan membezakan fakta yang diketahui daripada maklumat yang belum tersedia sebelum jualan.",
+      "answer": "Tandakan maklumat yang belum diketahui. Gunakan pengumuman awal setakat butiran yang disahkan oleh sumber.",
+      "sections": [
+        {
+          "heading": "Kawasan sahaja belum cukup",
+          "paragraphs": [
+            "HDB boleh mengumumkan bandar atau bekalan dahulu sebelum nama projek, tapak tepat, klasifikasi, jenis flat, harga permulaan atau anggaran menunggu tersedia. Maklumat awal berguna untuk merancang tetapi belum menjawab semua soalan."
+          ]
+        },
+        {
+          "heading": "Belum diketahui tidak bererti gagal",
+          "paragraphs": [
+            "Jika koordinat atau harga belum diterbitkan, Where To BTO membiarkan kriteria itu neutral sehingga ada nilai yang boleh disahkan."
+          ]
+        },
+        {
+          "heading": "Elakkan menyalin fakta projek jiran",
+          "paragraphs": [
+            "Dalam bandar sama, jenis flat, klasifikasi, harga, tempoh menunggu dan laluan boleh berbeza. Gunakan jualan lama untuk rujukan sahaja."
+          ]
+        },
+        {
+          "heading": "Catat soalan bersama tarikh",
+          "paragraphs": [
+            "Bagi setiap projek, senaraikan fakta yang boleh mengubah keputusan anda. Semak bahan jualan baharu apabila diterbitkan. Elakkan bergantung pada ingatan atau tangkap layar lama."
+          ]
+        },
+        {
+          "heading": "Semak laman HDB sebelum memohon",
+          "paragraphs": [
+            "Sahkan halaman projek, jenis flat, kelayakan, harga, jangka masa dan tarikh permohonan melalui HDB. Gunakan laman perbandingan untuk menyusun fakta dan saluran rasmi untuk urusan sebenar."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Maklumat yang ada sekarang",
+        "text": "Halaman projek membezakan fakta diterbitkan dan butiran belum tersedia serta memautkan sumber asal.",
+        "href": "/bto-projects",
+        "label": "Lihat projek"
+      },
+      "next": [
+        {
+          "href": "/guides/november-2026-bto-hfe-checklist",
+          "title": "Semak persediaan HFE November 2026"
+        },
+        {
+          "href": "/guides/understanding-bto-price-and-wait-data",
+          "title": "Fahami harga dan tempoh menunggu"
+        },
+        {
+          "href": "/methodology",
+          "title": "Kesan maklumat yang belum diketahui"
+        }
+      ]
+    },
+    "ta": {
+      "category": "வரவிருக்கும் விற்பனை",
+      "title": "HDB இன்னும் வெளியிடாத BTO தகவல்களை எவ்வாறு கையாள்வது?",
+      "description": "விற்பனைக்கு முன் தெரியாத விவரங்களைத் தனியே குறித்துத் திட்டங்களை ஒப்பிடுங்கள்.",
+      "answer": "தெரியாதவற்றைத் தெளிவாகக் காட்டுங்கள். ஆரம்ப அறிவிப்பில் உறுதியானதை மட்டும் பயன்படுத்துங்கள்.",
+      "sections": [
+        {
+          "heading": "பகுதியின் பெயர் மட்டும் போதாது",
+          "paragraphs": [
+            "திட்டப் பெயர், சரியான இடம், வகைப்பாடு, வீட்டு வகைகள், தொடக்க விலை, காத்திருப்புக் கணிப்பு வருமுன் நகரம் அல்லது வீட்டு எண்ணிக்கையை HDB அறிவிக்கலாம். திட்டமிட உதவினாலும் எல்லாக் கேள்விகளுக்கும் அது பதில் தராது."
+          ]
+        },
+        {
+          "heading": "தெரியாதது தோல்வியல்ல",
+          "paragraphs": [
+            "இடப்புள்ளி அல்லது விலை வெளியாகாவிட்டால் உறுதியான தகவல் கிடைக்கும்வரை Where To BTO அந்த நிபந்தனையை நடுநிலையில் வைக்கும்."
+          ]
+        },
+        {
+          "heading": "அருகிலுள்ள திட்டத்தின் விவரங்களைப் பயன்படுத்தாதீர்கள்",
+          "paragraphs": [
+            "ஒரே நகரத்திலும் வீட்டு வகை, வகைப்பாடு, விலை, காத்திருப்பு, பாதை மாறலாம். முந்தைய விற்பனையைப் பின்னணித் தகவலாக மட்டும் பாருங்கள்."
+          ]
+        },
+        {
+          "heading": "தேதியுடன் கேள்விகள்",
+          "paragraphs": [
+            "முடிவை மாற்றக்கூடிய விவரங்களைத் திட்டவாரியாக எழுதுங்கள். பழைய திரைப் படம் அல்லது நினைவுக்குப் பதில் புதிய விற்பனை விவரம் வந்ததும் சரிபாருங்கள்."
+          ]
+        },
+        {
+          "heading": "விண்ணப்பிக்கும் முன் HDB தளத்தைப் பாருங்கள்",
+          "paragraphs": [
+            "திட்டம், வீட்டு வகை, தகுதி, விலை, காலம், விண்ணப்பத் தேதிகளை HDB தளத்தில் உறுதிசெய்யுங்கள். ஒப்பீட்டுத் தளத்தில் தகவலைத் தொகுத்து அதிகாரபூர்வ வழியில் விண்ணப்பியுங்கள்."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "தற்போது தெரிந்தவை",
+        "text": "திட்டப் பக்கங்கள் வெளியானதையும் தெரியாததையும் பிரித்துக் காட்டி ஆதாரங்களுக்கு இணைப்பு தருகின்றன.",
+        "href": "/bto-projects",
+        "label": "திட்டங்களைப் பாருங்கள்"
+      },
+      "next": [
+        {
+          "href": "/guides/november-2026-bto-hfe-checklist",
+          "title": "நவம்பர் 2026 HFE ஆயத்தம்"
+        },
+        {
+          "href": "/guides/understanding-bto-price-and-wait-data",
+          "title": "விலையும் காத்திருப்பும்"
+        },
+        {
+          "href": "/methodology",
+          "title": "தெரியாத தகவல்களின் விளைவு"
         }
       ]
     }

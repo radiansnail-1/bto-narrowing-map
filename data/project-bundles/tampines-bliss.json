@@ -59,171 +59,6 @@
       },
       "next": []
     },
-    "es": {
-      "category": "Ubicación del proyecto",
-      "title": "Tampines Bliss: ubicación, plano y datos fechados",
-      "description": "Según el folleto de HDB de febrero de 2026, Tampines Bliss está delimitado por Tampines Avenue 2 y Tampines Street 22. Consulta los planos oficiales de ubicación y del conjunto para examinar el entorno y los bloques; el marcador del mapa es un punto aproximado de contexto, no una entrada ni el límite del solar.",
-      "answer": "Según el folleto de HDB de febrero de 2026, Tampines Bliss está delimitado por Tampines Avenue 2 y Tampines Street 22. Consulta los planos oficiales de ubicación y del conjunto para examinar el entorno y los bloques; el marcador del mapa es un punto aproximado de contexto, no una entrada ni el límite del solar.",
-      "sections": [
-        {
-          "heading": "Usa cada plano para una pregunta distinta",
-          "paragraphs": [
-            "El plano de ubicación muestra el entorno general. El plano del conjunto identifica los bloques 200A, 200B y 200C, un aparcamiento de varias plantas, pasarelas y zonas de bajada. Son aspectos distintos: que una estación aparezca cerca no establece el recorrido a pie desde un bloque concreto.",
-            "Abre el folleto de febrero y busca LOCATION PLAN y SITE PLAN. Revisa la flecha del norte, la leyenda y tu bloque antes de seguir una línea. HDB indica que las promociones e instalaciones están sujetas a cambios y aprobación urbanística. El dibujo no confirma que una ruta o instalación esté abierta hoy."
-          ],
-          "sources": [
-            {
-              "title": "HDB: folleto de Tampines Bliss, febrero de 2026",
-              "href": "https://assets.hdb.gov.sg/residential/buying-a-flat/finding-a-flat/sales-brochure/26FEBBTO_pdf_selection/tampines_bliss.pdf"
-            }
-          ]
-        },
-        {
-          "heading": "Prueba una ficha de bloque a destino",
-          "paragraphs": [
-            "Elige un trayecto habitual, como ir al colegio o al trabajo. Anota bloque, salida prevista, cruce, destino y punto pendiente de confirmar. Comprueba por separado el recorrido peatonal y el acceso al aparcamiento o zona de bajada. No deduzcas un tiempo garantizado del marcador aproximado.",
-            "Ejemplo ficticio: una familia compara 200A y 200C para un mismo destino y anota la ruta prevista desde cada uno. Un cruce sigue sin confirmar. Mantén la duda y contrástala con información oficial actual y una visita adecuada; no declares mejor un bloque solo porque su icono parezca más cercano."
-          ]
-        },
-        {
-          "heading": "Conserva el contexto de precios y esperas de febrero",
-          "paragraphs": [
-            "El anexo A de febrero de 2026 recoge 80 viviendas de tres habitaciones HDB por S$363,000–S$444,000 y 69 m² estimados, y 204 de cuatro habitaciones por S$481,000–S$600,000 y 94 m². Estos precios orientativos excluyen ayudas e incluyen acabados del suelo, puertas interiores y sanitarios. El precio real de una unidad puede variar.",
-            "La tabla clasifica Tampines Bliss como Standard y estima 23 meses de espera, desde el mes mediano de selección hasta la finalización prevista de los bloques. No son 23 meses desde hoy ni una fecha garantizada de llaves. El registro se comprobó el 27 de agosto de 2026; revisar la fuente de ubicación el 1 de diciembre de 2026 no actualiza toda la instantánea."
-          ],
-          "sources": [
-            {
-              "title": "HDB: anexo A, febrero de 2026",
-              "href": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-9012-flats-in-february-2026-bto-and-sbf-exercises/Annex-A.pdf"
-            }
-          ]
-        },
-        {
-          "heading": "Usa los servicios cercanos como punto de partida",
-          "paragraphs": [
-            "La lista existente incluye Tampines East MRT (DT33), Tampines Round Market and Food Centre en Block 137 Street 11, Tampines Mall, Chongzheng Primary School, el parque infantil de Harvey Crescent y las instalaciones deportivas de Tampines Secondary School. Street 11 pertenece a la dirección del mercado, no a los límites de Tampines Bliss indicados en el folleto.",
-            "Es una selección dentro de un contexto aproximado de 1 km, no un directorio completo, garantía de admisión ni zona peatonal verificada. Comprueba acceso, funcionamiento y ruta real. Los datos desconocidos siguen siendo neutrales. El mapa y las calculadoras son herramientas independientes; confirma condiciones, elegibilidad y detalles actuales con HDB."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Compara las necesidades reales del hogar",
-        "text": "Usa datos publicados para seleccionar ubicaciones. Conserva rutas e instalaciones no verificadas como preguntas, sin asignarles una valoración favorable o desfavorable.",
-        "href": "/",
-        "label": "Abrir el mapa comparativo"
-      },
-      "next": []
-    },
-    "fr": {
-      "category": "Emplacement du projet",
-      "title": "Tampines Bliss : emplacement, plan et données datées",
-      "description": "Selon la brochure HDB de février 2026, Tampines Bliss est bordé par Tampines Avenue 2 et Tampines Street 22. Consultez les plans officiels de situation et du site pour examiner le quartier et les immeubles ; le repère de notre carte est un point de contexte approximatif, pas une entrée ni une limite de parcelle.",
-      "answer": "Selon la brochure HDB de février 2026, Tampines Bliss est bordé par Tampines Avenue 2 et Tampines Street 22. Consultez les plans officiels de situation et du site pour examiner le quartier et les immeubles ; le repère de notre carte est un point de contexte approximatif, pas une entrée ni une limite de parcelle.",
-      "sections": [
-        {
-          "heading": "Deux plans pour deux questions",
-          "paragraphs": [
-            "Le plan de situation montre le quartier. Le plan du site identifie les blocs 200A, 200B et 200C, un parking à étages, des passages et des zones de dépose. Ces éléments répondent à des questions différentes : une station proche sur le dessin ne confirme pas le trajet à pied depuis un bloc précis.",
-            "Ouvrez la brochure de février et recherchez LOCATION PLAN et SITE PLAN. Vérifiez le nord, la légende et votre bloc avant de suivre une ligne. HDB précise que les aménagements représentés peuvent changer et restent soumis aux autorisations. Le dessin ne confirme pas qu’un trajet ou équipement est ouvert aujourd’hui."
-          ],
-          "sources": [
-            {
-              "title": "HDB : brochure Tampines Bliss, février 2026",
-              "href": "https://assets.hdb.gov.sg/residential/buying-a-flat/finding-a-flat/sales-brochure/26FEBBTO_pdf_selection/tampines_bliss.pdf"
-            }
-          ]
-        },
-        {
-          "heading": "Essayez une fiche bloc-destination",
-          "paragraphs": [
-            "Choisissez un trajet régulier, par exemple l’école ou le travail. Notez le bloc, la sortie prévue, la traversée, la destination et le point à confirmer. Vérifiez séparément le chemin piéton et l’accès au parking ou à la dépose. Ne déduisez pas une durée garantie du repère approximatif.",
-            "Exemple fictif : un ménage compare 200A et 200C pour la même destination et décrit les deux trajets envisagés. Une traversée reste à vérifier. Gardez cette question ouverte et consultez les informations officielles actuelles et le site lorsque cela convient ; ne préférez pas un bloc uniquement parce que son icône semble plus proche."
-          ]
-        },
-        {
-          "heading": "Conserver le contexte des prix et délais de février",
-          "paragraphs": [
-            "L’annexe A de février 2026 indique 80 appartements HDB de trois pièces à S$363,000–S$444,000 pour 69 m² estimés, et 204 de quatre pièces à S$481,000–S$600,000 pour 94 m². Ces prix indicatifs excluent les aides et comprennent revêtements de sol, portes intérieures et équipements sanitaires. Le prix réel d’un logement peut varier.",
-            "La même table classe Tampines Bliss en Standard et estime l’attente à 23 mois, du mois médian de sélection à l’achèvement prévu des blocs. Ce n’est ni un décompte à partir d’aujourd’hui ni une date de clés garantie. La fiche a été vérifiée le 27 août 2026 ; la vérification des sources de localisation du 1 décembre 2026 ne réaudite pas l’ensemble des données."
-          ],
-          "sources": [
-            {
-              "title": "HDB : annexe A, février 2026",
-              "href": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-9012-flats-in-february-2026-bto-and-sbf-exercises/Annex-A.pdf"
-            }
-          ]
-        },
-        {
-          "heading": "Une liste d’équipements pour commencer",
-          "paragraphs": [
-            "La liste existante comprend Tampines East MRT (DT33), Tampines Round Market and Food Centre à Block 137 Street 11, Tampines Mall, Chongzheng Primary School, l’aire de jeux de Harvey Crescent et les installations sportives de Tampines Secondary School. Street 11 fait partie de l’adresse du marché, pas des limites de Tampines Bliss données par la brochure.",
-            "Il s’agit d’une sélection dans un contexte approximatif de 1 km, pas d’un annuaire exhaustif, d’une admission garantie ou d’un périmètre piéton vérifié. Contrôlez accès, fonctionnement et trajet réel. Les inconnues restent neutres. Carte et calculateurs sont des outils indépendants ; confirmez conditions, éligibilité et données actuelles auprès de HDB."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Comparer les besoins réels du ménage",
-        "text": "Utilisez les données publiées pour présélectionner les lieux. Gardez les trajets et équipements non vérifiés comme questions ouvertes, sans leur attribuer une note positive ou négative.",
-        "href": "/",
-        "label": "Ouvrir la carte comparative"
-      },
-      "next": []
-    },
-    "de": {
-      "category": "Projektlage",
-      "title": "Tampines Bliss: Lage, Lageplan und datierte Projektdaten",
-      "description": "Laut HDB-Broschüre vom Februar 2026 wird Tampines Bliss von Tampines Avenue 2 und Tampines Street 22 begrenzt. Prüfen Sie Umgebung und einzelne Blöcke anhand der amtlichen Übersichts- und Grundstückspläne; unser Kartenpunkt ist eine ungefähre Orientierung, kein Eingang und keine Grundstücksgrenze.",
-      "answer": "Laut HDB-Broschüre vom Februar 2026 wird Tampines Bliss von Tampines Avenue 2 und Tampines Street 22 begrenzt. Prüfen Sie Umgebung und einzelne Blöcke anhand der amtlichen Übersichts- und Grundstückspläne; unser Kartenpunkt ist eine ungefähre Orientierung, kein Eingang und keine Grundstücksgrenze.",
-      "sections": [
-        {
-          "heading": "Zwei Pläne für unterschiedliche Fragen",
-          "paragraphs": [
-            "Der Übersichtsplan zeigt das weitere Umfeld. Der Grundstücksplan kennzeichnet die Blöcke 200A, 200B und 200C, ein Parkhaus, Verbindungswege und Vorfahrten. Diese Ebenen sind verschieden: Eine eingezeichnete nahe Station bestätigt keinen Fußweg von einem bestimmten Block.",
-            "Öffnen Sie die Februar-Broschüre und suchen Sie LOCATION PLAN und SITE PLAN. Prüfen Sie Nordpfeil, Legende und Block, bevor Sie einer Linie folgen. Laut HDB können sich dargestellte Anlagen ändern und unterliegen der Planungsgenehmigung. Die Zeichnung bestätigt nicht, dass ein Weg oder eine Einrichtung heute offen ist."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Tampines-Bliss-Broschüre, Februar 2026",
-              "href": "https://assets.hdb.gov.sg/residential/buying-a-flat/finding-a-flat/sales-brochure/26FEBBTO_pdf_selection/tampines_bliss.pdf"
-            }
-          ]
-        },
-        {
-          "heading": "Eine Block-Ziel-Liste ausprobieren",
-          "paragraphs": [
-            "Wählen Sie einen regelmäßigen Weg, etwa zur Schule oder Arbeit. Notieren Sie Block, vorgesehenen Ausgang, Querung, Ziel und offenen Prüfpunkt. Prüfen Sie Fußweg und Parkhauszufahrt oder Vorfahrt getrennt. Leiten Sie aus dem ungefähren Kartenpunkt keine zugesicherte Fahr- oder Gehzeit ab.",
-            "Fiktives Beispiel: Ein Haushalt vergleicht 200A und 200C für dasselbe Ziel und hält beide vorgesehenen Wege fest. Eine Querung ist ungeklärt. Halten Sie diese Frage offen und prüfen Sie aktuelle amtliche Informationen sowie den Ort, soweit sinnvoll; ein näher wirkendes Kartensymbol macht keinen Block automatisch besser."
-          ]
-        },
-        {
-          "heading": "Februar-Preise und Wartezeit richtig einordnen",
-          "paragraphs": [
-            "Anhang A vom Februar 2026 nennt 80 HDB-Dreizimmerwohnungen für S$363,000–S$444,000 mit geschätzt 69 m² und 204 Vierzimmerwohnungen für S$481,000–S$600,000 mit 94 m². Die Richtpreise schließen Zuschüsse aus und enthalten Bodenbeläge, Innentüren und Sanitärausstattung. Tatsächliche Wohnungspreise können abweichen.",
-            "Die Tabelle ordnet Tampines Bliss als Standard ein und schätzt die Wartezeit auf 23 Monate, vom mittleren Auswahlmonat bis zur geplanten Fertigstellung der Blöcke. Das sind weder 23 Monate ab heute noch ein garantierter Schlüsseltermin. Der Projektdatensatz wurde am 27. August 2026 geprüft; die Lagequellenprüfung vom 1. Dezember 2026 ist keine neue Gesamtprüfung."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Anhang A, Februar 2026",
-              "href": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-9012-flats-in-february-2026-bto-and-sbf-exercises/Annex-A.pdf"
-            }
-          ]
-        },
-        {
-          "heading": "Die Ausstattungsliste als Ausgangspunkt nutzen",
-          "paragraphs": [
-            "Die bestehende Umgebungsliste umfasst Tampines East MRT (DT33), Tampines Round Market and Food Centre bei Block 137 Street 11, Tampines Mall, Chongzheng Primary School, den Spielplatz Harvey Crescent und Sportanlagen der Tampines Secondary School. Street 11 gehört zur Marktadresse und ist keine in der Broschüre genannte Projektgrenze.",
-            "Dies ist eine Auswahl im ungefähren 1-km-Kontext, kein vollständiges Verzeichnis, keine Aufnahmegarantie und kein geprüfter Fußwegeinzugsbereich. Prüfen Sie Zugang, Betrieb und tatsächliche Wege. Unbekannte Angaben bleiben neutral. Karte und Rechner sind unabhängige Planungshilfen; aktuelle Bedingungen, Berechtigung und Projektdetails bestätigt HDB."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Die tatsächlichen Haushaltsbedürfnisse vergleichen",
-        "text": "Nutzen Sie veröffentlichte Daten zur Standortauswahl. Nicht geprüfte Wege und Einrichtungen bleiben offene Fragen und erhalten keine positive oder negative Wertung.",
-        "href": "/",
-        "label": "Vergleichskarte öffnen"
-      },
-      "next": []
-    },
     "zh-Hans": {
       "category": "项目位置",
       "title": "Tampines Bliss：位置、总平面图与有日期的项目资料",
@@ -276,6 +111,116 @@
         "text": "用已公布事实筛选位置。未核实的路线与设施应保留为问题，不直接赋予正面或负面评分。",
         "href": "/",
         "label": "打开比较地图"
+      },
+      "next": []
+    },
+    "ms": {
+      "category": "Lokasi projek",
+      "title": "Tampines Bliss, lokasi, pelan tapak dan fakta projek mengikut tarikh",
+      "description": "Menurut brosur HDB Februari 2026, Tampines Bliss bersempadan dengan Tampines Avenue 2 dan Tampines Street 22. Semak pelan lokasi dan tapak rasmi. Penanda peta hanya anggaran.",
+      "answer": "Menurut brosur HDB Februari 2026, Tampines Bliss bersempadan dengan Tampines Avenue 2 dan Tampines Street 22. Gunakan pelan lokasi dan tapak rasmi untuk melihat sekitar dan setiap blok. Penanda anggaran di sini tidak menunjukkan pintu masuk atau sempadan.",
+      "sections": [
+        {
+          "heading": "Dua pelan, dua kegunaan",
+          "paragraphs": [
+            "Pelan lokasi menunjukkan kawasan sekitar. Pelan tapak menunjukkan blok 200A, 200B dan 200C, tempat letak kereta bertingkat, laluan penghubung dan tempat menurunkan penumpang. Stesen berdekatan belum menerangkan laluan berjalan dari blok tertentu.",
+            "Cari LOCATION PLAN dan SITE PLAN dalam brosur Februari. Periksa arah utara, petunjuk dan blok anda. Menurut HDB, pembangunan dan kemudahan tertakluk pada perubahan serta kelulusan perancangan. Semak sendiri sama ada sudah dibuka."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Brosur Tampines Bliss Februari 2026",
+              "href": "https://assets.hdb.gov.sg/residential/buying-a-flat/finding-a-flat/sales-brochure/26FEBBTO_pdf_selection/tampines_bliss.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "Jejaki perjalanan dari blok",
+          "paragraphs": [
+            "Pilih perjalanan rutin seperti ke sekolah atau tempat kerja. Catat blok, pintu keluar, lintasan, destinasi dan soalan. Bezakan laluan pejalan kaki daripada laluan kereta. Jangan kira masa perjalanan berdasarkan penanda anggaran.",
+            "Contohnya, bandingkan laluan dari 200A dan 200C ke destinasi sama. Jika satu lintasan belum jelas, semak maklumat rasmi terkini dan lawati tapak apabila sesuai. Ikon lebih dekat tidak semestinya bermakna laluan lebih baik."
+          ]
+        },
+        {
+          "heading": "Harga dan tempoh menunggu Februari",
+          "paragraphs": [
+            "Lampiran A Februari 2026 menyenaraikan 80 flat tiga bilik sekitar 69 m² pada S$363,000–S$444,000 dan 204 flat empat bilik sekitar 94 m² pada S$481,000–S$600,000. Harga petunjuk sebelum geran termasuk kemasan lantai, pintu dalaman dan kelengkapan sanitari. Harga unit sebenar boleh berbeza.",
+            "Jadual itu mengelaskan Tampines Bliss sebagai Standard. Anggaran 23 bulan dikira dari bulan median pemilihan hingga jangkaan siap blok. Ia tidak bermula hari ini atau menjamin tarikh kunci. Rekod asal disemak 27 Ogos 2026. Semakan lokasi 1 Disember 2026 tidak meliputi semua data."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Lampiran A Februari 2026",
+              "href": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-9012-flats-in-february-2026-bto-and-sbf-exercises/Annex-A.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "Kemudahan sekitar",
+          "paragraphs": [
+            "Senarai termasuk MRT Tampines East (DT33), Tampines Round Market and Food Centre di Blok 137 Street 11, Tampines Mall, Chongzheng Primary School, taman permainan Harvey Crescent dan kemudahan sukan Tampines Secondary School. Street 11 ialah alamat pasar, bukannya sempadan projek dalam brosur.",
+            "Pilihan sekitar 1 km ini tidak menyeluruh dan tidak menjamin kemasukan atau jarak berjalan. Semak akses, waktu operasi dan laluan keluarga. Maklumat tidak diketahui kekal neutral. Peta dan kalkulator bebas membantu perancangan. Sahkan syarat, kelayakan dan projek dengan HDB."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Bandingkan keperluan keluarga",
+        "text": "Senaraikan lokasi berdasarkan fakta diterbitkan. Tandakan laluan dan kemudahan belum disahkan sebagai soalan tanpa memberi markah.",
+        "href": "/",
+        "label": "Buka peta perbandingan"
+      },
+      "next": []
+    },
+    "ta": {
+      "category": "திட்ட இடம்",
+      "title": "Tampines Bliss அமைவிடம், தள வரைபடம், தேதியிட்ட விவரங்கள்",
+      "description": "பிப்ரவரி 2026 HDB கையேட்டின்படி Tampines Bliss எல்லையில் Tampines Avenue 2 மற்றும் Tampines Street 22 உள்ளன. அதிகாரபூர்வ இட, தள வரைபடங்களைப் பாருங்கள். இங்குள்ள குறி தோராயமானது.",
+      "answer": "பிப்ரவரி 2026 HDB கையேட்டின்படி Tampines Bliss எல்லையில் Tampines Avenue 2 மற்றும் Tampines Street 22 உள்ளன. சுற்றுப்பகுதியையும் ஒவ்வொரு புளோக்கையும் அதிகாரபூர்வ இட, தள வரைபடங்களில் பாருங்கள். இங்குள்ள தோராயக் குறி நுழைவாயிலையோ எல்லையையோ காட்டாது.",
+      "sections": [
+        {
+          "heading": "இரு வரைபடங்களின் பயன்",
+          "paragraphs": [
+            "இட வரைபடம் சுற்றுப்புறத்தைக் காட்டும். தள வரைபடத்தில் புளோக்குகள் 200A, 200B, 200C, பலமாடி வாகன நிறுத்தம், இணைப்புப் பாதைகள், பயணிகள் இறங்குமிடங்கள் உள்ளன. அருகில் நிலையம் தெரிந்தாலும் குறிப்பிட்ட புளோக்கின் நடைப்பாதை தெரியாது.",
+            "பிப்ரவரி கையேட்டில் LOCATION PLAN, SITE PLAN பகுதிகளைத் தேடுங்கள். வடக்கு அம்பு, குறியீட்டு விளக்கம், உங்கள் புளோக்கைப் பாருங்கள். HDB படி வசதிகள், கட்டுமானங்கள் மாறலாம். திட்ட ஒப்புதலும் தேவை. பாதையும் வசதியும் திறந்துள்ளதா எனத் தனியே பாருங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Tampines Bliss பிப்ரவரி 2026 கையேடு",
+              "href": "https://assets.hdb.gov.sg/residential/buying-a-flat/finding-a-flat/sales-brochure/26FEBBTO_pdf_selection/tampines_bliss.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "புளோக்கிலிருந்து பயணம்",
+          "paragraphs": [
+            "பள்ளி அல்லது வேலைக்குச் செல்லும் வழியில் புளோக், வெளியேறும் இடம், சாலைக் கடப்பு, சேருமிடம், கேள்வியைக் குறியுங்கள். வாகன வழியிலிருந்து நடைப்பாதையைப் பிரியுங்கள். தோராயக் குறியால் பயண நேரத்தைத் தீர்மானிக்காதீர்கள்.",
+            "உதாரணமாக 200A, 200C இலிருந்து ஒரே இடத்துக்கான வழிகளை ஒப்பிடுங்கள். ஒரு கடப்பு தெரியாவிட்டால் நடப்புத் தகவலைச் சரிபார்த்து ஏற்றபோது நேரில் பாருங்கள். வரைபடத்தில் அருகில் தெரிவதால் மட்டும் சிறந்தது எனக் கொள்ளாதீர்கள்."
+          ]
+        },
+        {
+          "heading": "பிப்ரவரி விலையும் காத்திருப்பும்",
+          "paragraphs": [
+            "பிப்ரவரி 2026 இணைப்பு A-வில் சுமார் 69 m² கொண்ட 80 மூவறை வீடுகள் S$363,000–S$444,000, சுமார் 94 m² கொண்ட 204 நான்கறை வீடுகள் S$481,000–S$600,000 என உள்ளன. மானியம் கழிக்காத மதிப்பீட்டில் தரைப் பூச்சு, உட்கதவுகள், சுகாதாரப் பொருத்துகள் அடங்கும். தனி வீட்டு விலை மாறலாம்.",
+            "அட்டவணையில் Tampines Bliss வகை Standard. தேர்வுக் காலத்தின் நடு மாதத்திலிருந்து புளோக் முடியும் எனக் கணித்த காலம்வரை 23 மாதங்கள். இன்றிலிருந்து கணக்கிடவோ சாவி தேதியை உறுதிசெய்யவோ முடியாது. அசல் பதிவு 27 ஆகஸ்ட் 2026 அன்று சரிபார்க்கப்பட்டது. 1 டிசம்பர் 2026 சோதனை இட ஆதாரங்களுக்கு மட்டும்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · பிப்ரவரி 2026 இணைப்பு A",
+              "href": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-9012-flats-in-february-2026-bto-and-sbf-exercises/Annex-A.pdf"
+            }
+          ]
+        },
+        {
+          "heading": "சுற்றுப்புற வசதிகள்",
+          "paragraphs": [
+            "பட்டியலில் Tampines East MRT (DT33), புளோக் 137 Street 11-ல் உள்ள Tampines Round Market and Food Centre சந்தை, Tampines Mall, Chongzheng Primary School, Harvey Crescent விளையாட்டிடம், Tampines Secondary School விளையாட்டு வசதிகள் உள்ளன. Street 11 சந்தையின் முகவரி. அது திட்ட எல்லையல்ல.",
+            "சுமார் 1 கி.மீ. சுற்றுப்பட்டியல் முழுமையானதல்ல. சேர்க்கையோ நடைத் தொலைவோ உறுதியில்லை. அணுகல், நேரம், குடும்பப் பாதையைப் பாருங்கள். தெரியாதவை நடுநிலையில் இருக்கும். வரைபடம், கணிப்பான்கள் திட்டமிட உதவும். விதிகள், தகுதி, விவரங்களை HDB-யிடம் கேளுங்கள்."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "குடும்பத் தேவைகளை ஒப்பிடுங்கள்",
+        "text": "வெளியான தகவலால் இடங்களைத் தேருங்கள். உறுதியற்ற வழி, வசதிகளுக்கு மதிப்பெண் தராமல் கேள்வியாக வையுங்கள்.",
+        "href": "/",
+        "label": "ஒப்பீட்டு வரைபடம்"
       },
       "next": []
     }

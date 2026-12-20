@@ -1,5 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { LanguageLinks } from '@/components/LanguageLinks';
+import { GuideDirectory } from '@/components/GuideDirectory';
+import { homeAlternates, homePaths } from '@/lib/languages';
 
 const hdbProcess = 'https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat';
 const hdbModes = 'https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/modes-of-sales';
@@ -7,20 +10,20 @@ const hdbModes = 'https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-
 export const metadata: Metadata = {
   title: '新加坡 BTO 地图与项目筛选工具',
   description: '用 Where To BTO 按通勤、预算、附近设施和预计等待时间筛选新加坡 BTO 项目。未公布的数据会标记为未知。',
-  alternates: { canonical: '/zh', languages: { 'en-SG': '/', 'zh-Hans': '/zh', 'x-default': '/' } },
+  alternates: { canonical: '/zh', languages: homeAlternates },
   openGraph: {
     title: '新加坡 BTO 地图与项目筛选工具 | Where To BTO',
     description: '按通勤、预算、附近设施和预计等待时间筛选新加坡 BTO 项目。',
     url: '/zh',
     locale: 'zh_CN',
-    alternateLocale: ['en_SG'],
+    alternateLocale: ['en_SG', 'ms_SG', 'ta_SG'],
     type: 'website',
   },
 };
 
 export default function ChineseLandingPage() {
   return <main className="content-main narrow-content" lang="zh-Hans">
-    <nav className="breadcrumbs" aria-label="面包屑导航"><Link href="/">English</Link><span>/</span><span>简体中文</span></nav>
+    <LanguageLinks current="zh-Hans" paths={homePaths} label="语言" />
     <header className="content-hero">
       <p className="data-line">Where To BTO · 新加坡组屋项目筛选工具</p>
       <h1>按家庭实际需求比较新加坡 BTO 项目</h1>
@@ -31,6 +34,7 @@ export default function ChineseLandingPage() {
       </div>
     </header>
 
+    <GuideDirectory language="zh-Hans" />
     <section className="content-section">
       <h2>四项筛选条件</h2>
       <div className="article-body">
@@ -65,6 +69,6 @@ export default function ChineseLandingPage() {
         <li><div><strong>新加坡建屋发展局（HDB）</strong><span>BTO、SBF 与开放预订的销售方式</span></div><a href={hdbModes} rel="noreferrer">Modes of Sale ↗</a></li>
       </ul>
     </section>
-    <aside className="content-callout"><h2>本页语言范围</h2><p>本页是 Where To BTO 的简体中文产品介绍。互动地图、项目记录和资金工具目前为英文界面；点击后会进入相应英文页面。</p><Link className="secondary-link" href="/">返回英文首页</Link></aside>
+    <aside className="content-callout"><h2>本页语言范围</h2><p>本页是 Where To BTO 的简体中文产品介绍。互动地图、项目目录和资金工具目前为英文界面。</p><Link className="secondary-link" href="/">返回英文首页</Link></aside>
   </main>;
 }

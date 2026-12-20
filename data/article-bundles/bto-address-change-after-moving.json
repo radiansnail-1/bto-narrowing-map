@@ -94,276 +94,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Mudanza",
-      "title": "Mudarte al BTO: cuándo y cómo actualizar la dirección del IC",
-      "description": "Distingue la mudanza de la entrega de llaves y registra la solicitud a ICA, los consentimientos, la verificación del PIN y la etiqueta.",
-      "answer": "Para titulares de IC, ICA exige comunicar el cambio de dirección dentro de los 28 días posteriores a la mudanza. Actualiza después de instalarte; recoger las llaves no equivale a mudarte. Usa el servicio oficial y sigue por separado la solicitud, los consentimientos del grupo, el PIN y la etiqueta de dirección.",
-      "sections": [
-        {
-          "heading": "Parte de la mudanza real, no de la cita de llaves",
-          "paragraphs": [
-            "Anota por separado cuándo recoges las llaves y cuándo te mudas. Puedes recibir la vivienda mientras continúan las reformas u otros preparativos. La guía vigente de ICA dice que actualices solo después de mudarte; su FAQ da a los titulares de IC 28 días para comunicar el cambio. Si tu situación o plazo no están claros, consulta a ICA cuanto antes."
-          ],
-          "sources": [
-            {
-              "title": "ICA: preguntas frecuentes",
-              "href": "https://ask.gov.sg/ica/questions/clvvpo7u70035kx4ga9i9ln3a?from=quicklinks"
-            }
-          ]
-        },
-        {
-          "heading": "Usa el canal oficial de forma privada",
-          "paragraphs": [
-            "Empieza en la página actual de cambio de dirección de ICA y sigue sus instrucciones de Singpass. No incluyas números de identidad, credenciales ni el PIN recibido por correo en listas compartidas de reforma ni en este sitio. El registro de preparación necesita un estado y una siguiente acción, no copias de datos sensibles."
-          ],
-          "sources": [
-            {
-              "title": "ICA: servicio actual de cambio de dirección",
-              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
-            }
-          ]
-        },
-        {
-          "heading": "Comprueba a cada persona de una solicitud de grupo",
-          "paragraphs": [
-            "ICA permite que quien cambia su propia dirección incluya hasta cuatro personas que se mudan a esa misma dirección. Cada participante debe consentir mediante el servicio dentro de los cinco días siguientes al SMS. El anuncio de 2025 indica que quien no consienta a tiempo no tendrá su dirección actualizada mediante esa solicitud. Un envío no completa el trámite de toda la familia."
-          ],
-          "sources": [
-            {
-              "title": "ICA: trámite de grupo de 2025",
-              "href": "https://www.ica.gov.sg/about-ica/news-and-publications/media-room/new-feature-in-electronic-change-of-address-service-from-15-august-2025"
-            }
-          ]
-        },
-        {
-          "heading": "Distingue el PIN del resultado",
-          "paragraphs": [
-            "La persona principal recibe una carta con PIN en la nueva dirección y lo verifica mediante el servicio oficial. Consulta el estado y, para las solicitudes aceptadas, sigue las instrucciones de la etiqueta enviada por correo. ICA indica que contactes con ella si el PIN no llega después de cinco días laborables. Enviar la solicitud no es el resultado final."
-          ],
-          "sources": [
-            {
-              "title": "ICA: servicio actual de cambio de dirección",
-              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
-            }
-          ]
-        },
-        {
-          "heading": "Lleva un registro breve de finalización",
-          "paragraphs": [
-            "Usa filas para fecha de mudanza, envío, cada consentimiento necesario, verificación del PIN, estado y etiqueta. Añade fecha de la prueba, responsable y siguiente acción. Ejemplo ficticio: una familia ha enviado la solicitud de grupo, pero falta un consentimiento. Mantén esa fila abierta y resuélvela con ICA; una entrega de muebles próxima no completa el cambio."
-          ]
-        },
-        {
-          "heading": "Revisa las demás cuentas individualmente",
-          "paragraphs": [
-            "ICA enlaza la lista de organismos participantes en OSCARS. Consulta la lista actual y confirma por separado los registros importantes con proveedores, como el banco o la aseguradora; no supongas que todas las cuentas se actualizan automáticamente. Where To BTO organiza preguntas de preparación. No recoge datos de identidad, presenta solicitudes ni confirma el cumplimiento de tus obligaciones legales."
-          ],
-          "sources": [
-            {
-              "title": "ICA: servicio actual de cambio de dirección",
-              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Gestiona los suministros por separado",
-        "text": "Actualizar un registro de identidad no confirma los arreglos de electricidad, agua o gas.",
-        "label": "Revisar la preparación de suministros",
-        "href": "/guides/bto-utilities-before-renovation"
-      },
-      "next": [
-        {
-          "title": "Preparar la cita de entrega de llaves",
-          "href": "/guides/bto-key-collection-preparation"
-        },
-        {
-          "title": "Registrar defectos antes de reformar",
-          "href": "/guides/bto-defects-before-renovation"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Emménagement",
-      "title": "Emménager dans un BTO : quand et comment modifier l’adresse de l’IC",
-      "description": "Distinguez l’emménagement de la remise des clés, puis suivez déclaration ICA, consentements, vérification du PIN et autocollant.",
-      "answer": "Pour les titulaires de IC, ICA exige de déclarer le changement d’adresse dans les 28 jours suivant l’emménagement. Modifiez l’adresse après avoir emménagé ; la remise des clés ne vaut pas emménagement. Utilisez le service officiel et suivez séparément dépôt, consentements du groupe, PIN et autocollant d’adresse.",
-      "sections": [
-        {
-          "heading": "Partir de l’emménagement réel, pas du rendez-vous des clés",
-          "paragraphs": [
-            "Notez séparément la remise des clés et l’emménagement réel. Le logement peut être livré alors que les travaux ou préparatifs continuent. Les consignes actuelles d’ICA demandent une modification seulement après l’emménagement ; sa FAQ donne aux titulaires de IC 28 jours pour déclarer le changement. Si votre situation ou délai est incertain, contactez rapidement ICA."
-          ],
-          "sources": [
-            {
-              "title": "ICA : questions fréquentes",
-              "href": "https://ask.gov.sg/ica/questions/clvvpo7u70035kx4ga9i9ln3a?from=quicklinks"
-            }
-          ]
-        },
-        {
-          "heading": "Utiliser le canal officiel en privé",
-          "paragraphs": [
-            "Partez de la page actuelle de changement d’adresse d’ICA et suivez les instructions Singpass. Gardez numéros d’identité, identifiants et PIN postal hors des tableaux de rénovation partagés et de ce site. Votre suivi nécessite un statut et une prochaine action, pas des copies de données sensibles."
-          ],
-          "sources": [
-            {
-              "title": "ICA : service actuel de changement d’adresse",
-              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
-            }
-          ]
-        },
-        {
-          "heading": "Vérifier chaque personne d’une demande groupée",
-          "paragraphs": [
-            "ICA permet au demandeur principal qui change sa propre adresse d’inclure jusqu’à quatre personnes emménageant à cette même adresse. Chaque participant doit consentir via le service dans les cinq jours suivant le SMS. L’annonce de 2025 précise que, sans consentement à temps, son adresse ne sera pas modifiée par cette demande. Un seul dépôt ne clôt pas le dossier de tout le foyer."
-          ],
-          "sources": [
-            {
-              "title": "ICA : procédure groupée de 2025",
-              "href": "https://www.ica.gov.sg/about-ica/news-and-publications/media-room/new-feature-in-electronic-change-of-address-service-from-15-august-2025"
-            }
-          ]
-        },
-        {
-          "heading": "Séparer le PIN du résultat",
-          "paragraphs": [
-            "Le demandeur principal reçoit un courrier PIN à la nouvelle adresse et le vérifie via le service officiel. Consultez le statut ; pour les demandes acceptées, suivez les instructions de l’autocollant postal. ICA demande de la contacter si le courrier PIN n’arrive pas après cinq jours ouvrés. Un dépôt seul ne constitue pas le résultat final."
-          ],
-          "sources": [
-            {
-              "title": "ICA : service actuel de changement d’adresse",
-              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
-            }
-          ]
-        },
-        {
-          "heading": "Tenir un bref suivi de clôture",
-          "paragraphs": [
-            "Prévoyez des lignes pour emménagement, dépôt, chaque consentement requis, vérification PIN, statut et autocollant. Ajoutez date du justificatif, responsable et prochaine action. Exemple fictif : le foyer a déposé une demande groupée, mais un consentement manque. Laissez cette ligne ouverte et résolvez-la avec ICA ; une livraison de meubles imminente ne termine pas la modification."
-          ]
-        },
-        {
-          "heading": "Vérifier les autres comptes individuellement",
-          "paragraphs": [
-            "ICA fournit la liste des organismes participant à OSCARS. Consultez la liste actuelle et confirmez séparément les dossiers importants auprès des prestataires, comme banque ou assureur ; ne supposez pas que tous les comptes changent automatiquement. Where To BTO organise les questions de préparation. Il ne collecte pas de données d’identité, ne dépose pas de déclarations et ne confirme pas le respect de vos obligations légales."
-          ],
-          "sources": [
-            {
-              "title": "ICA : service actuel de changement d’adresse",
-              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Traiter les fournitures séparément",
-        "text": "Modifier un registre d’identité ne confirme pas les dispositions d’électricité, d’eau ou de gaz.",
-        "label": "Revoir la préparation des fournitures",
-        "href": "/guides/bto-utilities-before-renovation"
-      },
-      "next": [
-        {
-          "title": "Préparer le rendez-vous des clés",
-          "href": "/guides/bto-key-collection-preparation"
-        },
-        {
-          "title": "Documenter les défauts avant travaux",
-          "href": "/guides/bto-defects-before-renovation"
-        }
-      ]
-    },
-    "de": {
-      "category": "Einzug",
-      "title": "Einzug in die BTO-Wohnung: wann und wie die IC-Adresse ändern?",
-      "description": "Trennen Sie Einzug und Schlüsselübergabe und verfolgen Sie ICA-Meldung, Zustimmungen, PIN-Prüfung und Adressaufkleber.",
-      "answer": "IC-Inhaber müssen ICA einen Adresswechsel innerhalb von 28 Tagen nach dem Einzug melden. Ändern Sie die Adresse nach dem tatsächlichen Einzug; die Schlüsselübergabe ist nicht dasselbe. Nutzen Sie den offiziellen Dienst und verfolgen Sie Antrag, Gruppenzustimmungen, PIN-Prüfung und Adressaufkleber getrennt.",
-      "sections": [
-        {
-          "heading": "Vom tatsächlichen Einzug ausgehen",
-          "paragraphs": [
-            "Notieren Sie Schlüsselübergabe und tatsächlichen Einzug getrennt. Eine Wohnung kann übergeben sein, während Renovierung oder andere Vorbereitungen laufen. ICA verlangt die Änderung erst nach dem Einzug; laut aktueller FAQ haben IC-Inhaber 28 Tage für die Meldung. Fragen Sie ICA zeitnah, wenn Ihr Fall oder Ihre Frist unklar ist."
-          ],
-          "sources": [
-            {
-              "title": "ICA: häufige Fragen",
-              "href": "https://ask.gov.sg/ica/questions/clvvpo7u70035kx4ga9i9ln3a?from=quicklinks"
-            }
-          ]
-        },
-        {
-          "heading": "Den offiziellen Weg vertraulich nutzen",
-          "paragraphs": [
-            "Beginnen Sie auf ICAs aktueller Seite zur Adressänderung und folgen Sie den Singpass-Anweisungen. Identitätsnummern, Zugangsdaten und die postalische PIN gehören weder in gemeinsame Renovierungslisten noch auf diese Website. Für Ihre Planung reichen Status und nächster Schritt statt sensibler Identitätskopien."
-          ],
-          "sources": [
-            {
-              "title": "ICA: aktueller Dienst zur Adressänderung",
-              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
-            }
-          ]
-        },
-        {
-          "heading": "Jede Person im Gruppenantrag prüfen",
-          "paragraphs": [
-            "Wer seine eigene Adresse ändert, kann laut ICA bis zu vier Personen aufnehmen, die an dieselbe Adresse ziehen. Jede weitere Person muss innerhalb von fünf Tagen nach der SMS über den Dienst zustimmen. Laut Mitteilung von 2025 wird die Adresse ohne rechtzeitige Zustimmung durch diesen Antrag nicht geändert. Ein abgeschickter Antrag erledigt nicht automatisch den gesamten Haushalt."
-          ],
-          "sources": [
-            {
-              "title": "ICA: Gruppenverfahren von 2025",
-              "href": "https://www.ica.gov.sg/about-ica/news-and-publications/media-room/new-feature-in-electronic-change-of-address-service-from-15-august-2025"
-            }
-          ]
-        },
-        {
-          "heading": "PIN und Ergebnis getrennt verfolgen",
-          "paragraphs": [
-            "Der Hauptantragsteller erhält eine PIN per Post an die neue Adresse und bestätigt sie im offiziellen Dienst. Prüfen Sie den Status und folgen Sie bei erfolgreicher Bearbeitung den Anweisungen zum zugesandten Adressaufkleber. ICA bittet um Kontakt, wenn der PIN-Brief nach fünf Arbeitstagen nicht angekommen ist. Die Einreichung allein ist noch kein endgültiges Ergebnis."
-          ],
-          "sources": [
-            {
-              "title": "ICA: aktueller Dienst zur Adressänderung",
-              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
-            }
-          ]
-        },
-        {
-          "heading": "Eine kurze Abschlussübersicht führen",
-          "paragraphs": [
-            "Nutzen Sie Zeilen für Einzug, Einreichung, jede erforderliche Zustimmung, PIN-Prüfung, Status und Aufkleber. Ergänzen Sie Nachweisdatum, verantwortliche Person und nächsten Schritt. Fiktives Beispiel: Der Haushalt hat den Gruppenantrag eingereicht, eine Zustimmung fehlt noch. Lassen Sie die Zeile offen und klären Sie sie mit ICA; eine bevorstehende Möbellieferung erledigt die Adressänderung nicht."
-          ]
-        },
-        {
-          "heading": "Weitere Konten einzeln prüfen",
-          "paragraphs": [
-            "ICA verlinkt die Liste der OSCARS-Teilnehmer. Prüfen Sie diese aktuell und bestätigen Sie wichtige Daten getrennt mit Anbietern wie Bank oder Versicherung. Nehmen Sie keine automatische Änderung sämtlicher Konten an. Where To BTO ordnet Planungsfragen. Es erhebt keine Identitätsdaten, reicht keine Meldungen ein und bestätigt nicht die Erfüllung Ihrer gesetzlichen Pflichten."
-          ],
-          "sources": [
-            {
-              "title": "ICA: aktueller Dienst zur Adressänderung",
-              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Versorgung gesondert behandeln",
-        "text": "Eine geänderte Identitätsadresse bestätigt keine Strom-, Wasser- oder Gasvereinbarungen.",
-        "label": "Versorgungsvorbereitung prüfen",
-        "href": "/guides/bto-utilities-before-renovation"
-      },
-      "next": [
-        {
-          "title": "Termin zur Schlüsselübergabe vorbereiten",
-          "href": "/guides/bto-key-collection-preparation"
-        },
-        {
-          "title": "Mängel vor der Renovierung dokumentieren",
-          "href": "/guides/bto-defects-before-renovation"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "入住准备",
       "title": "搬入 BTO 后，何时及如何更新身份证住址？",
@@ -450,6 +180,186 @@
         },
         {
           "title": "装修前记录缺陷",
+          "href": "/guides/bto-defects-before-renovation"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Berpindah masuk",
+      "title": "Bila dan bagaimana mengemas kini alamat IC selepas berpindah ke flat BTO",
+      "description": "Catat tarikh berpindah, laporan ICA, persetujuan keluarga, pengesahan PIN dan pelekat alamat.",
+      "answer": "Pemegang IC perlu melaporkan perubahan alamat kepada ICA dalam 28 hari selepas berpindah masuk. Kira dari tarikh berpindah, bukan hari mengambil kunci. Gunakan khidmat rasmi dan semak setiap peringkat secara berasingan.",
+      "sections": [
+        {
+          "heading": "Catat tarikh sebenar berpindah",
+          "paragraphs": [
+            "Catat kedua-dua tarikh kerana kerja ubah suai mungkin masih berjalan selepas serahan kunci. ICA meminta anda mengemas kini alamat hanya selepas berpindah. Soalan lazimnya menetapkan 28 hari. Jika ragu tentang tempoh itu, segera hubungi ICA."
+          ],
+          "sources": [
+            {
+              "title": "Soalan lazim ICA",
+              "href": "https://ask.gov.sg/ica/questions/clvvpo7u70035kx4ga9i9ln3a?from=quicklinks"
+            }
+          ]
+        },
+        {
+          "heading": "Lindungi maklumat peribadi",
+          "paragraphs": [
+            "Ikut arahan Singpass di laman pertukaran alamat ICA. Catat status dan tindakan seterusnya sahaja. Jangan simpan nombor IC, butiran log masuk atau PIN yang dipos dalam fail ubah suai bersama atau di sini."
+          ],
+          "sources": [
+            {
+              "title": "Khidmat alamat ICA",
+              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
+            }
+          ]
+        },
+        {
+          "heading": "Semak setiap pemohon",
+          "paragraphs": [
+            "Pemohon utama yang menukar alamat sendiri boleh menyertakan sehingga empat orang yang berpindah ke alamat sama. Setiap orang perlu memberi persetujuan melalui khidmat itu dalam lima hari selepas SMS. Menurut pengumuman ICA 2025, alamat sesiapa yang terlewat tidak dikemas kini melalui permohonan itu."
+          ],
+          "sources": [
+            {
+              "title": "ICA · Permohonan berkumpulan 2025",
+              "href": "https://www.ica.gov.sg/about-ica/news-and-publications/media-room/new-feature-in-electronic-change-of-address-service-from-15-august-2025"
+            }
+          ]
+        },
+        {
+          "heading": "Sahkan PIN dan semak keputusan",
+          "paragraphs": [
+            "Pemohon utama menerima PIN di alamat baharu dan mengesahkannya melalui khidmat rasmi. Hubungi ICA jika surat belum tiba selepas lima hari bekerja. Semak status permohonan. Selepas berjaya, ikut arahan untuk pelekat alamat yang dipos."
+          ],
+          "sources": [
+            {
+              "title": "Khidmat alamat ICA",
+              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
+            }
+          ]
+        },
+        {
+          "heading": "Simpan rekod ringkas",
+          "paragraphs": [
+            "Asingkan tarikh pindah, laporan, setiap persetujuan, pengesahan PIN, status dan pelekat. Catat tarikh bukti, orang yang bertanggungjawab dan tindakan berikutnya. Contohnya, jika satu persetujuan masih tertunggak, susuli dengan ICA walaupun perabot bakal tiba."
+          ]
+        },
+        {
+          "heading": "Semak akaun lain satu demi satu",
+          "paragraphs": [
+            "Rujuk senarai agensi OSCARS di laman ICA. Sahkan rekod bank dan insurans sendiri kerana sesetengah akaun mungkin tidak berubah secara automatik. Where To BTO membantu perancangan sahaja. Kami tidak mengumpul butiran IC, menghantar laporan atau mengesahkan pematuhan undang-undang."
+          ],
+          "sources": [
+            {
+              "title": "Khidmat alamat ICA",
+              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Urus utiliti secara berasingan",
+        "text": "Perubahan alamat IC tidak mengesahkan bekalan elektrik, air atau gas.",
+        "label": "Semak persediaan utiliti",
+        "href": "/guides/bto-utilities-before-renovation"
+      },
+      "next": [
+        {
+          "title": "Bersedia mengambil kunci",
+          "href": "/guides/bto-key-collection-preparation"
+        },
+        {
+          "title": "Rekod kecacatan sebelum ubah suai",
+          "href": "/guides/bto-defects-before-renovation"
+        }
+      ]
+    },
+    "ta": {
+      "category": "குடிபுகுதல்",
+      "title": "BTO வீட்டில் குடியேறியபின் அடையாள அட்டை முகவரியை மாற்றுவது எப்படி?",
+      "description": "குடிபுகுந்த தேதி, ICA பதிவு, குடும்பத்தினரின் ஒப்புதல், PIN சரிபார்ப்பு, முகவரி ஒட்டு வில்லை ஆகியவற்றைக் கண்காணியுங்கள்.",
+      "answer": "புதிய வீட்டில் குடியேறிய 28 நாட்களுக்குள் அடையாள அட்டை வைத்திருப்போர் முகவரி மாற்றத்தை ICA-விடம் தெரிவிக்க வேண்டும். சாவி வாங்கிய தேதியிலிருந்து கணக்கிட வேண்டாம். அதிகாரபூர்வச் சேவையில் ஒவ்வொரு படியையும் சரிபாருங்கள்.",
+      "sections": [
+        {
+          "heading": "குடியேறிய தேதியைக் குறியுங்கள்",
+          "paragraphs": [
+            "சாவி கிடைத்தபின் சீரமைப்பு தொடரலாம். இரு தேதிகளையும் தனித்தனியாக எழுதுங்கள். குடியேறிய பிறகே மாற்றம் செய்யுமாறு ICA கூறுகிறது. அதன் கேள்வி பதில் பகுதி 28 நாட்கள் அவகாசம் அளிக்கிறது. சந்தேகம் இருந்தால் உடனே ICA-வை அணுகுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "ICA கேள்வி பதில்கள்",
+              "href": "https://ask.gov.sg/ica/questions/clvvpo7u70035kx4ga9i9ln3a?from=quicklinks"
+            }
+          ]
+        },
+        {
+          "heading": "தனி விவரங்களைப் பாதுகாக்கவும்",
+          "paragraphs": [
+            "ICA முகவரி மாற்றப் பக்கத்தில் Singpass வழிமுறைகளைப் பின்பற்றுங்கள். நிலையும் அடுத்த நடவடிக்கையும் போதும். பகிரும் சீரமைப்புப் பட்டியலிலோ இத்தளத்திலோ அடையாள எண், உள்நுழைவு விவரம், தபாலில் வந்த PIN ஆகியவற்றைச் சேமிக்காதீர்கள்."
+          ],
+          "sources": [
+            {
+              "title": "ICA முகவரிச் சேவை",
+              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
+            }
+          ]
+        },
+        {
+          "heading": "ஒவ்வொருவரின் ஒப்புதலும் தேவை",
+          "paragraphs": [
+            "தன் முகவரியை மாற்றுபவர் அதே வீட்டுக்கு வரும் மேலும் நால்வரைச் சேர்க்கலாம். குறுஞ்செய்தி வந்த ஐந்து நாட்களுக்குள் ஒவ்வொருவரும் சேவையில் ஒப்புதல் தர வேண்டும். தாமதிப்பவரின் முகவரி அந்த விண்ணப்பம் மூலம் மாறாது என ICA 2025-ல் அறிவித்தது."
+          ],
+          "sources": [
+            {
+              "title": "ICA குழு விண்ணப்ப நடைமுறை 2025",
+              "href": "https://www.ica.gov.sg/about-ica/news-and-publications/media-room/new-feature-in-electronic-change-of-address-service-from-15-august-2025"
+            }
+          ]
+        },
+        {
+          "heading": "PIN சரிபார்ப்பும் முடிவும்",
+          "paragraphs": [
+            "புதிய முகவரிக்கு வரும் PIN-ஐ முதன்மை விண்ணப்பதாரர் அதிகாரபூர்வச் சேவையில் சரிபார்க்க வேண்டும். ஐந்து வேலை நாட்களுக்குப் பிறகும் கடிதம் வராவிட்டால் ICA-வை அணுகுங்கள். நிலையைப் பாருங்கள். வெற்றி பெற்றால் தபாலில் வரும் முகவரி ஒட்டு வில்லைக்கான வழிமுறைகளைப் பின்பற்றுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "ICA முகவரிச் சேவை",
+              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
+            }
+          ]
+        },
+        {
+          "heading": "சிறு பட்டியல் வைத்திருங்கள்",
+          "paragraphs": [
+            "குடியேற்றம், பதிவு, ஒவ்வோர் ஒப்புதல், PIN, நிலை, ஒட்டு வில்லை எனத் தனி வரிகளில் தேதி, பொறுப்பாளர், அடுத்த செயலை எழுதுங்கள். எடுத்துக்காட்டாக, தளவாடங்கள் நாளையே வந்தாலும் ஒருவர் ஒப்புதல் தரவில்லை என்றால் ICA-விடம் தொடர்ந்து விசாரியுங்கள்."
+          ]
+        },
+        {
+          "heading": "மற்ற கணக்குகளையும் சரிபார்க்கவும்",
+          "paragraphs": [
+            "ICA-வின் OSCARS அமைப்புப் பட்டியலைப் பாருங்கள். எல்லாக் கணக்குகளும் தானாக மாறும் என்று கருதாமல் வங்கியிலும் காப்புறுதி நிறுவனத்திலும் உறுதிப்படுத்துங்கள். Where To BTO திட்டமிட உதவுகிறது. அடையாள விவரங்களைச் சேகரிப்பதோ, பதிவு செய்வதோ, சட்டக் கடமைகளை உறுதி செய்வதோ இல்லை."
+          ],
+          "sources": [
+            {
+              "title": "ICA முகவரிச் சேவை",
+              "href": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/change-of-residential-address-on-identity-card"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "பயனீட்டுச் சேவைகள் தனி",
+        "text": "முகவரி மாறினாலும் மின்சாரம், தண்ணீர், எரிவாயு ஏற்பாடுகளைத் தனியே உறுதிப்படுத்துங்கள்.",
+        "label": "சேவைகளுக்குத் தயாராகுங்கள்",
+        "href": "/guides/bto-utilities-before-renovation"
+      },
+      "next": [
+        {
+          "title": "சாவி பெறத் தயாராகுங்கள்",
+          "href": "/guides/bto-key-collection-preparation"
+        },
+        {
+          "title": "சீரமைப்புக்கு முன் குறைகளைப் பதிவு செய்யுங்கள்",
           "href": "/guides/bto-defects-before-renovation"
         }
       ]
