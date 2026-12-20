@@ -14,6 +14,7 @@ import { amenityById } from '@/data/amenities';
 import { btoProjects } from '@/data/bto-projects';
 import { DATA_CHECKED_DATE } from '@/data/sources';
 import { AMENITY_GROUP_ORDER, AMENITY_GROUPS } from '@/lib/amenity-groups';
+import { prefetchMapAssets } from '@/lib/map-prefetch';
 import { matchAllProjects, projectOpacity } from '@/lib/matching';
 import { filterProjectsByLaunchStatus } from '@/lib/results';
 import { QUESTIONS_VIEW, RESULTS_VIEW, closeAmenity, closeProject, flowKindOf, openAmenity, openProject, type PanelView } from '@/lib/panel-view';
@@ -32,6 +33,9 @@ export function BtoExplorer() {
   const mapRegion = useRef<HTMLDivElement>(null);
   const tray = useRef<HTMLDivElement>(null);
   const requestedShortlistAddition = useRef<string | null>(null);
+  useEffect(() => {
+    void prefetchMapAssets().catch(() => {});
+  }, []);
   useEffect(() => {
     const media = window.matchMedia('(max-width: 1023px)');
     const update = () => setIsMobile(media.matches);

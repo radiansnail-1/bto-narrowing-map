@@ -1,5 +1,4 @@
 import { test, expect } from '@playwright/test';
-import { mkdirSync } from 'node:fs';
 
 const path = '/guides/cpf-oa-reserve-for-bto';
 const title = 'Should you keep $20,000 in CPF OA for your BTO?';
@@ -24,18 +23,7 @@ for (const width of [390, 1440]) {
     await expect(page.locator('.article-body a')).toHaveCount(6);
     for (const href of await page.locator('.article-body a').evaluateAll(links => links.map(link => (link as HTMLAnchorElement).href))) expect(new URL(href).hostname).toBe('www.cpf.gov.sg');
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
-    mkdirSync('test-results', { recursive: true });
-    await page.screenshot({ path: `test-results/oa-reserve-${width}-hero.png` });
     expect(await page.locator('.content-shell').evaluate(element => element.scrollWidth)).toBe(width);
-    for (const [index, section] of (await page.locator('.article-body section').all()).entries()) {
-      await section.evaluate(element => {
-        const shell = element.closest('.content-shell')!;
-        const header = document.querySelector('.site-header')!;
-        shell.scrollTop += element.getBoundingClientRect().top - header.getBoundingClientRect().bottom - 16;
-      });
-      await page.screenshot({ path: `test-results/oa-reserve-${width}-section-${index + 1}.png` });
-    }
-    await page.locator('.content-shell').evaluate(element => { element.scrollTop = 0; });
     await page.keyboard.press('Tab');
     const firstFocus = await page.evaluate(() => ({ tag: document.activeElement?.tagName, outline: getComputedStyle(document.activeElement!).outlineStyle }));
     expect(firstFocus.tag).toBe('A');
@@ -44,8 +32,6 @@ for (const width of [390, 1440]) {
     await roadmap.focus();
     await expect(roadmap).toBeFocused();
     expect((await roadmap.boundingBox())!.width).toBeGreaterThan(0);
-    mkdirSync('test-results', { recursive: true });
-    await page.screenshot({ path: `test-results/oa-reserve-${width}.png`, fullPage: true });
     await page.keyboard.press('Enter');
     await expect(page.getByRole('heading', { level: 1, name: 'BTO funding roadmap' })).toBeVisible();
     await page.getByText('Advanced assumptions · fees and reserves', { exact: true }).click();

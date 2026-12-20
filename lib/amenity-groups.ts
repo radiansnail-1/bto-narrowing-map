@@ -9,7 +9,7 @@ import type { AmenityCategory, AmenityGroup } from '@/lib/types';
  * uses red, orange or pink. `text` colours meet WCAG AA (≥ 4.5:1) on white and on `tint`;
  * `map` colours are tuned for the dark scene background.
  */
-export interface AmenityGroupPalette {
+interface AmenityGroupPalette {
   /** Text/border colour on white and on the group's tint. */
   text: string;
   /** Saturated swatch for dots, icons and rings on light surfaces (decorative, paired with a border). */
@@ -22,7 +22,7 @@ export interface AmenityGroupPalette {
   border: string;
 }
 
-export interface AmenityGroupDefinition {
+interface AmenityGroupDefinition {
   id: AmenityGroup;
   label: string;
   /** Short label for legends and chips. */
@@ -108,7 +108,7 @@ export function isAmenityGroup(value: unknown): value is AmenityGroup {
   return typeof value === 'string' && (AMENITY_GROUP_ORDER as string[]).includes(value);
 }
 
-export function isAmenityCategory(value: unknown): value is AmenityCategory {
+function isAmenityCategory(value: unknown): value is AmenityCategory {
   return typeof value === 'string' && (AMENITY_CATEGORIES as string[]).includes(value);
 }
 

@@ -2,13 +2,10 @@ import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
   testDir: './e2e',
-  // The real map geometry is intentionally loaded in E2E; allow slower software WebGL runners room to finish.
   timeout: 60_000,
-  // Concurrent software-WebGL scenes compete for the runner's limited CPU.
-  workers: 1,
+  workers: process.env.CI ? 4 : undefined,
   use: {
     baseURL: 'http://127.0.0.1:3000',
-    // Full Chromium can use the local GPU; headless-shell forces slow software GL.
     channel: 'chromium',
     trace: 'retain-on-failure',
   },
@@ -17,5 +14,18 @@ export default defineConfig({
     url: 'http://127.0.0.1:3000',
     reuseExistingServer: !process.env.CI,
   },
-  projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
+  projects: [
+    {
+      name: 'content',
+      testMatch: ['languages.spec.ts', 'roadmap.spec.ts', 'runtime-packaging.spec.ts'],
+      fullyParallel: true,
+      use: { ...devices['Desktop Chrome'] },
+    },
+    {
+      name: 'webgl',
+      testMatch: ['explorer.spec.ts', 'map-rendering.spec.ts', 'mobile.spec.ts', 'oa-reserve.spec.ts'],
+      fullyParallel: false,
+      use: { ...devices['Desktop Chrome'] },
+    },
+  ],
 });

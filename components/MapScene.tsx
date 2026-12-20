@@ -2,9 +2,7 @@
 
 import { Html, OrbitControls } from '@react-three/drei';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { Bloom, EffectComposer, SMAA, ToneMapping, Vignette } from '@react-three/postprocessing';
-import { ToneMappingMode } from 'postprocessing';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { amenities } from '@/data/amenities';
 import { AMENITY_GROUPS } from '@/lib/amenity-groups';
@@ -37,7 +35,17 @@ interface MapSceneProps {
 }
 
 const BACKGROUND = '#050b12';
-// Explicitly enabled only for the CI test build; normal production exposes no test API.
+const STATION_COLOR = new THREE.Color('#dffaff').multiplyScalar(1.25);
+const MBS_CROWN_COLOR = new THREE.Color('#ffe7c0').multiplyScalar(1.3);
+const FLYER_RIM_COLOR = new THREE.Color('#bfe9ef').multiplyScalar(1.4);
+const MERLION_GLOW_COLOR = new THREE.Color('#e8fbff').multiplyScalar(1.6);
+const SUPERTREE_CANOPY_COLOR = new THREE.Color('#c9a1ff').multiplyScalar(1.5);
+const CLUSTER_RING_SELECTED_COLOR = new THREE.Color('#ffc9b3').multiplyScalar(1.5);
+const SELECTION_RING_COLOR = new THREE.Color('#ffe2d6').multiplyScalar(1.3);
+const ONE_KM_RING_COLOR = new THREE.Color('#ffb7a6').multiplyScalar(1.2);
+const CUSTOM_PIN_COLOR = new THREE.Color('#f5bd6a').multiplyScalar(1.4);
+const SHADOW_LIGHT_OFFSET = new THREE.Vector3(-24, 34, 20);
+const MapEffects = lazy(() => import('@/components/MapEffects'));
 const exposeMapTestApi = process.env.NODE_ENV !== 'production' || process.env.NEXT_PUBLIC_MAP_TEST_API === '1';
 
 type FocusUniform = { value: THREE.Vector4 };
@@ -233,7 +241,7 @@ function Infrastructure({ assets, shared }: { assets: MapAssets; shared: SharedU
       {layers.map((layer, i) => <mesh key={i} geometry={layer.geometry} material={layer.material} raycast={skip} />)}
       <instancedMesh ref={stations} args={[undefined, undefined, assets.rail.stations.length]} raycast={skip}>
         <cylinderGeometry args={[0.02, 0.02, 0.014, 10]} />
-        <meshBasicMaterial color={new THREE.Color('#dffaff').multiplyScalar(1.25)} toneMapped={false} />
+        <meshBasicMaterial color={STATION_COLOR} toneMapped={false} />
       </instancedMesh>
     </group>
   );
@@ -258,10 +266,10 @@ function Landmarks() {
       <group position={[MBS[0], 0, MBS[1]]} rotation={[0, -0.55, 0]}>
         {[-0.105, 0, 0.105].map((x, i) => <mesh key={i} position={[x, towerHeight / 2, 0]} rotation={[0, 0, (i - 1) * 0.045]} castShadow><boxGeometry args={[0.06, towerHeight, 0.05]} />{glass}</mesh>)}
         <mesh position={[0.02, towerHeight + 0.03, 0]} castShadow><boxGeometry args={[0.36, 0.05, 0.062]} /><meshStandardMaterial color="#d8cdb2" roughness={0.45} metalness={0.4} /></mesh>
-        <mesh position={[0.02, towerHeight + 0.062, 0]}><boxGeometry args={[0.34, 0.012, 0.05]} /><meshBasicMaterial color={new THREE.Color('#ffe7c0').multiplyScalar(1.3)} toneMapped={false} /></mesh>
+        <mesh position={[0.02, towerHeight + 0.062, 0]}><boxGeometry args={[0.34, 0.012, 0.05]} /><meshBasicMaterial color={MBS_CROWN_COLOR} toneMapped={false} /></mesh>
       </group>
       <group position={[FLYER[0], 0, FLYER[1]]} rotation={[0, 0.9, 0]} scale={[0.62, 0.8, 0.62]}>
-        <mesh position={[0, 0.3, 0]}><torusGeometry args={[0.28, 0.012, 8, 56]} /><meshBasicMaterial color={new THREE.Color('#bfe9ef').multiplyScalar(1.4)} toneMapped={false} /></mesh>
+        <mesh position={[0, 0.3, 0]}><torusGeometry args={[0.28, 0.012, 8, 56]} /><meshBasicMaterial color={FLYER_RIM_COLOR} toneMapped={false} /></mesh>
         <mesh position={[0, 0.3, 0]}><torusGeometry args={[0.2, 0.005, 6, 40]} /><meshBasicMaterial color="#6f9aa0" /></mesh>
         {[0, 1, 2].map((i) => <mesh key={i} position={[0, 0.3, 0]} rotation={[0, 0, (i * Math.PI) / 3]}><boxGeometry args={[0.56, 0.006, 0.006]} /><meshBasicMaterial color="#7fa5aa" /></mesh>)}
         <mesh position={[-0.09, 0.15, 0]} rotation={[0, 0, 0.55]}><boxGeometry args={[0.014, 0.34, 0.014]} /><meshStandardMaterial color="#5b7378" /></mesh>
@@ -273,13 +281,13 @@ function Landmarks() {
       </group>
       <group position={[MERLION[0], 0, MERLION[1]]}>
         <mesh position={[0, 0.03, 0]}><coneGeometry args={[0.014, 0.06, 8]} /><meshStandardMaterial color="#bcd3cd" roughness={0.5} /></mesh>
-        <mesh position={[0, 0.064, 0]}><sphereGeometry args={[0.008, 8, 6]} /><meshBasicMaterial color={new THREE.Color('#e8fbff').multiplyScalar(1.6)} toneMapped={false} /></mesh>
+        <mesh position={[0, 0.064, 0]}><sphereGeometry args={[0.008, 8, 6]} /><meshBasicMaterial color={MERLION_GLOW_COLOR} toneMapped={false} /></mesh>
       </group>
       <group position={[SUPERTREES[0], 0, SUPERTREES[1]]}>
         {[[0, 0, 0.13], [0.05, 0.03, 0.1], [-0.045, 0.035, 0.11], [0.02, -0.05, 0.085], [-0.03, -0.045, 0.095]].map(([x, z, h], i) => (
           <group key={i} position={[x, 0, z]}>
             <mesh position={[0, h / 2, 0]}><cylinderGeometry args={[0.006, 0.012, h, 6]} /><meshStandardMaterial color="#6d5a72" roughness={0.9} /></mesh>
-            <mesh position={[0, h, 0]} rotation={[Math.PI, 0, 0]}><coneGeometry args={[0.028, 0.035, 8, 1, true]} /><meshBasicMaterial color={new THREE.Color('#c9a1ff').multiplyScalar(1.5)} toneMapped={false} side={THREE.DoubleSide} transparent opacity={0.85} /></mesh>
+            <mesh position={[0, h, 0]} rotation={[Math.PI, 0, 0]}><coneGeometry args={[0.028, 0.035, 8, 1, true]} /><meshBasicMaterial color={SUPERTREE_CANOPY_COLOR} toneMapped={false} side={THREE.DoubleSide} transparent opacity={0.85} /></mesh>
           </group>
         ))}
       </group>
@@ -315,11 +323,11 @@ function BtoCluster({ project, match, selected, pinMode, onSelect, onGroundSelec
         <meshBasicMaterial transparent opacity={0} depthWrite={false} colorWrite={false} />
       </mesh>
       {CLUSTER_LAYOUT.map(([x, z, w, d, h], i) => <mesh key={i} position={[x, (h * (0.85 + hash01(project.id + i) * 0.3)) / 2, z]} material={material} castShadow><boxGeometry args={[w, h * (0.85 + hash01(project.id + i) * 0.3), d]} /></mesh>)}
-      <mesh position={[0, 0.03, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.2, selected ? 0.232 : 0.212, 48]} /><meshBasicMaterial color={selected ? new THREE.Color('#ffc9b3').multiplyScalar(1.5) : '#ff6a63'} transparent opacity={selected ? 0.95 : 0.25 + opacity * 0.45} side={THREE.DoubleSide} toneMapped={false} depthWrite={false} /></mesh>
-      {selected && <mesh name={`selection-ring-${project.id}`} position={[0, 0.032, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.26, 0.272, 64]} /><meshBasicMaterial color={new THREE.Color('#ffe2d6').multiplyScalar(1.3)} transparent opacity={0.9} side={THREE.DoubleSide} toneMapped={false} depthWrite={false} /></mesh>}
+      <mesh position={[0, 0.03, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.2, selected ? 0.232 : 0.212, 48]} /><meshBasicMaterial color={selected ? CLUSTER_RING_SELECTED_COLOR : '#ff6a63'} transparent opacity={selected ? 0.95 : 0.25 + opacity * 0.45} side={THREE.DoubleSide} toneMapped={false} depthWrite={false} /></mesh>
+      {selected && <mesh name={`selection-ring-${project.id}`} position={[0, 0.032, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.26, 0.272, 64]} /><meshBasicMaterial color={SELECTION_RING_COLOR} transparent opacity={0.9} side={THREE.DoubleSide} toneMapped={false} depthWrite={false} /></mesh>}
       {selected && <group name={`approximate-1km-context-${project.id}`} userData={{ approximateRadiusKm: 1 }} rotation={[0, -rotation, 0]}>
         <mesh position={[0, 0.026, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[ONE_KM_SCENE_RADIUS, 96]} /><meshBasicMaterial color="#ff5a4f" transparent opacity={0.03} side={THREE.DoubleSide} depthWrite={false} /></mesh>
-        <mesh position={[0, 0.028, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[ONE_KM_SCENE_RADIUS - 0.009, ONE_KM_SCENE_RADIUS, 128]} /><meshBasicMaterial color={new THREE.Color('#ffb7a6').multiplyScalar(1.2)} transparent opacity={0.85} side={THREE.DoubleSide} depthWrite={false} toneMapped={false} /></mesh>
+        <mesh position={[0, 0.028, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[ONE_KM_SCENE_RADIUS - 0.009, ONE_KM_SCENE_RADIUS, 128]} /><meshBasicMaterial color={ONE_KM_RING_COLOR} transparent opacity={0.85} side={THREE.DoubleSide} depthWrite={false} toneMapped={false} /></mesh>
         <mesh position={[0, 0.027, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[ONE_KM_SCENE_RADIUS - 0.06, ONE_KM_SCENE_RADIUS - 0.009, 128]} /><meshBasicMaterial color="#ff8b7c" transparent opacity={0.08} side={THREE.DoubleSide} depthWrite={false} /></mesh>
       </group>}
     </group>
@@ -376,7 +384,7 @@ function Markers({ customPin }: { customPin: [number, number] | null }) {
   return (
     <group>
       {workHubs.map((hub) => <group key={hub.id} position={[hub.position[0], 0, hub.position[1]]}><mesh position={[0, 0.09, 0]}><cylinderGeometry args={[0.014, 0.024, 0.18, 8]} /><meshBasicMaterial color="#f5f1db" transparent opacity={0.85} /></mesh><mesh position={[0, 0.03, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.035, 0.045, 20]} /><meshBasicMaterial color="#e8c986" transparent opacity={0.6} side={THREE.DoubleSide} depthWrite={false} /></mesh></group>)}
-      {customPin && <group position={[customPin[0], 0, customPin[1]]}><mesh position={[0, 0.14, 0]}><cylinderGeometry args={[0.016, 0.026, 0.28, 8]} /><meshBasicMaterial color={new THREE.Color('#f5bd6a').multiplyScalar(1.4)} toneMapped={false} /></mesh><mesh position={[0, 0.03, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.05, 0.065, 24]} /><meshBasicMaterial color="#f5bd6a" transparent opacity={0.8} side={THREE.DoubleSide} depthWrite={false} /></mesh></group>}
+      {customPin && <group position={[customPin[0], 0, customPin[1]]}><mesh position={[0, 0.14, 0]}><cylinderGeometry args={[0.016, 0.026, 0.28, 8]} /><meshBasicMaterial color={CUSTOM_PIN_COLOR} toneMapped={false} /></mesh><mesh position={[0, 0.03, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[0.05, 0.065, 24]} /><meshBasicMaterial color="#f5bd6a" transparent opacity={0.8} side={THREE.DoubleSide} depthWrite={false} /></mesh></group>}
     </group>
   );
 }
@@ -390,9 +398,27 @@ const DISTRICT_LABELS: Record<string, string> = {
   'TAMPINES': 'Tampines', 'BEDOK': 'Bedok', 'GEYLANG': 'Geylang', 'JURONG WEST': 'Jurong', 'TENGAH': 'Tengah', 'BUKIT MERAH': 'Bukit Merah', 'DOWNTOWN CORE': 'CBD · Marina Bay', 'CHANGI': 'Changi', 'TUAS': 'Tuas', 'CENTRAL WATER CATCHMENT': 'Central Catchment',
 };
 
+function labelZoomBucket(rawZoom: number): number {
+  if (rawZoom <= 22) return 16;
+  if (rawZoom <= 40) return 30;
+  if (rawZoom <= 58) return 50;
+  if (rawZoom <= 70) return 70;
+  if (rawZoom <= 125) return 100;
+  if (rawZoom <= 200) return 160;
+  if (rawZoom <= 320) return 260;
+  return 400;
+}
+
 function Labels({ assets, matches, selectedProjectId, pinMode, launchStatusFilter, onProjectSelect }: { assets: MapAssets; matches: Record<string, ProjectMatch>; selectedProjectId: string | null; pinMode: boolean; launchStatusFilter: MapSceneProps['launchStatusFilter']; onProjectSelect: (id: string) => void }) {
   const [zoom, setZoom] = useState(30);
-  useFrame(({ camera }) => { const z = Math.round((camera as THREE.OrthographicCamera).zoom); if (Math.abs(z - zoom) > Math.max(2, zoom * 0.08)) setZoom(z); });
+  const zoomRef = useRef(30);
+  useFrame(({ camera }) => {
+    const nextBucket = labelZoomBucket((camera as THREE.OrthographicCamera).zoom);
+    if (nextBucket !== zoomRef.current) {
+      zoomRef.current = nextBucket;
+      setZoom(nextBucket);
+    }
+  });
   const focused = zoom > 70;
   const mapped = btoProjects.filter((project) => project.position !== null && (launchStatusFilter === 'all' || project.launchStatus === launchStatusFilter));
   const visibleProjects: typeof mapped = [];
@@ -640,26 +666,40 @@ function CameraRig({ selectedPosition, shared, lite, touch, resetKey }: { resetK
 function ShadowRig({ selectedPosition, shadows }: { selectedPosition: [number, number] | null; shadows: boolean }) {
   const light = useRef<THREE.DirectionalLight>(null);
   const targetRef = useRef<THREE.Object3D>(new THREE.Object3D());
+  const invalidate = useThree((state) => state.invalidate);
+  const selectedX = selectedPosition?.[0] ?? null;
+  const selectedZ = selectedPosition?.[1] ?? null;
   useEffect(() => {
     const l = light.current;
     if (!l) return;
     l.target = targetRef.current;
-    l.shadow.camera.near = 1; l.shadow.camera.far = 140;
-    l.shadow.bias = -0.00035; l.shadow.normalBias = 0.025;
+    l.shadow.camera.near = 1;
+    l.shadow.camera.far = 140;
+    l.shadow.bias = -0.00035;
+    l.shadow.normalBias = 0.025;
   }, []);
-  useFrame(() => {
+  useEffect(() => {
     const l = light.current;
     if (!l) return;
-    // Tighten the shadow frustum around the selected neighbourhood for crisper contact shadows.
-    const extent = selectedPosition ? 5 : 30;
+    const extent = selectedX !== null && selectedZ !== null ? 5 : 30;
     const cam = l.shadow.camera;
-    if (cam.left !== -extent) { cam.left = -extent; cam.right = extent; cam.top = extent; cam.bottom = -extent; cam.updateProjectionMatrix(); }
-    const focusPoint = selectedPosition ? new THREE.Vector3(selectedPosition[0], 0, selectedPosition[1]) : OVERVIEW_TARGET;
-    targetRef.current.position.copy(focusPoint);
+    if (cam.left !== -extent) {
+      cam.left = -extent;
+      cam.right = extent;
+      cam.top = extent;
+      cam.bottom = -extent;
+      cam.updateProjectionMatrix();
+    }
+    if (selectedX !== null && selectedZ !== null) targetRef.current.position.set(selectedX, 0, selectedZ);
+    else targetRef.current.position.copy(OVERVIEW_TARGET);
     targetRef.current.updateMatrixWorld();
-    l.position.copy(focusPoint).add(new THREE.Vector3(-24, 34, 20));
-  });
-  return <><directionalLight ref={light} color="#f6e4cc" intensity={1.7} castShadow={shadows} shadow-mapSize-width={4096} shadow-mapSize-height={4096} /><primitive object={targetRef.current} /></>;
+    l.position.copy(targetRef.current.position).add(SHADOW_LIGHT_OFFSET);
+    if (shadows) {
+      l.shadow.needsUpdate = true;
+      invalidate();
+    }
+  }, [selectedX, selectedZ, shadows, invalidate]);
+  return <><directionalLight ref={light} color="#f6e4cc" intensity={1.7} castShadow={shadows} shadow-mapSize-width={2048} shadow-mapSize-height={2048} /><primitive object={targetRef.current} /></>;
 }
 
 /* ----------------------------------------------------------------------------------------------- */
@@ -714,12 +754,7 @@ function SceneContents({ matches, visibleGroups, selectedProjectId, customPin, p
       {assets && <Labels assets={assets} matches={matches} selectedProjectId={selectedProjectId} pinMode={pinMode} launchStatusFilter={launchStatusFilter} onProjectSelect={onProjectSelect} />}
       <CameraRig selectedPosition={selectedProject?.position ?? null} shared={shared} lite={quality.lite} touch={quality.touch} resetKey={resetKey} />
       <OrbitControls makeDefault touches={{ ONE: THREE.TOUCH.PAN, TWO: THREE.TOUCH.DOLLY_ROTATE }} enabled={!pinMode} enableDamping dampingFactor={0.09} enableZoom={quality.touch} minZoom={3} maxZoom={520} minPolarAngle={0.3} maxPolarAngle={1.35} screenSpacePanning={false} />
-      {effects && <EffectComposer multisampling={0}>
-        <Bloom mipmapBlur luminanceThreshold={0.8} luminanceSmoothing={0.2} intensity={0.55} radius={0.5} />
-        <ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
-        <SMAA />
-        <Vignette eskil={false} offset={0.22} darkness={0.62} />
-      </EffectComposer>}
+      {effects && <Suspense fallback={null}><MapEffects /></Suspense>}
     </>
   );
 }
@@ -727,17 +762,16 @@ function SceneContents({ matches, visibleGroups, selectedProjectId, customPin, p
 export function MapScene(props: MapSceneProps) {
   const [ready, setReady] = useState(false);
   const [resetKey, setResetKey] = useState(0);
-  const [quality, setQuality] = useState<Quality | null>(null);
-  useEffect(() => { setQuality(detectQuality()); }, []);
+  const [quality] = useState<Quality>(() => detectQuality());
   useEffect(() => { document.body.style.cursor = 'default'; return () => { document.body.style.cursor = 'default'; }; }, [props.pinMode]);
   const selectedProject = btoProjects.find((project) => project.id === props.selectedProjectId);
   const boundaryState = !selectedProject ? 'overview' : selectedProject.position ? 'approximate-1km' : 'unavailable';
   const onReady = useMemo(() => () => setReady(true), []);
   return (
-    <div className={`map-canvas ${props.pinMode ? 'is-pin-mode' : ''}`} aria-label="Interactive cinematic map of Singapore BTO locations" data-testid="map-boundary-state" data-boundary-state={boundaryState} data-map-ready={ready ? 'true' : 'false'} data-map-quality={quality ? (quality.effects ? 'full' : 'lite') : 'pending'}>
-      {quality && <Canvas orthographic frameloop="demand" shadows={quality.shadows ? { type: THREE.PCFSoftShadowMap } : false} dpr={quality.dpr} gl={{ antialias: !quality.effects, powerPreference: 'high-performance', stencil: false }} camera={{ position: [0, 36, 48], zoom: 30, near: 0.5, far: 220 }}>
+    <div className={`map-canvas ${props.pinMode ? 'is-pin-mode' : ''}`} aria-label="Interactive cinematic map of Singapore BTO locations" data-testid="map-boundary-state" data-boundary-state={boundaryState} data-map-ready={ready ? 'true' : 'false'} data-map-quality={quality.effects ? 'full' : 'lite'}>
+      <Canvas orthographic frameloop="demand" shadows={quality.shadows ? { type: THREE.PCFSoftShadowMap } : false} dpr={quality.dpr} gl={{ antialias: !quality.effects, powerPreference: 'high-performance', stencil: false }} camera={{ position: [0, 36, 48], zoom: 30, near: 0.5, far: 220 }}>
         <SceneContents {...props} onReady={onReady} quality={quality} resetKey={resetKey} />
-      </Canvas>}
+      </Canvas>
       {!ready && <span className="map-loading-status" role="status">Loading map…</span>}
       <div className="map-touch-controls">
         {props.pinMode ? <button type="button" onClick={props.onCancelPin}>Cancel pin</button> : <button type="button" onClick={() => setResetKey((key) => key + 1)}>Reset view</button>}

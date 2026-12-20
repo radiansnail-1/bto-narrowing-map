@@ -21,22 +21,22 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+      - id: playwright-version
+        run: echo "version=$(node -p "require('./node_modules/@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: playwright-cache
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.playwright-version.outputs.version }}
       - run: npx playwright install --with-deps chromium
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+      - run: npx playwright install-deps chromium
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
       - run: npm run lint
       - run: npm run test
       - run: npm run build
-      - run: npm run test:e2e
-      # Keep the diagnostic camera API out of the ordinary production output.
-      - run: env -u NEXT_PUBLIC_MAP_TEST_API npm run build
-      - uses: actions/upload-artifact@v4
-        with:
-          name: oa-reserve-publication-evidence
-          path: |
-            test-results/oa-reserve-*.png
-            .next/server/app/**/cpf-oa-reserve-for-bto.html
-          include-hidden-files: true
-          if-no-files-found: error
-          retention-days: 7
+      - run: npx playwright test --project=content --workers=4
+      - run: npx playwright test --project=webgl --workers=2
       - uses: actions/upload-artifact@v4
         if: failure()
         with:

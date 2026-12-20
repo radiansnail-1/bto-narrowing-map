@@ -10,7 +10,7 @@ import { workHubs } from '@/data/work-hubs';
  * - awaiting:  no confirmed failure, at least one answered criterion is unknown (unpublished fact)
  * - tradeoffs: at least one confirmed failure, regardless of unknowns
  */
-export type ResultBucket = 'fits' | 'awaiting' | 'tradeoffs';
+type ResultBucket = 'fits' | 'awaiting' | 'tradeoffs';
 
 export const RESULT_BUCKETS: ReadonlyArray<{ id: ResultBucket; title: string; description: string }> = [
   { id: 'fits', title: 'Fits all criteria', description: 'Every answered criterion is a confirmed pass.' },
@@ -24,7 +24,7 @@ export function filterProjectsByLaunchStatus(projects: BtoProject[], filter: Lau
   return filter === 'all' ? projects : projects.filter((project) => project.launchStatus === filter);
 }
 
-export function criterionStatuses(match: ProjectMatch): MatchStatus[] {
+function criterionStatuses(match: ProjectMatch): MatchStatus[] {
   return CRITERIA.map((criterion) => match[criterion.key]);
 }
 

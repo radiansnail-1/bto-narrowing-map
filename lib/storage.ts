@@ -44,7 +44,7 @@ const isCoordinate = (position: unknown): position is [number, number] => Array.
  * `amenityGroups`; unknown amenity values are dropped instead of discarding every other answer.
  * Any other invalid field still rejects the whole object, matching the previous safe behaviour.
  */
-export function parseAnswers(value: unknown): ExplorerAnswers | null {
+function parseAnswers(value: unknown): ExplorerAnswers | null {
   if (!value || typeof value !== 'object') return null;
   const candidate = value as Partial<ExplorerAnswers> & { amenityCategories?: unknown };
   const validHubIds = new Set(workHubs.map((hub) => hub.id));
@@ -85,16 +85,16 @@ export function parseAnswers(value: unknown): ExplorerAnswers | null {
 }
 
 /** Visible layers: accepts current group ids or legacy individual types; drops unknown values. */
-export function parseVisibleGroups(value: unknown): AmenityGroup[] | null {
+function parseVisibleGroups(value: unknown): AmenityGroup[] | null {
   if (!Array.isArray(value)) return null;
   return migrateToAmenityGroups(value);
 }
 
-export function parseStep(value: unknown): number | null {
+function parseStep(value: unknown): number | null {
   return typeof value === 'number' && Number.isInteger(value) && value >= 0 && value <= MAX_STEP ? value : null;
 }
 
-export function parseShortlistIds(value: unknown): string[] | null {
+function parseShortlistIds(value: unknown): string[] | null {
   if (!Array.isArray(value)) return null;
   if (value.length > 4) return null;
   const validIds = new Set(btoProjects.map((project) => project.id));
@@ -108,7 +108,7 @@ export function parseShortlistIds(value: unknown): string[] | null {
   return [...new Set(normalized)];
 }
 
-export function parsePanelView(value: unknown): StoredPanelView | null {
+function parsePanelView(value: unknown): StoredPanelView | null {
   if (!value || typeof value !== 'object') return null;
   const record = value as Partial<StoredPanelView>;
   const kinds = new Set<PanelView['kind']>(['questions', 'results', 'project', 'amenity']);
@@ -126,7 +126,7 @@ export function parsePanelView(value: unknown): StoredPanelView | null {
   return { kind: record.kind as PanelView['kind'], selectedProjectId, amenityId, returnTo, projectReturnTo };
 }
 
-export function parseLaunchStatusFilter(value: unknown): StoredState['launchStatusFilter'] | null {
+function parseLaunchStatusFilter(value: unknown): StoredState['launchStatusFilter'] | null {
   return value === 'all' || value === 'launched' || value === 'announced_upcoming' || value === 'planned' ? value : null;
 }
 

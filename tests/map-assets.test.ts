@@ -13,6 +13,7 @@ describe('preprocessed map assets', () => {
   it('ships only compact processed layers with source attribution, never raw GeoJSON', () => {
     const files = readdirSync(MAP_DIR);
     expect(files.some((file) => /\.geojson$|\.osm|\.pbf$/i.test(file))).toBe(false);
+    expect(files).not.toContain('water.bin');
     const totalBytes = files.reduce((sum, file) => sum + statSync(join(MAP_DIR, file)).size, 0);
     expect(totalBytes).toBeLessThan(6 * 1024 * 1024);
     expect(manifest.sources.map((source) => source.name).join(' ')).toMatch(/URA Master Plan 2019/);
@@ -31,8 +32,8 @@ describe('preprocessed map assets', () => {
     expect(marinaBay[1]).toBeLessThan(manifest.bounds.z1);
   });
 
-  it('parses land, water and green polygons into upward-facing triangle meshes', () => {
-    for (const name of [manifest.files.land, manifest.files.water, manifest.files.green]) {
+  it('parses land and green polygons into upward-facing triangle meshes', () => {
+    for (const name of [manifest.files.land, manifest.files.green]) {
       const geometry = parsePolygonMesh(toArrayBuffer(name));
       const position = geometry.getAttribute('position');
       const index = geometry.getIndex()!;
