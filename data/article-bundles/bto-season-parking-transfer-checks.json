@@ -99,291 +99,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Mudanza",
-      "title": "Mudarte al BTO: ¿transferir el abono de aparcamiento existente?",
-      "description": "Compara transferencias permanentes y temporales de HDB, disponibilidad, efecto inmediato, cargos y confirmación antes de cambiar de aparcamiento.",
-      "answer": "Si ya tienes un abono HDB, comprueba si necesitas una transferencia permanente o un cambio temporal breve. HDB condiciona la transferencia a la disponibilidad e indica que tiene efecto inmediato. Confirma grupo y periodo válido; mudarte no transfiere el abono automáticamente.",
-      "sections": [
-        {
-          "heading": "Empieza por el registro activo",
-          "paragraphs": [
-            "Anota vehículo actual, grupo de aparcamientos y vencimiento; después, el nuevo bloque y aparcamiento previsto. El abono cubre un vehículo en un grupo específico durante su vigencia. La cercanía o una plaza vacía no demuestran que puedas transferirlo allí. Si aún no tienes abono, consulta la guía de primera compra."
-          ],
-          "sources": [
-            {
-              "title": "HDB: transferencia y condiciones",
-              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Elige según la necesidad real",
-          "paragraphs": [
-            "La vía permanente de HDB sirve para mudarse a otro bloque HDB o cambiar de vehículo. La temporal cubre necesidades breves, como un vehículo de sustitución o aparcar provisionalmente en otro lugar, hasta 31 días. Ambas dependen de disponibilidad y tienen efecto inmediato. No solicites antes suponiendo que la fecha futura de mudanza aplaza el cambio."
-          ],
-          "sources": [
-            {
-              "title": "HDB: transferencia y condiciones",
-              "href": "https://www.hdb.gov.sg/permanently-transfer-season-parking-to-another-car-park/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "¿Solo cambió el número IU u OBU?",
-          "paragraphs": [
-            "Orientación comprobada el 3 de diciembre de 2026: si la matrícula sigue igual, HDB dispone de una vía para actualizar el número IU/OBU. Su ayuda indica una actualización cada 30 días, sin cargo administrativo. Comprueba las condiciones vigentes antes de solicitarla.",
-            "Ejemplo ficticio: el mismo coche tiene un dispositivo de sustitución. Registra por separado la matrícula sin cambios, la actualización y la confirmación oficial, además de cualquier transferencia de aparcamiento prevista. Una discrepancia sin resolver queda pendiente; la hoja no demuestra que la actualización se haya completado. Mantén privados los datos del dispositivo y de identidad."
-          ],
-          "sources": [
-            {
-              "title": "HDB: transferencia o actualización del dispositivo",
-              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
-            },
-            {
-              "title": "HDB: ayuda IU/OBU",
-              "href": "https://www.hdb.gov.sg/change-vehicle-iu-obu-number-for-season-parking/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Comprueba límites y cargos antes de solicitar",
-          "paragraphs": [
-            "Las condiciones limitan la transferencia permanente de aparcamiento a una cada 30 días, según requisitos y disponibilidad. Las temporales se limitan a seis en seis meses y no son para uso frecuente o prolongado. Lee las condiciones e importe real. Una permanente puede exigir pagar la diferencia si sube el cargo; HDB puede devolver la diferencia si baja. En una temporal a un aparcamiento más barato no se devuelve la diferencia ni el periodo temporal sin utilizar."
-          ],
-          "sources": [
-            {
-              "title": "HDB: transferencia y condiciones",
-              "href": "https://www.hdb.gov.sg/temporarily-transfer-season-parking-to-another-car-park/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Confirma dónde puedes aparcar",
-          "paragraphs": [
-            "Comprueba vehículo, grupo asignado y periodo efectivo en el registro oficial completado. Durante la transferencia temporal, el abono sirve para el grupo de destino, no ambos. Según las condiciones, al vencer vuelve al registro original dentro de la vigencia subyacente. Comprueba que el abono original no haya vencido. La renovación es otra tarea."
-          ],
-          "sources": [
-            {
-              "title": "HDB: transferencia y condiciones",
-              "href": "https://www.hdb.gov.sg/temporarily-transfer-season-parking-to-another-car-park/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Planifica sin presuponer aprobación",
-          "paragraphs": [
-            "Ejemplo ficticio: una familia recibe las llaves antes de mudarse. Su hoja recoge grupo anterior y previsto, necesidad temporal o mudanza permanente, fecha de actuación, resultado real de HDB y posible retorno. Una consulta de disponibilidad sin resolver sigue pendiente. Si fecha, grupo o cargo no están claros, pregunta a HDB antes de solicitar o depender del cambio. No compartas credenciales ni identificación en notas. Where To BTO no transfiere abonos ni confirma derechos personales."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "¿Primera compra?",
-        "text": "Usa la lista separada de disponibilidad y compra.",
-        "label": "Preparar la primera compra",
-        "href": "/guides/bto-season-parking-before-moving"
-      },
-      "next": [
-        {
-          "title": "Comprobar vigencia de la renovación",
-          "href": "/guides/bto-season-parking-renewal-checks"
-        },
-        {
-          "title": "Preparar la entrega de llaves",
-          "href": "/guides/bto-key-collection-preparation"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Emménagement",
-      "title": "Emménager dans votre BTO : transférer le stationnement existant ?",
-      "description": "Comparez transferts HDB permanent et temporaire, disponibilité, effet immédiat, frais et confirmation avant de changer de parking.",
-      "answer": "Si vous détenez déjà un abonnement HDB, vérifiez si votre besoin relève d’un transfert permanent ou temporaire. HDB les soumet à disponibilité et indique un effet immédiat. Confirmez groupe et période valide : déménager ne transfère pas automatiquement votre stationnement.",
-      "sections": [
-        {
-          "heading": "Partir du dossier actif",
-          "paragraphs": [
-            "Notez véhicule actuel, groupe de parkings et expiration, puis nouveau bloc résidentiel et parking souhaité. L’abonnement couvre un véhicule dans un groupe précis pendant sa validité. La proximité ou une place vide ne prouvent pas qu’un transfert y est possible. Sans abonnement existant, utilisez le guide du premier achat."
-          ],
-          "sources": [
-            {
-              "title": "HDB : transfert et conditions",
-              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Choisir selon le besoin réel",
-          "paragraphs": [
-            "Le parcours permanent HDB concerne un déménagement vers un autre bloc HDB ou un changement de véhicule. Le temporaire répond à un besoin bref, comme un véhicule de remplacement ou un autre parking provisoire, pour 31 jours au maximum. Les deux dépendent des disponibilités et prennent effet immédiatement. Ne soumettez pas trop tôt en supposant qu’une future date de déménagement reportera le changement."
-          ],
-          "sources": [
-            {
-              "title": "HDB : transfert et conditions",
-              "href": "https://www.hdb.gov.sg/permanently-transfer-season-parking-to-another-car-park/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Seul le numéro IU ou OBU a changé ?",
-          "paragraphs": [
-            "Consignes vérifiées le 3 décembre 2026 : si la plaque reste identique, HDB propose un parcours de mise à jour du numéro IU/OBU. Son aide indique une mise à jour tous les 30 jours, sans frais administratifs. Vérifiez les conditions actuelles avant de soumettre.",
-            "Exemple fictif : la même voiture reçoit un appareil de remplacement. Notez séparément plaque inchangée, démarche de mise à jour et confirmation officielle, en distinguant tout transfert de parking prévu. Une différence non résolue reste en attente ; la fiche ne prouve pas la réussite de la mise à jour. Gardez les données de l’appareil et d’identité privées."
-          ],
-          "sources": [
-            {
-              "title": "HDB : transfert ou mise à jour de l’appareil",
-              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
-            },
-            {
-              "title": "HDB : aide IU/OBU",
-              "href": "https://www.hdb.gov.sg/change-vehicle-iu-obu-number-for-season-parking/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Lire les limites et frais avant la demande",
-          "paragraphs": [
-            "Les conditions limitent le transfert permanent de parking à une fois tous les 30 jours, sous réserve d’admissibilité et de disponibilité. Le temporaire est limité à six fois en six mois et ne vise pas un usage fréquent ou durable. Lisez les conditions et le montant affiché. Un permanent peut nécessiter un complément si les frais augmentent ; HDB peut rembourser une différence à la baisse. Un temporaire vers un parking moins cher ne donne lieu à aucun remboursement de différence ni de période temporaire inutilisée."
-          ],
-          "sources": [
-            {
-              "title": "HDB : transfert et conditions",
-              "href": "https://www.hdb.gov.sg/temporarily-transfer-season-parking-to-another-car-park/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Confirmer où stationner",
-          "paragraphs": [
-            "Vérifiez véhicule, groupe attribué et période effective dans le dossier officiel achevé. Pendant un temporaire, l’abonnement vaut pour le groupe de destination, pas les deux. Selon les conditions, il revient au dossier initial à l’expiration temporaire, dans la limite de sa validité sous-jacente. Vérifiez que l’abonnement initial n’a pas expiré. Traitez le renouvellement séparément."
-          ],
-          "sources": [
-            {
-              "title": "HDB : transfert et conditions",
-              "href": "https://www.hdb.gov.sg/temporarily-transfer-season-parking-to-another-car-park/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Planifier sans présumer l’accord",
-          "paragraphs": [
-            "Exemple fictif : un foyer reçoit les clés avant d’emménager. Sa fiche note ancien et nouveau groupes, besoin temporaire ou déménagement permanent, date d’action, résultat HDB réel et éventuelle date de retour. Une disponibilité non résolue reste en attente. Si date, groupe ou frais sont incertains, interrogez HDB avant de soumettre ou de vous fier au changement. Gardez identifiants et pièces d’identité hors des notes partagées. Where To BTO ne transfère aucun abonnement et ne confirme aucun droit personnel."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Premier achat ?",
-        "text": "Utilisez la liste distincte de disponibilité et d’achat.",
-        "label": "Préparer le premier achat",
-        "href": "/guides/bto-season-parking-before-moving"
-      },
-      "next": [
-        {
-          "title": "Vérifier la validité du renouvellement",
-          "href": "/guides/bto-season-parking-renewal-checks"
-        },
-        {
-          "title": "Préparer la remise des clés",
-          "href": "/guides/bto-key-collection-preparation"
-        }
-      ]
-    },
-    "de": {
-      "category": "Einzug",
-      "title": "Einzug in die BTO-Wohnung: bestehendes Dauerparken übertragen?",
-      "description": "Vergleichen Sie dauerhafte und vorübergehende HDB-Übertragung, Verfügbarkeit, sofortige Wirkung, Gebühren und Bestätigung.",
-      "answer": "Bei bestehendem HDB-Dauerparken prüfen Sie, ob Sie eine dauerhafte oder kurze vorübergehende Übertragung benötigen. HDB macht sie von Verfügbarkeit abhängig und nennt sofortige Wirkung. Bestätigen Sie neue Parkplatzgruppe und Gültigkeit; der Umzug allein überträgt die Berechtigung nicht.",
-      "sections": [
-        {
-          "heading": "Mit dem aktiven Datensatz beginnen",
-          "paragraphs": [
-            "Notieren Sie aktuelles Fahrzeug, Parkplatzgruppe und Ablauf, dann neuen Wohnblock und gewünschten Parkplatz. Dauerparken gilt für ein Fahrzeug in einer bestimmten Gruppe während seiner Gültigkeit. Nähe oder ein leerer Stellplatz beweisen keine Übertragungsmöglichkeit. Ohne bestehende Berechtigung nutzen Sie den gesonderten Erstkaufleitfaden."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Übertragung und Bedingungen",
-              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
-            }
-          ]
-        },
-        {
-          "heading": "Den tatsächlichen Bedarf zuordnen",
-          "paragraphs": [
-            "Die dauerhafte HDB-Übertragung betrifft den Umzug in einen anderen HDB-Block oder einen Fahrzeugwechsel. Die vorübergehende dient einem kurzen Bedarf, etwa Ersatzfahrzeug oder zeitweisem Parken anderswo, für höchstens 31 Tage. Beide hängen von Verfügbarkeit ab und wirken sofort. Stellen Sie den Antrag nicht früh in der Annahme, ein späteres Einzugsdatum verschiebe die Wirkung."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Übertragung und Bedingungen",
-              "href": "https://www.hdb.gov.sg/permanently-transfer-season-parking-to-another-car-park/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Nur die IU- oder OBU-Nummer geändert?",
-          "paragraphs": [
-            "Hinweise geprüft am 3. Dezember 2026: Bleibt das Kennzeichen gleich, bietet HDB einen Weg zur Aktualisierung der IU-/OBU-Nummer. Die Hilfe erlaubt höchstens eine Aktualisierung alle 30 Tage, ohne Verwaltungsgebühr. Prüfen Sie vor dem Antrag die aktuellen Bedingungen.",
-            "Fiktives Beispiel: Dasselbe Auto erhält ein Ersatzgerät. Erfassen Sie unverändertes Kennzeichen, Geräteaktualisierung und amtliche Bestätigung getrennt von einer geplanten Parkplatzübertragung. Eine ungeklärte Abweichung bleibt offen; die Liste beweist keine erfolgreiche Aktualisierung. Geräte- und Identitätsdaten bleiben privat."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Übertragung oder Geräteaktualisierung",
-              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
-            },
-            {
-              "title": "HDB: IU-/OBU-Hilfe",
-              "href": "https://www.hdb.gov.sg/change-vehicle-iu-obu-number-for-season-parking/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Grenzen und Gebühren vor dem Antrag prüfen",
-          "paragraphs": [
-            "Die Bedingungen begrenzen dauerhafte Parkplatzübertragungen auf einmal in 30 Tagen, abhängig von Berechtigung und Verfügbarkeit. Vorübergehende sind auf sechs in sechs Monaten begrenzt und nicht für häufigen oder langfristigen Gebrauch gedacht. Lesen Sie Bedingungen und angezeigten Betrag. Dauerhafte Übertragung kann bei höheren Gebühren eine Nachzahlung erfordern; bei niedrigeren kann HDB die Differenz erstatten. Bei vorübergehendem Wechsel zu einem günstigeren Parkplatz gibt es weder Differenzerstattung noch Erstattung ungenutzter vorübergehender Parkzeit."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Übertragung und Bedingungen",
-              "href": "https://www.hdb.gov.sg/temporarily-transfer-season-parking-to-another-car-park/terms-and-conditions"
-            }
-          ]
-        },
-        {
-          "heading": "Den erlaubten Parkort bestätigen",
-          "paragraphs": [
-            "Prüfen Sie Fahrzeug, zugeteilte Gruppe und wirksamen Zeitraum im abgeschlossenen amtlichen Datensatz. Während einer vorübergehenden Übertragung gilt die Berechtigung für die Zielgruppe, nicht beide. Laut Bedingungen kehrt sie nach deren Ablauf zum ursprünglichen Datensatz zurück, innerhalb der zugrunde liegenden Gültigkeit. Prüfen Sie, ob die ursprüngliche Berechtigung noch gilt. Verlängerung bleibt eine eigene Aufgabe."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Übertragung und Bedingungen",
-              "href": "https://www.hdb.gov.sg/temporarily-transfer-season-parking-to-another-car-park/get-help"
-            }
-          ]
-        },
-        {
-          "heading": "Planen, ohne eine Genehmigung anzunehmen",
-          "paragraphs": [
-            "Fiktives Beispiel: Ein Haushalt erhält die Schlüssel vor dem Einzug. Seine Liste enthält alte und gewünschte Gruppe, vorübergehenden Bedarf oder dauerhaften Umzug, Handlungstag, tatsächliches HDB-Ergebnis und mögliches Rückkehrdatum. Ungeklärte Verfügbarkeit bleibt offen. Fragen Sie HDB vor Antrag oder Nutzung bei unklaren Daten, Gruppen oder Gebühren. Zugangsdaten und Identitätsdokumente gehören nicht in geteilte Notizen. Where To BTO überträgt keine Berechtigung und bestätigt keine persönlichen Ansprüche."
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Erster Kauf?",
-        "text": "Nutzen Sie die gesonderte Liste zu Verfügbarkeit und Kauf.",
-        "label": "Erstkauf vorbereiten",
-        "href": "/guides/bto-season-parking-before-moving"
-      },
-      "next": [
-        {
-          "title": "Gültigkeit nach Verlängerung prüfen",
-          "href": "/guides/bto-season-parking-renewal-checks"
-        },
-        {
-          "title": "Schlüsselübergabe vorbereiten",
-          "href": "/guides/bto-key-collection-preparation"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "入住准备",
       "title": "搬入 BTO：现有长期停车应办理转移吗？",
@@ -475,6 +190,196 @@
         },
         {
           "title": "准备领取钥匙",
+          "href": "/guides/bto-key-collection-preparation"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Berpindah masuk",
+      "title": "Perlukah pindahkan parkir bermusim apabila masuk BTO?",
+      "description": "Bandingkan pemindahan tetap dan sementara HDB, kekosongan, kesan segera, caj dan pengesahan.",
+      "answer": "Jika sudah ada pas, tentukan jenis pemindahan. Kedua-duanya bergantung pada kekosongan dan berkuat kuasa serta-merta. Sahkan kumpulan dan tempoh baharu. Pindah rumah tidak memindahkan pas secara automatik.",
+      "sections": [
+        {
+          "heading": "Butiran pas aktif",
+          "paragraphs": [
+            "Catat kenderaan, kumpulan parkir dan tarikh luput serta blok dan parkir baharu. Pas meliputi satu kenderaan dalam satu kumpulan sepanjang tempoh sah. Petak kosong berdekatan tidak menjamin pemindahan. Jika belum ada pas, baca panduan pembelian pertama."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Syarat pemindahan",
+              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "Tetap atau sementara?",
+          "paragraphs": [
+            "Pilih tetap untuk berpindah ke blok HDB lain atau menukar kenderaan. Pilih sementara untuk kenderaan gantian atau lokasi lain sehingga 31 hari. Kedua-duanya berkuat kuasa segera jika tersedia. Jangan mohon awal dengan jangkaan perubahan ditangguh."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Syarat pemindahan",
+              "href": "https://www.hdb.gov.sg/permanently-transfer-season-parking-to-another-car-park/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "Hanya nombor IU atau OBU berubah?",
+          "paragraphs": [
+            "Semakan 3 Disember 2026. Jika plat sama, HDB membenarkan kemas kini nombor IU/OBU sekali dalam 30 hari tanpa fi pentadbiran. Semak syarat terkini.",
+            "Misalnya, peranti kereta diganti. Catat plat sama, tindakan dan pengesahan rasmi berasingan daripada pertukaran tempat. Selesaikan percanggahan dahulu. Rahsiakan butiran peranti dan identiti."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Pindah atau kemas kini",
+              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
+            },
+            {
+              "title": "HDB · Bantuan IU/OBU",
+              "href": "https://www.hdb.gov.sg/change-vehicle-iu-obu-number-for-season-parking/get-help"
+            }
+          ]
+        },
+        {
+          "heading": "Had dan caj",
+          "paragraphs": [
+            "Pemindahan tetap lokasi tertakluk pada kelayakan dan kekosongan, sekali dalam 30 hari. Pemindahan sementara terhad kepada enam kali dalam enam bulan untuk kegunaan singkat. Semak syarat dan kadar. Pemindahan tetap mungkin memerlukan tambahan atau membolehkan pulangan beza kadar. Bagi pemindahan sementara, beza kadar lebih rendah dan tempoh tidak digunakan tidak dikembalikan."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Syarat pemindahan",
+              "href": "https://www.hdb.gov.sg/temporarily-transfer-season-parking-to-another-car-park/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "Sahkan tempat yang dibenarkan",
+          "paragraphs": [
+            "Semak kenderaan, kumpulan dan tempoh diluluskan. Semasa pemindahan sementara, pas hanya sah di kumpulan baharu. Selepas itu ia kembali ke kumpulan asal jika pas masih sah. Semak tarikh luput dan urus pembaharuan berasingan."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Syarat pemindahan",
+              "href": "https://www.hdb.gov.sg/temporarily-transfer-season-parking-to-another-car-park/get-help"
+            }
+          ]
+        },
+        {
+          "heading": "Rancang sambil menunggu kelulusan",
+          "paragraphs": [
+            "Contohnya, kunci diambil sebelum berpindah. Catat kumpulan lama dan baharu, jenis pindahan, tarikh tindakan, keputusan HDB dan tarikh kembali jika ada. Biarkan kekosongan belum disahkan sebagai tertunggak. Tanya HDB dahulu jika tarikh, lokasi atau caj tidak jelas. Jangan kongsi maklumat log masuk atau IC. Where To BTO tidak memindahkan pas atau mengesahkan kelayakan."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Kali pertama membeli?",
+        "text": "Semak kekosongan dan langkah membeli.",
+        "label": "Panduan pembelian pertama",
+        "href": "/guides/bto-season-parking-before-moving"
+      },
+      "next": [
+        {
+          "title": "Tempoh sah pembaharuan",
+          "href": "/guides/bto-season-parking-renewal-checks"
+        },
+        {
+          "title": "Persediaan mengambil kunci",
+          "href": "/guides/bto-key-collection-preparation"
+        }
+      ]
+    },
+    "ta": {
+      "category": "குடிபுகுதல்",
+      "title": "BTO வீட்டுக்குக் குடிபுகும்போது நிறுத்த அனுமதியை மாற்ற வேண்டுமா?",
+      "description": "HDB நிரந்தர, தற்காலிக மாற்றங்கள், இருப்பு, உடனடி அமல், கட்டணம், உறுதியை ஒப்பிடுங்கள்.",
+      "answer": "மாதாந்திர அனுமதி இருந்தால் மாற்ற வகையைத் தேருங்கள். இரண்டுமே இருப்புக்கு உட்பட்டு உடனே அமலாகும். புதிய தொகுதி, காலத்தை உறுதிசெய்யுங்கள். வீடு மாறினால் அனுமதி தானாக மாறாது.",
+      "sections": [
+        {
+          "heading": "நடப்பு அனுமதி",
+          "paragraphs": [
+            "வாகனம், இடத் தொகுதி, முடிவுத் தேதி, புதிய புளோக், நிறுத்துமிடத்தை எழுதுங்கள். செல்லும் காலத்தில் ஒரு வாகனத்துக்கு ஒரு தொகுதி மட்டுமே. அருகே காலியிடம் இருந்தாலும் மாற்றம் உறுதியில்லை. அனுமதி இல்லையெனில் முதல் கொள்முதல் வழிகாட்டியைப் பாருங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · மாற்ற விதிகள்",
+              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
+            }
+          ]
+        },
+        {
+          "heading": "நிரந்தரமா தற்காலிகமா?",
+          "paragraphs": [
+            "வேறு HDB புளோக் அல்லது வாகனத்திற்கு நிரந்தர மாற்றம். மாற்று வாகனம் அல்லது இடத்திற்கு அதிகபட்சம் 31 நாட்கள் தற்காலிக மாற்றம். இருப்பிருந்தால் உடனே அமலாகும். பின்னர் தொடங்கும் என எண்ணி முன்பே விண்ணப்பிக்காதீர்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · மாற்ற விதிகள்",
+              "href": "https://www.hdb.gov.sg/permanently-transfer-season-parking-to-another-car-park/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "IU அல்லது OBU எண் மட்டும் மாறியதா?",
+          "paragraphs": [
+            "3 டிசம்பர் 2026 நிலவரப்படி வாகன எண் மாறாவிட்டால் IU/OBU எண்ணை 30 நாட்களில் ஒருமுறை நிர்வாகக் கட்டணமின்றி மாற்றலாம். நடப்பு விதிகளைப் பாருங்கள்.",
+            "உதாரணமாக சாதனம் மாறினால் பழைய வாகன எண், செய்த மாற்றம், உறுதியை இடமாற்றத்திலிருந்து தனியே பதியுங்கள். முரண்பாடுகளை முதலில் தீருங்கள். சாதன, அடையாள விவரங்களைப் பாதுகாக்கவும்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · மாற்றமா புதுப்பிப்பா",
+              "href": "https://www.hdb.gov.sg/parking/transferring-season-parking/transfer-season-parking"
+            },
+            {
+              "title": "HDB · IU/OBU உதவி",
+              "href": "https://www.hdb.gov.sg/change-vehicle-iu-obu-number-for-season-parking/get-help"
+            }
+          ]
+        },
+        {
+          "heading": "வரம்பும் கட்டணமும்",
+          "paragraphs": [
+            "தகுதி, இருப்புக்கு உட்பட்டு நிரந்தர இடமாற்றம் 30 நாட்களுக்கு ஒருமுறை. குறுகிய தற்காலிக மாற்றம் ஆறு மாதங்களில் ஆறு முறை வரை. விதிகளையும் விலையையும் பாருங்கள். நிரந்தர மாற்றத்தில் கூடுதல் பணம் தேவைப்படலாம் அல்லது குறைந்த கட்டண வேறுபாடு திரும்பலாம். தற்காலிக மாற்றத்தில் வேறுபாடும் பயன்படுத்தாத காலத்திற்கான தொகையும் திரும்பாது."
+          ],
+          "sources": [
+            {
+              "title": "HDB · மாற்ற விதிகள்",
+              "href": "https://www.hdb.gov.sg/temporarily-transfer-season-parking-to-another-car-park/terms-and-conditions"
+            }
+          ]
+        },
+        {
+          "heading": "எங்கே நிறுத்தலாம்?",
+          "paragraphs": [
+            "வாகனம், ஒதுக்கிய தொகுதி, காலம் பாருங்கள். தற்காலிக மாற்றத்தின்போது புதிய தொகுதியில் மட்டுமே செல்லும். பிறகு அசல் அனுமதி செல்லுபடியாக இருந்தால் பழைய தொகுதிக்குத் திரும்பும். முடிவுத் தேதியைப் பார்த்து தனியே புதுப்பியுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · மாற்ற விதிகள்",
+              "href": "https://www.hdb.gov.sg/temporarily-transfer-season-parking-to-another-car-park/get-help"
+            }
+          ]
+        },
+        {
+          "heading": "ஒப்புதலுக்குக் காத்திருக்கும்போது",
+          "paragraphs": [
+            "குடிபுகுமுன் சாவி பெறுவதாகக் கொள்வோம். பழைய, புதிய தொகுதி, மாற்ற வகை, செயல் தேதி, HDB முடிவு, திரும்பும் தேதி இருந்தால் அதையும் எழுதுங்கள். இருப்பு உறுதியாகாவிட்டால் நிலுவையில் வையுங்கள். தேதி, இடம், கட்டணச் சந்தேகங்களை முதலில் HDB-யிடம் கேளுங்கள். அடையாள, உள்நுழைவு விவரங்களைப் பகிராதீர்கள். இத்தளம் அனுமதி மாற்றமோ தகுதி உறுதியோ வழங்காது."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "முதல்முறை வாங்குகிறீர்களா?",
+        "text": "இருப்பையும் வாங்கும் முறையையும் பாருங்கள்.",
+        "label": "முதல் கொள்முதல்",
+        "href": "/guides/bto-season-parking-before-moving"
+      },
+      "next": [
+        {
+          "title": "புதுப்பிப்புக் காலம்",
+          "href": "/guides/bto-season-parking-renewal-checks"
+        },
+        {
+          "title": "சாவி பெற ஆயத்தம்",
           "href": "/guides/bto-key-collection-preparation"
         }
       ]

@@ -129,381 +129,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Preparación de la reserva",
-      "title": "Cita para reservar un BTO: ¿qué debes preparar?",
-      "description": "Convierte tu invitación de HDB en una lista de documentos, viviendas posibles y pagos. Distingue la reserva, la firma del contrato y la entrega de llaves.",
-      "answer": "Empieza por el paquete de invitación de HDB correspondiente a tu solicitud. Anota los datos de la cita, prepara los documentos que pide para tu hogar, revisa las viviendas posibles y confirma las instrucciones del pago de reserva. Una lista general no garantiza que la documentación sea suficiente ni que una vivienda siga disponible. Esta guía trata de preparar tu propia asistencia a una cita de reserva en Singapur.",
-      "sections": [
-        {
-          "heading": "Usa la invitación como lista de trabajo",
-          "paragraphs": [
-            "Accede al HDB Flat Portal desde la web de HDB y lee el paquete de invitación de tu solicitud. Reúne en una nota la fecha, la hora, el lugar, los documentos solicitados y los plazos de actuación. Guarda con ella la lista de viviendas para preparar el ejercicio y el tipo de vivienda correctos.",
-            "Utiliza tres columnas: requisito de la invitación; persona a la que afecta; acción pendiente. Por ejemplo, una pareja ficticia podría marcar una comprobación de identidad como preparada y un documento de relación solicitado como pendiente. Es un método de organización, no una lista oficial de documentos."
-          ],
-          "sources": [
-            {
-              "title": "HDB: paquete de invitación e instrucciones de reserva",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            }
-          ]
-        },
-        {
-          "heading": "Revisa los documentos de cada persona",
-          "paragraphs": [
-            "La guía de compra de HDB menciona documentos de identidad y de relación, además de otros justificantes según el hogar. No supongas que cada ejemplo se aplica a tu caso ni que sustituye un documento solicitado en la invitación. Compara el paquete con las personas y circunstancias de tu solicitud real.",
-            "Para cada elemento solicitado, comprueba de quién es el documento, si sus datos son correctos y cómo pide HDB que lo presentes. Aclara con HDB cualquier documento ausente o incoherente antes de la cita. No subas documentos de identidad a Where To BTO ni los envíes a personas que ofrezcan ayuda no oficial para la cita."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: documentos al reservar una vivienda",
-              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Confirma la asistencia con antelación",
-          "paragraphs": [
-            "Las instrucciones de reserva de HDB exigen asistencia personal. Comprueba lo que corresponde a tu solicitud y deja tiempo para llegar al lugar indicado. Conserva accesible el aviso oficial en vez de depender de una captura reenviada de la cita de otro hogar.",
-            "Si no puedes asistir, contacta con HDB y lee sus instrucciones actuales antes de organizar una alternativa. Esta guía no verifica los documentos de un representante ni facilita un formulario de autorización. No des por aceptado que vaya otra persona, que se cambie la fecha o que faltes a la cita."
-          ],
-          "sources": [
-            {
-              "title": "HDB: asistencia personal y disposiciones actuales",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            }
-          ]
-        },
-        {
-          "heading": "Lleva una selección que admita cambios",
-          "paragraphs": [
-            "Vuelve a comprobar la lista oficial y las opciones disponibles cerca de la fecha de la cita. Anota varias alternativas aceptables y los motivos para descartar una vivienda, como un precio superior a la financiación confirmada. Habla de esos límites con tu cosolicitante antes de tener que elegir con urgencia.",
-            "Lleva un registro sencillo: referencia de la vivienda; precio anunciado concreto; concesión aceptable; pregunta pendiente. El precio inicial de un proyecto no es el de cada vivienda. Where To BTO ayuda a revisar las diferencias de ubicación entre proyectos, pero no retiene viviendas ni confirma su disponibilidad en tiempo real.",
-            "Registra la referencia exacta de cada vivienda, el enlace al plano oficial, el precio anunciado, la versión de la fuente y la hora de consulta. Separa los datos publicados, las preferencias personales y las preguntas pendientes. La ubicación aproximada del proyecto en el mapa independiente no confirma vistas, sol, ruido ni una ruta accesible de una vivienda concreta.",
-            "Comparación ficticia, no viviendas reales: A encaja en la financiación confirmada, pero queda una necesidad de distribución por aclarar; B supera esa financiación; C se guardó antes, pero la lista oficial ya la muestra ocupada. Mantén A como pregunta pendiente, descarta B salvo que cambie realmente la financiación y elimina C de las alternativas disponibles. Un dato desconocido no se vuelve favorable porque desaparezcan otras opciones.",
-            "La lista de seguimiento de HDB permite vigilar viviendas, pero no las reserva. Poder reservar depende de la disponibilidad para tu grupo étnico en la cita. HDB indica que envía avisos por correo cuando se ocupa una vivienda y permite cambiar su frecuencia en el servicio. Usa el aviso para actualizar tu registro, no como lista completa de disponibilidad actual. Revisa la lista oficial y los mínimos acordados cerca de la cita."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: reserva y lista de viviendas favoritas",
-              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
-            },
-            {
-              "title": "HDB: el seguimiento no reserva viviendas",
-              "href": "https://ask.gov.sg/hdb/questions/cmttq9kyu02mc4a011yrfw5bh"
-            },
-            {
-              "title": "HDB: avisos y frecuencia",
-              "href": "https://ask.gov.sg/hdb/questions/cmttq9kyy02mg4a01i1l4dxba"
-            }
-          ]
-        },
-        {
-          "heading": "Prepara el pago de reserva y separa las etapas posteriores",
-          "paragraphs": [
-            "Al reservar se paga una cantidad de opción que forma parte del pago inicial. Comprueba el importe actual de HDB para el tipo de vivienda y las instrucciones de pago de tu cita. Confirma que puedes pagar por el método exigido; sumar efectivo y CPF no demuestra que puedas hacerlo.",
-            "Mantén líneas separadas para la reserva, la firma del Agreement for Lease y la recogida de llaves. Los pagos y las fechas posteriores dependen de tu financiación y de las condiciones aplicables. Usa la guía existente de pagos para planificar y contrasta sus supuestos con tus documentos de HDB o del prestamista. No cuentes dos veces un importe ya pagado."
-          ],
-          "sources": [
-            {
-              "title": "HDB: pago de opción al reservar",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            },
-            {
-              "title": "HDB MyNiceHome: etapas de la compra",
-              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Sal con un registro claro del siguiente paso",
-          "paragraphs": [
-            "Antes de salir, revisa los documentos o justificantes recibidos y anota las acciones pendientes, los plazos y la vía oficial de contacto. Mantén cada pregunta sin resolver hasta que HDB la responda; la lista por sí sola no prueba la elegibilidad ni una compra completada.",
-            "Si las opciones disponibles ya no encajan, pregunta a HDB por las consecuencias para tu solicitud antes de decidir no elegir. Reservar, cancelar después de reservar y faltar a una cita son situaciones diferentes. Esta guía no determina qué reglas o exenciones corresponden a tu hogar."
-          ],
-          "sources": [
-            {
-              "title": "HDB: instrucciones actuales y siguientes etapas",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Revisa las diferencias entre proyectos",
-        "text": "Organiza las opciones de ubicación con el mapa independiente. Confirma con HDB la reserva, los documentos y las viviendas disponibles.",
-        "href": "/",
-        "label": "Abrir el mapa comparativo"
-      },
-      "next": [
-        {
-          "title": "Entender un número de cola superior a la oferta",
-          "href": "/guides/bto-queue-number-beyond-flat-supply"
-        },
-        {
-          "title": "Planificar efectivo y CPF por etapa de pago",
-          "href": "/guides/bto-cash-cpf-payment-timeline"
-        },
-        {
-          "title": "Explorar supuestos en el plan de financiación",
-          "href": "/tools/bto-roadmap"
-        },
-        {
-          "title": "Consultar consecuencias de no elegir",
-          "href": "/guides/declining-bto-flat-selection"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Préparation de la réservation",
-      "title": "Rendez-vous de réservation BTO : que préparer ?",
-      "description": "Transformez votre invitation HDB en liste de documents, de logements possibles et de paiements. Distinguez réservation, signature du contrat et remise des clés.",
-      "answer": "Commencez par le dossier d’invitation HDB de votre propre demande. Notez les détails du rendez-vous, préparez les documents demandés pour votre foyer, vérifiez vos choix de logements et les instructions de paiement des frais d’option. Une liste générale ne garantit ni un dossier suffisant ni la disponibilité d’un logement. Ce guide prépare votre présence à votre propre rendez-vous de réservation à Singapour.",
-      "sections": [
-        {
-          "heading": "Faites de l’invitation votre liste de travail",
-          "paragraphs": [
-            "Accédez au HDB Flat Portal depuis le site de HDB et lisez le dossier d’invitation de votre demande. Regroupez date, heure, lieu, documents demandés et échéances dans une note. Conservez la liste des logements avec cette note afin de préparer la bonne session de vente et le bon type de logement.",
-            "Utilisez trois colonnes : exigence de l’invitation ; personne concernée ; action restante. Un couple fictif pourrait, par exemple, indiquer une vérification d’identité prête et un justificatif de relation demandé encore manquant. C’est une méthode d’organisation, pas une liste officielle de documents."
-          ],
-          "sources": [
-            {
-              "title": "HDB : dossier d’invitation et consignes de réservation",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            }
-          ]
-        },
-        {
-          "heading": "Vérifiez les documents de chaque personne",
-          "paragraphs": [
-            "Le guide d’achat de HDB mentionne les pièces d’identité et les justificatifs de relation, ainsi que d’autres documents selon le foyer. Ne supposez pas que chaque exemple vous concerne ou remplace une pièce demandée dans votre invitation. Comparez le dossier aux personnes et à la situation de votre demande réelle.",
-            "Pour chaque pièce demandée, vérifiez la personne concernée, l’exactitude des renseignements et le mode de transmission exigé par HDB. Clarifiez toute pièce manquante ou incohérente avec HDB avant le rendez-vous. Ne transmettez pas de pièces d’identité à Where To BTO ni à une personne proposant une aide non officielle pour le rendez-vous."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome : documents lors de la réservation",
-              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Confirmez votre présence à l’avance",
-          "paragraphs": [
-            "Les consignes de réservation de HDB imposent une présence personnelle. Vérifiez les dispositions propres à votre demande et prévoyez le trajet jusqu’au lieu indiqué dans l’invitation. Gardez l’avis officiel accessible plutôt qu’une capture transférée du rendez-vous d’un autre foyer.",
-            "Si vous ne pouvez pas venir, contactez HDB et consultez ses consignes actuelles avant de prendre d’autres dispositions. Ce guide ne vérifie pas les pièces d’un représentant et ne fournit pas de formulaire d’autorisation. Ne présumez pas qu’un remplacement, un changement de date ou une absence soit automatiquement accepté."
-          ],
-          "sources": [
-            {
-              "title": "HDB : présence personnelle et dispositions actuelles",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            }
-          ]
-        },
-        {
-          "heading": "Préparez une sélection adaptable",
-          "paragraphs": [
-            "Revérifiez la liste officielle et les choix disponibles à l’approche du rendez-vous. Notez plusieurs solutions acceptables et vos motifs de refus, comme un prix dépassant le financement confirmé. Discutez de ces limites avec votre codemandeur avant de devoir choisir dans l’urgence.",
-            "Tenez un relevé simple : référence du logement ; prix effectivement affiché ; compromis acceptable ; question ouverte. Le prix de départ d’un projet n’est pas celui de chaque logement. Where To BTO aide à revoir les compromis de localisation entre projets, mais ne réserve aucun logement et ne confirme pas les disponibilités en temps réel.",
-            "Notez pour chaque logement sa référence exacte, le lien du plan officiel, le prix affiché, la version de la source et l’heure de consultation. Séparez faits publiés, préférences personnelles et questions ouvertes. Le repère approximatif du projet sur la carte indépendante ne confirme ni vue, ni ensoleillement, ni bruit, ni trajet accessible d’un logement précis.",
-            "Comparaison fictive, sans logements réels : A respecte le financement confirmé, mais un besoin lié au plan reste à clarifier ; B dépasse ce financement ; C avait été enregistré, mais la liste officielle l’indique désormais réservé. Gardez A comme question à résoudre, écartez B sauf changement réel du financement et retirez C des solutions disponibles. Une inconnue ne devient pas favorable parce que d’autres choix disparaissent.",
-            "La liste de suivi HDB surveille les logements sans les réserver. La réservation dépend de la disponibilité pour votre groupe ethnique au rendez-vous. HDB indique envoyer un courriel lorsqu’un logement est pris et permettre de régler la fréquence des notifications dans le service. Utilisez l’alerte pour actualiser votre relevé, pas comme une liste exhaustive des disponibilités actuelles. Revérifiez la liste officielle et vos exigences minimales à l’approche du rendez-vous."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome : réservation et liste de logements favoris",
-              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
-            },
-            {
-              "title": "HDB : le suivi ne réserve pas le logement",
-              "href": "https://ask.gov.sg/hdb/questions/cmttq9kyu02mc4a011yrfw5bh"
-            },
-            {
-              "title": "HDB : alertes et fréquence",
-              "href": "https://ask.gov.sg/hdb/questions/cmttq9kyy02mg4a01i1l4dxba"
-            }
-          ]
-        },
-        {
-          "heading": "Préparez le paiement de réservation et séparez les étapes suivantes",
-          "paragraphs": [
-            "Des frais d’option sont dus lors de la réservation et entrent dans l’apport initial. Vérifiez le montant actuel de HDB pour le type de logement et les consignes de paiement de votre rendez-vous. Assurez-vous de pouvoir payer par le moyen demandé ; un total combinant liquidités et CPF ne suffit pas à le démontrer.",
-            "Distinguez réservation, signature de l’Agreement for Lease et remise des clés. Les paiements ultérieurs et leurs dates dépendent de votre financement et des dispositions applicables. Utilisez le guide existant des étapes de paiement pour planifier, puis confrontez ses hypothèses à vos documents HDB ou bancaires. Ne comptez pas deux fois une somme déjà versée."
-          ],
-          "sources": [
-            {
-              "title": "HDB : frais d’option",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            },
-            {
-              "title": "HDB MyNiceHome : étapes distinctes de l’achat",
-              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Repartez avec une suite clairement notée",
-          "paragraphs": [
-            "Avant de partir, vérifiez les documents ou accusés reçus et notez les actions restantes, les échéances et le moyen de contact officiel. Laissez toute question ouverte jusqu’à la réponse de HDB ; la liste ne prouve ni l’éligibilité ni la réalisation de l’achat.",
-            "Si les logements disponibles ne conviennent plus, demandez à HDB les conséquences pour votre demande avant de décider de ne rien choisir. Réserver, annuler après réservation et manquer un rendez-vous sont des situations différentes. Ce guide ne détermine pas les règles ou dérogations applicables à votre foyer."
-          ],
-          "sources": [
-            {
-              "title": "HDB : consignes actuelles et étapes suivantes",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Revoyez les compromis entre projets",
-        "text": "Organisez vos choix de localisation avec la carte indépendante. Confirmez réservation, documents et disponibilités auprès de HDB.",
-        "href": "/",
-        "label": "Ouvrir la carte comparative"
-      },
-      "next": [
-        {
-          "title": "Comprendre un rang de file au-delà de l’offre",
-          "href": "/guides/bto-queue-number-beyond-flat-supply"
-        },
-        {
-          "title": "Planifier liquidités et CPF par étape de paiement",
-          "href": "/guides/bto-cash-cpf-payment-timeline"
-        },
-        {
-          "title": "Explorer les hypothèses du plan de financement",
-          "href": "/tools/bto-roadmap"
-        },
-        {
-          "title": "Vérifier les conséquences d’une non-sélection",
-          "href": "/guides/declining-bto-flat-selection"
-        }
-      ]
-    },
-    "de": {
-      "category": "Vorbereitung der Wohnungsbuchung",
-      "title": "BTO-Buchungstermin: Was sollten Sie vorbereiten?",
-      "description": "Machen Sie aus Ihrer HDB-Einladung eine Unterlagen-, Wohnungs- und Zahlungscheckliste. Trennen Sie Buchung, Vertragsunterzeichnung und Schlüsselübergabe.",
-      "answer": "Beginnen Sie mit den HDB-Einladungsunterlagen zu Ihrem eigenen Antrag. Notieren Sie die Termindaten, bereiten Sie die für Ihren Haushalt verlangten Dokumente vor und prüfen Sie Wohnungsauswahl und Zahlungsanweisungen zur Optionsgebühr. Eine allgemeine Checkliste bestätigt weder vollständige Unterlagen noch die Verfügbarkeit einer Wunschwohnung. Dieser Leitfaden betrifft die Vorbereitung Ihrer persönlichen Teilnahme an einem Buchungstermin in Singapur.",
-      "sections": [
-        {
-          "heading": "Machen Sie die Einladung zur Arbeitsliste",
-          "paragraphs": [
-            "Öffnen Sie das HDB Flat Portal über die HDB-Website und lesen Sie die Einladungsunterlagen Ihres Antrags. Halten Sie Datum, Uhrzeit, Ort, verlangte Dokumente und Handlungsfristen in einer Notiz fest. Bewahren Sie die Wohnungsliste dabei auf, damit Sie die richtige Verkaufsrunde und den richtigen Wohnungstyp vorbereiten.",
-            "Nutzen Sie drei Spalten: Anforderung der Einladung; betroffene Person; offene Handlung. Ein fiktives Paar könnte etwa einen Identitätsnachweis als vorbereitet und einen verlangten Beziehungsnachweis als offen markieren. Das ist eine Organisationshilfe, keine amtliche Dokumentenliste."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Einladungsunterlagen und Buchungsanweisungen",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            }
-          ]
-        },
-        {
-          "heading": "Prüfen Sie die Unterlagen für jede Person",
-          "paragraphs": [
-            "Der HDB-Kaufleitfaden nennt Identitäts- und Beziehungsnachweise sowie weitere haushaltsabhängige Unterlagen. Nicht jedes Beispiel gilt für Sie, und ein Beispiel ersetzt kein in Ihrer Einladung verlangtes Dokument. Gleichen Sie die Unterlagen mit den Personen und Umständen Ihres tatsächlichen Antrags ab.",
-            "Prüfen Sie für jedes verlangte Dokument, wen es betrifft, ob die Angaben stimmen und wie HDB die Vorlage verlangt. Klären Sie fehlende oder widersprüchliche Unterlagen vor dem Termin mit HDB. Laden Sie keine Ausweise bei Where To BTO hoch und senden Sie sie nicht an Personen, die inoffizielle Terminhilfe anbieten."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: Unterlagen bei der Wohnungsbuchung",
-              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Klären Sie die Teilnahme vor dem Termin",
-          "paragraphs": [
-            "Die HDB-Buchungsanweisungen verlangen persönliche Teilnahme. Prüfen Sie die Regelungen für Ihren Antrag und planen Sie genügend Zeit für den Weg zum angegebenen Ort ein. Halten Sie die amtliche Mitteilung bereit, statt sich auf ein weitergeleitetes Bildschirmfoto des Termins eines anderen Haushalts zu verlassen.",
-            "Falls Sie nicht teilnehmen können, kontaktieren Sie HDB und lesen Sie die aktuellen Anweisungen, bevor Sie andere Vorkehrungen treffen. Dieser Leitfaden prüft keine Vertreterunterlagen und stellt kein Vollmachtsformular bereit. Gehen Sie nicht davon aus, dass eine Vertretung, Terminänderung oder Abwesenheit automatisch akzeptiert wird."
-          ],
-          "sources": [
-            {
-              "title": "HDB: persönliche Teilnahme und aktuelle Regelungen",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            }
-          ]
-        },
-        {
-          "heading": "Nehmen Sie eine anpassbare Auswahlliste mit",
-          "paragraphs": [
-            "Prüfen Sie kurz vor dem Termin erneut die amtliche Wohnungsliste und die verfügbaren Optionen. Notieren Sie mehrere akzeptable Alternativen und Ausschlussgründe, etwa einen Preis oberhalb Ihrer bestätigten Finanzierung. Besprechen Sie diese Grenzen mit der mitantragstellenden Person, bevor Zeitdruck entsteht.",
-            "Führen Sie eine einfache Liste: Wohnungsreferenz; tatsächlich angegebener Preis; akzeptabler Kompromiss; offene Frage. Der Einstiegspreis eines Projekts ist nicht der Preis jeder Wohnung. Where To BTO hilft beim erneuten Abwägen von Projektstandorten, hält aber keine Wohnung frei und bestätigt keine Live-Verfügbarkeit.",
-            "Notieren Sie die genaue Wohnungsreferenz, den Link zum amtlichen Grundriss, den angegebenen Preis, die Quellenversion und den Prüfzeitpunkt. Trennen Sie veröffentlichte Fakten, persönliche Wünsche und offene Fragen. Der ungefähre Projektpunkt auf der unabhängigen Karte belegt weder Aussicht, Sonneneinstrahlung, Lärm noch einen barrierefreien Weg für eine bestimmte Wohnung.",
-            "Fiktiver Vergleich, keine echten Wohnungen: A passt zur bestätigten Finanzierung, doch eine Grundrissanforderung ist ungeklärt; B übersteigt die Finanzierung; C war gespeichert, wird in der amtlichen Liste inzwischen aber als vergeben angezeigt. Behalten Sie A als offene Frage, schließen Sie B ohne echte Finanzierungsänderung aus und entfernen Sie C aus den verfügbaren Alternativen. Eine Unbekannte wird nicht zum erfüllten Kriterium, weil andere Optionen wegfallen.",
-            "Die HDB-Merkliste beobachtet Wohnungen, reserviert sie aber nicht. Eine Buchung hängt von der Verfügbarkeit für Ihre ethnische Gruppe zum Termin ab. Laut HDB erhalten Sie bei Vergabe einer gemerkten Wohnung eine E-Mail; die Benachrichtigungshäufigkeit lässt sich im Merklisten-Dienst ändern. Nehmen Sie die Nachricht zum Anlass für eine Aktualisierung, nicht als vollständige Live-Liste. Prüfen Sie die amtliche Liste und Ihre vereinbarten Mindestanforderungen kurz vor dem Termin erneut."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: Buchung und Wohnungsvormerkliste",
-              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
-            },
-            {
-              "title": "HDB: Merkliste ist keine Reservierung",
-              "href": "https://ask.gov.sg/hdb/questions/cmttq9kyu02mc4a011yrfw5bh"
-            },
-            {
-              "title": "HDB: Vergabehinweise und Häufigkeit",
-              "href": "https://ask.gov.sg/hdb/questions/cmttq9kyy02mg4a01i1l4dxba"
-            }
-          ]
-        },
-        {
-          "heading": "Bereiten Sie die Buchungszahlung vor und trennen Sie spätere Schritte",
-          "paragraphs": [
-            "Bei der Buchung wird eine Optionsgebühr fällig, die Teil der Anzahlung ist. Prüfen Sie den aktuellen HDB-Betrag für den Wohnungstyp und die Zahlungsanweisungen Ihres Termins. Stellen Sie sicher, dass Sie mit dem verlangten Zahlungsmittel zahlen können; ein Gesamtbetrag aus Bargeld und CPF belegt das nicht.",
-            "Führen Sie getrennte Zeilen für Buchung, Unterzeichnung des Agreement for Lease und Schlüsselübergabe. Spätere Zahlungen und Termine hängen von Ihrer Finanzierung und den geltenden Regelungen ab. Nutzen Sie den vorhandenen Zahlungsleitfaden zur Planung und gleichen Sie seine Annahmen mit Ihren HDB- oder Kreditunterlagen ab. Zählen Sie bereits gezahlte Beträge nicht doppelt."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Optionsgebühr",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            },
-            {
-              "title": "HDB MyNiceHome: getrennte Kaufmeilensteine",
-              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Halten Sie die nächsten Schritte klar fest",
-          "paragraphs": [
-            "Prüfen Sie vor dem Gehen erhaltene Dokumente oder Bestätigungen und notieren Sie offene Aufgaben, Fristen und den amtlichen Kontaktweg. Markieren Sie offene Fragen als offen, bis HDB antwortet; die Checkliste belegt weder Anspruchsberechtigung noch einen abgeschlossenen Kauf.",
-            "Passen die verfügbaren Wohnungen nicht mehr, fragen Sie HDB nach den Folgen für Ihren Antrag, bevor Sie auf eine Auswahl verzichten. Buchung, Stornierung nach Buchung und Nichterscheinen sind unterschiedliche Situationen. Dieser Leitfaden entscheidet nicht, welche Regeln oder Ausnahmen für Ihren Haushalt gelten."
-          ],
-          "sources": [
-            {
-              "title": "HDB: aktuelle Buchungsanweisungen und nächste Schritte",
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Wägen Sie die Projektstandorte erneut ab",
-        "text": "Ordnen Sie Standortoptionen mit der unabhängigen Karte. Bestätigen Sie Buchung, Unterlagen und verfügbare Wohnungen bei HDB.",
-        "href": "/",
-        "label": "Vergleichskarte öffnen"
-      },
-      "next": [
-        {
-          "title": "Eine Wartelistennummer oberhalb des Angebots verstehen",
-          "href": "/guides/bto-queue-number-beyond-flat-supply"
-        },
-        {
-          "title": "Bargeld und CPF nach Zahlungsmeilensteinen planen",
-          "href": "/guides/bto-cash-cpf-payment-timeline"
-        },
-        {
-          "title": "Annahmen im Finanzierungsplan prüfen",
-          "href": "/tools/bto-roadmap"
-        },
-        {
-          "title": "Folgen einer Nichtauswahl prüfen",
-          "href": "/guides/declining-bto-flat-selection"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "选房预约准备",
       "title": "BTO 选房预约前，该准备什么？",
@@ -625,6 +250,256 @@
         },
         {
           "title": "核对不选房的后果",
+          "href": "/guides/declining-bto-flat-selection"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Persediaan tempahan",
+      "title": "Apa yang perlu dibawa ke janji temu tempahan flat BTO?",
+      "description": "Susun dokumen, pilihan unit dan bayaran mengikut jemputan HDB. Asingkan tempahan, perjanjian pajakan dan pengambilan kunci.",
+      "answer": "Rujuk pakej jemputan anda. Catat janji temu, sediakan dokumen keluarga, semak unit dan sahkan arahan bayaran yuran opsyen. Senarai umum tidak menjamin dokumen mencukupi atau unit masih tersedia semasa janji temu di Singapura.",
+      "sections": [
+        {
+          "heading": "Gunakan jemputan sebagai senarai semak",
+          "paragraphs": [
+            "Buka HDB Flat Portal melalui laman HDB. Catat tarikh, masa, tempat, dokumen dan tarikh akhir. Sertakan senarai flat bagi jualan dan jenis yang betul.",
+            "Buat lajur bagi syarat, individu dan baki tindakan. Contohnya, seorang sudah menyediakan bukti identiti tetapi bukti hubungan pasangan masih diperlukan. Ini sekadar contoh susunan."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Jemputan dan tempahan",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
+            }
+          ]
+        },
+        {
+          "heading": "Semak dokumen setiap orang",
+          "paragraphs": [
+            "Panduan HDB menyebut bukti identiti dan hubungan serta rekod mengikut keadaan keluarga. Padankan setiap syarat jemputan dengan permohonan sebenar. Contoh umum tidak menggantikan dokumen yang diminta.",
+            "Periksa nama pemilik, ketepatan dan cara penyerahan. Rujuk kekurangan atau percanggahan kepada HDB lebih awal. Jangan serah rekod identiti kepada Where To BTO atau pembantu tidak rasmi."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · Dokumen tempahan",
+              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "Sahkan kehadiran lebih awal",
+          "paragraphs": [
+            "HDB mewajibkan kehadiran sendiri. Semak aturan anda, sediakan masa perjalanan dan bawa notis rasmi sendiri. Elakkan bergantung pada tangkap layar keluarga lain.",
+            "Jika tidak dapat hadir, hubungi HDB dan baca arahan semasa. Panduan ini tidak menyediakan borang kuasa atau menyemak dokumen wakil. Jangan anggap wakil, pertukaran tarikh atau ketidakhadiran diterima secara automatik."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Kehadiran sendiri",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
+            }
+          ]
+        },
+        {
+          "heading": "Bawa pilihan alternatif",
+          "paragraphs": [
+            "Semak senarai rasmi menjelang janji temu. Bincangkan pilihan lain dan sebab menolak unit seperti harga melebihi dana yang disahkan dengan pemohon bersama.",
+            "Catat unit, harga sebenar, kompromi dan soalan. Harga permulaan projek tidak terpakai kepada semua unit. Peta membantu menilai lokasi tanpa menempah atau mengesahkan kekosongan.",
+            "Simpan pautan pelan rasmi, harga, versi sumber dan masa semakan setiap unit. Asingkan fakta, cita rasa dan persoalan. Penanda anggaran tidak menentukan pemandangan, cahaya, bunyi atau laluan mudah akses.",
+            "Contoh rekaan. A dalam bajet tetapi pelannya perlu disemak. B terlalu mahal dan hanya wajar dinilai semula jika dana berubah. C sudah diambil, jadi keluarkannya. Jangan terus menerima A kerana pilihan berkurang.",
+            "Senarai pantau HDB hanya memantau. Tempahan bergantung pada baki untuk kumpulan etnik anda ketika janji temu. Kekerapan e-mel tentang unit diambil boleh diubah. Semak semula senarai rasmi dan syarat minimum anda setiap kali menerima berita dan sebelum hadir."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · Senarai pantau",
+              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
+            },
+            {
+              "title": "HDB · Pemantauan tanpa tempahan",
+              "href": "https://ask.gov.sg/hdb/questions/cmttq9kyu02mc4a011yrfw5bh"
+            },
+            {
+              "title": "HDB · Tetapan pemberitahuan",
+              "href": "https://ask.gov.sg/hdb/questions/cmttq9kyy02mg4a01i1l4dxba"
+            }
+          ]
+        },
+        {
+          "heading": "Rancang bayaran mengikut peringkat",
+          "paragraphs": [
+            "Yuran opsyen dibayar ketika tempahan dan dikira dalam bayaran pendahuluan. Sahkan jumlah mengikut jenis flat dan cara bayaran yang diterima. Baki gabungan tunai dan CPF sahaja tidak mencukupi untuk menyemak cara bayaran.",
+            "Asingkan tempahan, tandatangan Agreement for Lease dan pengambilan kunci. Semak andaian jadual dengan dokumen HDB atau pemberi pinjaman kerana tarikh dan bayaran bergantung pada pembiayaan. Elak kiraan berganda."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Yuran opsyen",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
+            },
+            {
+              "title": "HDB MyNiceHome · Peringkat pembelian",
+              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "Catat tindakan sebelum pulang",
+          "paragraphs": [
+            "Semak dokumen dan akuan yang diterima. Catat baki tindakan, tarikh akhir dan saluran rasmi. Tunggu jawapan HDB bagi isu terbuka. Senarai ini tidak mengesahkan kelayakan atau pembelian.",
+            "Jika tiada yang sesuai, tanya HDB tentang kesan sebelum menolak. Tidak memilih, membatalkan tempahan dan terlepas janji temu berbeza. Sahkan peraturan atau pengecualian bagi keluarga anda."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Langkah tempahan seterusnya",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Bandingkan lokasi semula",
+        "text": "Gunakan peta bebas ini. Sahkan tempahan, dokumen dan unit dengan HDB.",
+        "href": "/",
+        "label": "Buka peta perbandingan"
+      },
+      "next": [
+        {
+          "title": "Jika nombor giliran melebihi bekalan",
+          "href": "/guides/bto-queue-number-beyond-flat-supply"
+        },
+        {
+          "title": "Rancang tunai dan CPF",
+          "href": "/guides/bto-cash-cpf-payment-timeline"
+        },
+        {
+          "title": "Andaian pelan pembiayaan",
+          "href": "/tools/bto-roadmap"
+        },
+        {
+          "title": "Kesan tidak memilih flat",
+          "href": "/guides/declining-bto-flat-selection"
+        }
+      ]
+    },
+    "ta": {
+      "category": "முன்பதிவு",
+      "title": "BTO முன்பதிவுச் சந்திப்புக்கு என்ன தேவை?",
+      "description": "HDB அழைப்பின்படி ஆவணங்கள், வீடுகள், கட்டணங்களைப் பட்டியலிடுங்கள். முன்பதிவு, குத்தகை ஒப்பந்தம், சாவி பெறுதல் தனித்தனி படிகள்.",
+      "answer": "உங்கள் அழைப்பில் தேதியையும் குடும்ப ஆவணங்களையும் பாருங்கள். விரும்பும் வீடுகளையும் தேர்வுக் கட்டண முறையையும் சரிபாருங்கள். பொதுப் பட்டியல் ஆவணங்கள் போதும் என்றோ விரும்பிய வீடு கிடைக்கும் என்றோ உறுதி தராது.",
+      "sections": [
+        {
+          "heading": "அழைப்பிலிருந்து பட்டியல் தயாரியுங்கள்",
+          "paragraphs": [
+            "HDB தளம் வழியாக HDB Flat Portal திறந்து நாள், நேரம், இடம், ஆவணங்கள், கடைசித் தேதி குறியுங்கள். அந்த விற்பனைக்கான சரியான வகை வீட்டுப் பட்டியலை இணைக்கவும்.",
+            "தேவை, நபர், மீதிச் செயல் என மூன்று பத்திகள் இடுங்கள். ஒருவரின் அடையாளச் சான்று தயார், உறவுச் சான்று நிலுவை என்பது ஓர் உதாரணம் மட்டுமே."
+          ],
+          "sources": [
+            {
+              "title": "HDB · அழைப்பும் பதிவும்",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
+            }
+          ]
+        },
+        {
+          "heading": "ஒவ்வொருவரின் ஆவணங்கள்",
+          "paragraphs": [
+            "அடையாளம், உறவு, குடும்பச் சூழலுக்கேற்ற பிற ஆவணங்கள் தேவைப்படலாம். HDB எடுத்துக்காட்டுகளை மட்டும் நம்பாமல் உங்கள் விண்ணப்பத்திற்கான அழைப்பைப் பாருங்கள்.",
+            "யாருடைய ஆவணம், விவரம் சரியா, எப்படி வழங்குவது எனப் பாருங்கள். குறை இருந்தால் முன்பே HDB-யிடம் கேளுங்கள். இத்தளத்திலோ அதிகாரமற்ற உதவியாளரிடமோ அடையாள ஆவணங்களைத் தராதீர்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · ஆவணங்கள்",
+              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "வருகையை உறுதிப்படுத்துங்கள்",
+          "paragraphs": [
+            "HDB நேரில் வரக் கோருகிறது. பயண நேரத்தை ஒதுக்கி உங்கள் அறிவிப்பை வைத்திருங்கள். வேறு குடும்பத்தின் திரைப் படத்தை நம்பாதீர்கள்.",
+            "வர முடியாவிட்டால் HDB-யை அணுகி தற்போதைய விதிகளைப் பாருங்கள். இங்கு அதிகாரக் கடிதமோ பிரதிநிதி ஆவணச் சோதனையோ கிடையாது. மாற்று நபர், தேதி மாற்றம், வராமை தானாக ஏற்கப்படும் என எண்ணாதீர்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · நேரில் வருதல்",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
+            }
+          ]
+        },
+        {
+          "heading": "மாற்று வீடுகளைத் தேருங்கள்",
+          "paragraphs": [
+            "சந்திப்புக்கு முன் அதிகாரபூர்வப் பட்டியலை மீண்டும் பாருங்கள். மாற்று வீடுகளையும் நிதி வரம்பை மீறுதல் போன்ற நிராகரிப்புக் காரணங்களையும் இணை விண்ணப்பதாரருடன் பேசுங்கள்.",
+            "வீட்டு எண், விலை, ஏற்கக்கூடிய குறை, கேள்வி ஆகியவற்றைப் பதியுங்கள். தொடக்க விலை எல்லா வீடுகளுக்கும் பொருந்தாது. வரைபடம் இடம் பார்க்க உதவும். வீடு ஒதுக்கவோ இருப்பை உறுதிப்படுத்தவோ முடியாது.",
+            "ஒவ்வொரு வீட்டின் வரைபட இணைப்பு, விலை, பதிப்பு, பார்த்த நேரத்தைக் குறியுங்கள். தகவல், விருப்பம், கேள்வி தனித்தனி. தோராய இடக்குறியால் காட்சி, வெயில், சத்தம், தடையற்ற பாதையை அறிய முடியாது.",
+            "உதாரணமாக A விலை பொருந்தியும் அறை அமைப்பு தெரியவில்லை. B விலை அதிகம் என்பதால் நிதி மாறினால் மட்டும் பரிசீலிக்கவும். C ஏற்கெனவே பதிவாகிவிட்டதால் நீக்குங்கள். வேறு வீடு இல்லாததால் A பொருந்தும் எனக் கொள்ளாதீர்கள்.",
+            "HDB கண்காணிப்புப் பட்டியல் வீட்டை ஒதுக்காது. சந்திப்பின்போது உங்கள் இனக் குழுவுக்கு உள்ள இருப்பு முக்கியம். பதிவான வீடுகளுக்கான மின்னஞ்சல் இடைவெளியை மாற்றலாம். செய்தி வந்ததும் சந்திப்புக்கு முன்பும் பட்டியலையும் குறைந்தபட்சத் தேவைகளையும் சரிபாருங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · கண்காணிப்பு",
+              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
+            },
+            {
+              "title": "HDB · கண்காணிப்பின் வரம்பு",
+              "href": "https://ask.gov.sg/hdb/questions/cmttq9kyu02mc4a011yrfw5bh"
+            },
+            {
+              "title": "HDB · அறிவிப்பு அமைப்புகள்",
+              "href": "https://ask.gov.sg/hdb/questions/cmttq9kyy02mg4a01i1l4dxba"
+            }
+          ]
+        },
+        {
+          "heading": "தவணைகளைத் திட்டமிடுங்கள்",
+          "paragraphs": [
+            "முன்பதிவின் தேர்வுக் கட்டணம் முன்பணத்தில் அடங்கும். வீட்டு வகைக்கான தொகையையும் செலுத்தும் முறையையும் உறுதிசெய்யுங்கள். ரொக்கமும் CPF-உம் சேர்ந்த இருப்பை மட்டும் பார்க்காதீர்கள்.",
+            "பதிவு, Agreement for Lease கையெழுத்து, சாவி பெறுதல் எனப் பிரியுங்கள். நிதி ஏற்பாட்டின்படி தேதியும் தொகையும் மாறும். அட்டவணையை HDB அல்லது கடன் ஆவணத்துடன் ஒப்பிட்டு ஒரே தொகையை இருமுறை சேர்க்காதீர்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · தேர்வுக் கட்டணம்",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
+            },
+            {
+              "title": "HDB MyNiceHome · கொள்முதல் படிகள்",
+              "href": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sbf-buying-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "திரும்பும் முன்",
+          "paragraphs": [
+            "கிடைத்த ஆவணங்களையும் ரசீதுகளையும் பாருங்கள். மீதிச் செயல், தேதி, தொடர்பைக் குறியுங்கள். நிலுவைக்கு HDB பதிலைப் பெறுங்கள். பட்டியல் தகுதி அல்லது கொள்முதல் சான்றாகாது.",
+            "வீடு பொருந்தாவிட்டால் தேர்வு செய்யாததன் விளைவை முதலில் HDB-யிடம் கேளுங்கள். ரத்து செய்தல், வராமை ஆகியவற்றின் விதிகளும் விலக்குகளும் வேறுபடலாம்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · அடுத்த படிகள்",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/booking-of-flat"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "இடங்களை மீண்டும் ஒப்பிடுங்கள்",
+        "text": "இவ்வரைபடத்தில் இடங்களைப் பார்த்து பதிவையும் ஆவணங்களையும் இருப்பையும் HDB-யிடம் உறுதிசெய்யுங்கள்.",
+        "href": "/",
+        "label": "வரைபடம்"
+      },
+      "next": [
+        {
+          "title": "வரிசை எண் வீடுகளின் எண்ணிக்கையை மீறினால்",
+          "href": "/guides/bto-queue-number-beyond-flat-supply"
+        },
+        {
+          "title": "ரொக்கம் மற்றும் CPF திட்டம்",
+          "href": "/guides/bto-cash-cpf-payment-timeline"
+        },
+        {
+          "title": "நிதித் திட்ட அனுமானங்கள்",
+          "href": "/tools/bto-roadmap"
+        },
+        {
+          "title": "தேர்வு செய்யாததன் விளைவுகள்",
           "href": "/guides/declining-bto-flat-selection"
         }
       ]

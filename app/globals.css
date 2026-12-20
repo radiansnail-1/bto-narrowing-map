@@ -511,3 +511,24 @@ button { color: inherit; }
   .article-body { padding-inline: 18px; }
   .article-body a { overflow-wrap: anywhere; }
 }
+
+.site-language-links { display: flex; align-items: center; gap: 14px; white-space: nowrap; }
+.site-language-links a { color: var(--link); font-size: 13px; font-weight: 600; text-decoration: none; padding-block: 6px; }
+.site-language-links a:hover { text-decoration: underline; }
+.article-next a { gap: 12px; }
+.article-next a > span { flex-shrink: 0; }
+.article-languages a { display: inline-flex; align-items: center; min-height: 32px; }
+html:lang(ta) .content-shell { overflow-wrap: anywhere; line-height: 1.65; }
+html:lang(ta) .content-hero h1 { font-size: clamp(24px, 4vw, 36px); letter-spacing: normal; line-height: 1.42; }
+html:lang(ta) .article-body h2, html:lang(ta) .content-callout h2 { font-size: 20px; letter-spacing: normal; line-height: 1.55; }
+html:lang(ta) .breadcrumbs { flex-wrap: wrap; }
+@media (max-width: 1023px) {
+  .site-language-links { order: 1; margin-left: auto; }
+  .site-nav { order: 2; }
+}
+@media (max-width: 365px) {
+  .site-header-inner { padding-inline: 9px; }
+  .site-language-links { gap: 8px; }
+  .site-language-links a { font-size: 12px; }
+  .site-wordmark { font-size: 17px; }
+}

@@ -122,360 +122,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Entrega de llaves y mudanza",
-      "title": "Defectos del BTO antes de reformar: qué registrar y comunicar",
-      "description": "Documenta el estado por estancia, utiliza el canal oficial de HDB y sigue las inspecciones conjunta y final antes de que las obras alteren las pruebas.",
-      "answer": "Revisa la vivienda de forma sistemática tras recibir las llaves, documenta cada incidencia y comunícala al Building Service Centre (BSC) o por la vía oficial en línea antes de reformar. Conserva el acuse, la actuación acordada y el resultado de la inspección final. HDB indica comunicar los defectos en 30 días y antes de las obras; el Defects Liability Period (DLP) de un año es otro plazo. Consulta al BSC sobre tus fechas e incidencias pendientes.",
-      "sections": [
-        {
-          "heading": "Empieza por la fecha de entrega y los componentes incluidos",
-          "paragraphs": [
-            "Anota la fecha real de entrega de llaves, el proyecto, la referencia de la vivienda y los componentes suministrados. Usa el Welcome Kit y los documentos de compra, incluidos los componentes opcionales, como lista de entrega; no las fotos de otro propietario.",
-            "Revisa una estancia cada vez y asigna una referencia breve a cada incidencia, como cocina-01. La guía de HDB recomienda una revisión sistemática y marcar los puntos con cinta de pintor o notas. Describe lo observado sin decidir la causa ni prometer que toda imperfección da derecho a reparación."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: mudanza y revisión, actualizado el 27 de julio de 2026",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Haz que cada registro sea fácil de localizar y entender",
-          "paragraphs": [
-            "Por cada punto, conserva estancia, posición exacta, fecha, observación, referencia de foto y pregunta. Una foto amplia sitúa el elemento; otra cercana muestra el problema. Guarda los archivos originales y registra por separado los cambios posteriores. Evita documentos personales o personas en las fotos compartidas para valoración.",
-            "Ejemplo ficticio: cocina-01, borde inferior de una puerta de armario suministrada, foto anterior a las obras, marca visible, pregunta: valorar si necesita reparación. Es una observación, no prueba de mala ejecución. HDB señala que pequeñas variaciones de color o de anchura de juntas pueden ser características normales del material o la construcción."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: variaciones normales e inspección sistemática",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Distingue la instrucción de comunicación del DLP",
-          "paragraphs": [
-            "La guía de mudanza indica que los defectos deben comunicarse en los 30 días siguientes a la entrega de llaves y antes de reformar. Explica que hacerlo después dificulta determinar responsabilidades. Anota esa instrucción temprana junto al DLP de un año, que según la guía comienza con la entrega.",
-            "La página de reparación de HDB ofrece la vía en línea o el BSC durante el DLP de un año. Si han pasado 30 días, han comenzado las obras o aparece otra incidencia, contacta pronto con el BSC aportando la historia real. Ninguno de esos plazos permite deducir por sí solo la pérdida automática de toda cobertura o una aprobación; solicita la valoración y el siguiente paso aplicables."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: comunicación y DLP",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            },
-            {
-              "title": "HDB: reparación durante y después del DLP de un año",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
-            }
-          ]
-        },
-        {
-          "heading": "Utiliza el canal oficial y conserva la respuesta",
-          "paragraphs": [
-            "Usa el QR del Welcome Kit o contacta con el BSC de tu proyecto y comprueba que el destino sea el servicio oficial. HDB también identifica una vía de reparación en línea. Guarda la lista enviada, fecha, referencia y acuse; una lista sin enviar o un mensaje al contratista de reformas no es ese acuse.",
-            "La guía describe revisión del BSC, inspección conjunta para verificar las incidencias, reparación e inspección final. Lleva las mismas referencias y registra la actuación o explicación acordada para cada una. Si un punto no se acepta o necesita información, déjalo pendiente en vez de marcarlo reparado."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: BSC e inspecciones",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            },
-            {
-              "title": "HDB: vías oficiales de reparación",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
-            }
-          ]
-        },
-        {
-          "heading": "Coordina reparaciones y reformas con acuerdos reales",
-          "paragraphs": [
-            "Pregunta al BSC por el acceso, los trabajos previstos y la próxima inspección antes de fijar la reforma según una fecha supuesta de finalización. La guía dice que las reparaciones suelen durar menos de dos semanas; no promete ese plazo para tu incidencia. Conserva cualquier confirmación real de calendario.",
-            "No modifiques una zona en discusión solo para aclarar una foto. No desmontes elementos eléctricos, de fontanería o estructurales para diagnosticarlos. La autorización de reforma es otro proceso: HDB exige contratistas de su directorio y permiso previo para determinados trabajos. Comunicar un defecto no autoriza tu reforma."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: calendario de reparación",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            },
-            {
-              "title": "HDB: responsabilidades y autorizaciones de reforma",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        },
-        {
-          "heading": "Cierra cada punto con pruebas, no solo con una visita",
-          "paragraphs": [
-            "En la inspección final, compara cada elemento con la observación original y los trabajos acordados. Registra fecha, resultado y cualquier incidencia o seguimiento pendiente. Que se haya celebrado una visita no demuestra que todo esté resuelto. Pregunta al BSC cómo tratará lo pendiente y guarda la respuesta.",
-            "Después del DLP de un año, HDB remite a un contratista de reparación y señala que se puede pedir ayuda adicional a la HDB Branch. Utiliza la vía aplicable a tu caso. Where To BTO ayuda a organizar comparaciones de proyectos y preguntas de planificación; no inspecciona viviendas, certifica reparaciones ni decide responsabilidades."
-          ],
-          "sources": [
-            {
-              "title": "HDB: ayuda después del DLP de un año",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Conecta la elección del proyecto con la preparación de la mudanza",
-        "text": "Usa los registros con fuentes para comparar ubicaciones y conserva tu registro de estado y reparación junto a la correspondencia oficial del BSC.",
-        "href": "/bto-projects",
-        "label": "Ver registros de proyectos"
-      },
-      "next": [
-        {
-          "href": "/guides/choosing-bto-white-flat-option",
-          "title": "Revisar distribución y alcance escrito de las obras"
-        },
-        {
-          "href": "/guides/hps-fire-home-insurance",
-          "title": "Separar reparaciones de cobertura de seguros"
-        },
-        {
-          "href": "/guides/bto-flat-booking-appointment-checklist",
-          "title": "Revisar la preparación previa de la reserva"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Remise des clés et emménagement",
-      "title": "Défauts du BTO avant rénovation : que consigner et signaler ?",
-      "description": "Documentez l’état pièce par pièce, utilisez le canal officiel HDB et suivez les inspections conjointe et finale avant que les travaux modifient les preuves.",
-      "answer": "Inspectez méthodiquement le logement après la remise des clés, consignez chaque problème et signalez-le au Building Service Centre (BSC) ou par le canal officiel en ligne avant rénovation. Gardez l’accusé, l’action convenue et le résultat de l’inspection finale. HDB demande un signalement sous 30 jours et avant travaux ; le Defects Liability Period (DLP) d’un an est un délai distinct. Interrogez le BSC sur vos dates et les points non résolus.",
-      "sections": [
-        {
-          "heading": "Commencez par la date des clés et les éléments fournis",
-          "paragraphs": [
-            "Notez la date réelle de remise des clés, le projet, la référence du logement et les éléments livrés. Utilisez le Welcome Kit et vos documents d’achat, composants optionnels compris, plutôt que les photos d’un autre propriétaire pour vérifier la livraison.",
-            "Inspectez une pièce à la fois et attribuez un repère court à chaque point, par exemple cuisine-01. Le guide HDB recommande un contrôle systématique et des repères avec ruban de peintre ou notes. Décrivez l’observation sans en décider la cause ni promettre que toute imperfection sera réparée."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome : emménagement et contrôle, mise à jour du 27 juillet 2026",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Rendez chaque observation facile à situer et comprendre",
-          "paragraphs": [
-            "Pour chaque point, gardez pièce, emplacement précis, date, observation, référence photo et question. Une vue large situe l’élément ; un gros plan montre le problème. Conservez les fichiers originaux et notez séparément les changements ultérieurs. Évitez documents personnels et personnes sur les photos transmises pour évaluation.",
-            "Exemple fictif : cuisine-01, bord inférieur d’une porte de placard fournie, photo avant travaux, marque visible, question : faut-il une réparation ? Cela consigne une observation, sans prouver une malfaçon. HDB précise que de légères différences de couleur ou de largeur des joints peuvent être des caractéristiques normales des matériaux ou de la construction."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome : variations normales et contrôle systématique",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Distinguez l’instruction de signalement et le DLP",
-          "paragraphs": [
-            "Le guide demande de signaler les défauts dans les 30 jours suivant la remise des clés, avant de commencer les rénovations. Il explique qu’après travaux, l’attribution de la responsabilité devient plus difficile. Notez cette instruction précoce à côté du DLP d’un an, qui commence à la remise des clés selon le guide.",
-            "La page HDB sur les réparations propose le canal en ligne ou le BSC pendant le DLP d’un an. Si 30 jours sont passés, si les travaux ont commencé ou si un nouveau problème apparaît, contactez rapidement le BSC avec l’historique réel. Aucun de ces délais ne suffit à conclure à une perte automatique de toute couverture ou à une acceptation ; demandez l’évaluation et la suite applicables."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome : délais de signalement et DLP",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            },
-            {
-              "title": "HDB : réparations pendant et après le DLP d’un an",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
-            }
-          ]
-        },
-        {
-          "heading": "Utilisez le canal officiel et suivez la réponse",
-          "paragraphs": [
-            "Utilisez le QR du Welcome Kit ou contactez le BSC de votre projet en vérifiant que la destination est le service officiel. HDB indique aussi un canal de réparation en ligne. Gardez liste envoyée, date, référence et accusé ; une liste non transmise ou un message à l’entrepreneur de rénovation ne constitue pas cet accusé.",
-            "Le guide décrit l’examen par le BSC, une inspection conjointe pour vérifier les points, les réparations puis une inspection finale. Utilisez les mêmes repères et notez l’action ou l’explication convenue pour chacun. Si un point n’est pas accepté ou nécessite des informations, gardez-le ouvert plutôt que de le déclarer réparé."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome : BSC et inspections",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            },
-            {
-              "title": "HDB : canaux officiels de réparation",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
-            }
-          ]
-        },
-        {
-          "heading": "Coordonnez réparations et rénovation avec un calendrier confirmé",
-          "paragraphs": [
-            "Interrogez le BSC sur l’accès, les travaux prévus et la prochaine inspection avant de caler la rénovation sur une date de fin supposée. Le guide évoque une durée habituelle inférieure à deux semaines ; ce n’est pas un délai garanti pour votre problème. Conservez toute confirmation réelle du calendrier.",
-            "Ne modifiez pas une zone contestée simplement pour rendre une photo plus claire. Ne démontez pas d’éléments électriques, de plomberie ou de structure pour établir vous-même un diagnostic. L’autorisation de rénovation est distincte : HDB exige des entrepreneurs inscrits et un accord préalable pour certains travaux. Un signalement de défaut n’autorise pas votre rénovation."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome : programmation des réparations",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            },
-            {
-              "title": "HDB : responsabilités et autorisations de rénovation",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        },
-        {
-          "heading": "Clôturez chaque point avec des éléments vérifiables",
-          "paragraphs": [
-            "À l’inspection finale, comparez chaque point à l’observation initiale et aux travaux convenus. Notez date, résultat et éventuel problème ou suivi restant. La tenue d’une visite ne prouve pas que tout est réglé. Demandez au BSC comment les points ouverts seront traités et conservez sa réponse.",
-            "Après le DLP d’un an, la page HDB oriente vers un entrepreneur de réparation et indique que l’on peut solliciter son HDB Branch pour une aide complémentaire. Utilisez le canal adapté à votre situation. Where To BTO aide à organiser les comparaisons de projets et les questions de préparation ; il n’inspecte pas les logements, ne certifie pas les réparations et ne décide pas des responsabilités."
-          ],
-          "sources": [
-            {
-              "title": "HDB : aide après le DLP d’un an",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Reliez choix du projet et préparation de l’emménagement",
-        "text": "Comparez les emplacements grâce aux fiches sourcées et conservez votre relevé d’état et de réparation avec les échanges officiels du BSC.",
-        "href": "/bto-projects",
-        "label": "Consulter les fiches des projets"
-      },
-      "next": [
-        {
-          "href": "/guides/choosing-bto-white-flat-option",
-          "title": "Vérifier plan fourni et périmètre écrit des travaux"
-        },
-        {
-          "href": "/guides/hps-fire-home-insurance",
-          "title": "Distinguer réparation et couverture d’assurance"
-        },
-        {
-          "href": "/guides/bto-flat-booking-appointment-checklist",
-          "title": "Revoir la préparation de la réservation"
-        }
-      ]
-    },
-    "de": {
-      "category": "Schlüsselübergabe und Einzug",
-      "title": "BTO-Mängel vor der Renovierung: Was dokumentieren und melden?",
-      "description": "Erfassen Sie den Zustand Raum für Raum, nutzen Sie den offiziellen HDB-Meldeweg und verfolgen Sie gemeinsame und abschließende Prüfungen vor dem Umbau.",
-      "answer": "Prüfen Sie die Wohnung nach der Schlüsselübergabe systematisch, dokumentieren Sie jeden Punkt und melden Sie ihn vor der Renovierung beim Building Service Centre (BSC) oder über den offiziellen Onlineweg. Bewahren Sie Bestätigung, vereinbarte Maßnahmen und Abschlussprüfung auf. HDB verlangt die Meldung innerhalb von 30 Tagen und vor Baubeginn; die einjährige Defects Liability Period (DLP) ist ein eigener Zeitraum. Klären Sie Ihre tatsächlichen Daten und offenen Punkte mit dem BSC.",
-      "sections": [
-        {
-          "heading": "Mit Schlüsseldatum und Lieferumfang beginnen",
-          "paragraphs": [
-            "Notieren Sie das tatsächliche Datum der Schlüsselübergabe, Projekt, Wohnungsreferenz und mitgelieferte Bestandteile. Nutzen Sie Welcome Kit und Kaufunterlagen einschließlich gewählter Zusatzkomponenten als Lieferliste, statt Fotos anderer Eigentümer heranzuziehen.",
-            "Prüfen Sie einen Raum nach dem anderen und geben Sie jedem Punkt eine kurze Kennung wie Küche-01. HDBs Einzugsratgeber empfiehlt systematisches Prüfen und Markieren mit Malerkrepp oder Notizzetteln. Beschreiben Sie Beobachtungen, ohne die Ursache festzulegen oder für jede Unvollkommenheit eine Reparatur zu versprechen."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: Einzug und Mängelprüfung, Stand 27. Juli 2026",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Jeden Eintrag verständlich und auffindbar machen",
-          "paragraphs": [
-            "Halten Sie Raum, genaue Stelle, Datum, Beobachtung, Fotoreferenz und Frage fest. Eine Übersichtsaufnahme zeigt die Lage, eine Nahaufnahme den betreffenden Punkt. Bewahren Sie Originaldateien auf und notieren Sie spätere Änderungen gesondert. Persönliche Unterlagen oder Personen gehören nicht auf zur Beurteilung geteilte Fotos.",
-            "Fiktives Beispiel: Küche-01, untere Kante einer mitgelieferten Schranktür, vor Baubeginn fotografiert, sichtbare Markierung, Frage: Ist eine Nachbesserung nötig? Das ist eine Beobachtung, kein Beweis mangelhafter Ausführung. Laut HDB können leichte Farb- oder Fugenbreitenunterschiede normale Material- oder Baueigenschaften sein."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: normale Abweichungen und systematische Prüfung",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            }
-          ]
-        },
-        {
-          "heading": "Meldeanweisung und DLP getrennt festhalten",
-          "paragraphs": [
-            "Der Einzugsratgeber verlangt die Meldung innerhalb von 30 Tagen nach Schlüsselübergabe und vor Beginn der Renovierung. Nach Baubeginn sei die Verantwortung schwerer festzustellen. Halten Sie diese frühe Meldeanweisung neben dem einjährigen DLP fest, der laut Ratgeber bei Schlüsselübergabe beginnt.",
-            "HDBs Nachbesserungsseite nennt während des einjährigen DLP den Onlineweg oder das BSC. Sind 30 Tage vergangen, Arbeiten begonnen oder neue Probleme aufgetreten, kontaktieren Sie das BSC zeitnah mit dem tatsächlichen Verlauf. Aus keinem Zeitraum allein folgt automatisch ein vollständiger Anspruchsverlust oder eine Zusage; fragen Sie nach Prüfung und weiterem Vorgehen im Einzelfall."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: Meldezeitpunkt und DLP",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            },
-            {
-              "title": "HDB: Nachbesserung während und nach dem einjährigen DLP",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
-            }
-          ]
-        },
-        {
-          "heading": "Offiziell melden und die Antwort verfolgen",
-          "paragraphs": [
-            "Nutzen Sie den QR-Code im Welcome Kit oder kontaktieren Sie das BSC Ihres Projekts; prüfen Sie, dass das Ziel der offizielle Dienst ist. HDB nennt auch einen Onlineweg. Bewahren Sie gesendete Liste, Datum, Referenz und Eingangsbestätigung auf. Eine ungesendete Liste oder Nachricht an den Renovierungsbetrieb ist keine solche Bestätigung.",
-            "Der Ratgeber beschreibt BSC-Prüfung, gemeinsame Besichtigung zur Überprüfung, Nachbesserung und Abschlussprüfung. Verwenden Sie dieselben Kennungen und notieren Sie je Punkt vereinbarte Maßnahmen oder Erklärungen. Wird ein Punkt nicht anerkannt oder braucht es weitere Angaben, bleibt er offen statt als repariert zu gelten."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: BSC und Besichtigungen",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            },
-            {
-              "title": "HDB: offizielle Meldewege",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
-            }
-          ]
-        },
-        {
-          "heading": "Reparaturen und Renovierung nach bestätigtem Ablauf planen",
-          "paragraphs": [
-            "Fragen Sie das BSC nach Zugang, geplanten Arbeiten und nächstem Prüftermin, bevor Sie die Renovierung auf einen angenommenen Fertigstellungstag ausrichten. Der Ratgeber nennt üblicherweise weniger als zwei Wochen für Reparaturen; das ist keine zugesagte Frist für Ihren Punkt. Bewahren Sie tatsächliche Terminbestätigungen auf.",
-            "Verändern Sie eine strittige Stelle nicht bloß für ein deutlicheres Foto. Zerlegen Sie keine Elektro-, Sanitär- oder Bauteile zur eigenen Diagnose. Renovierungsgenehmigungen sind ein eigener Vorgang: HDB verlangt gelistete Betriebe und für bestimmte Arbeiten eine vorherige Erlaubnis. Eine Mängelmeldung genehmigt keinen Umbau."
-          ],
-          "sources": [
-            {
-              "title": "HDB MyNiceHome: Reparaturplanung",
-              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
-            },
-            {
-              "title": "HDB: Verantwortung und Renovierungsgenehmigungen",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        },
-        {
-          "heading": "Jeden Punkt anhand von Ergebnissen abschließen",
-          "paragraphs": [
-            "Vergleichen Sie bei der Abschlussprüfung jeden Punkt mit der ursprünglichen Beobachtung und den vereinbarten Arbeiten. Halten Sie Datum, Ergebnis sowie verbleibende Fragen oder Folgeschritte fest. Eine erfolgte Besichtigung beweist nicht, dass alles erledigt ist. Fragen Sie das BSC nach dem Umgang mit offenen Punkten und bewahren Sie die Antwort auf.",
-            "Nach dem einjährigen DLP verweist HDB auf einen Reparaturbetrieb; für weitere Unterstützung können Eigentümer ihre HDB Branch kontaktieren. Nutzen Sie den für Ihre Situation passenden Weg. Where To BTO hilft beim Projektvergleich und bei Planungsfragen, prüft aber keine Wohnungen, bescheinigt keine Reparaturen und entscheidet nicht über Haftung."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Unterstützung nach dem einjährigen DLP",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Projektwahl und Einzugsprüfung verbinden",
-        "text": "Nutzen Sie die quellenverknüpften Projektangaben für Standortvergleiche und bewahren Sie Zustands- und Reparaturnotizen bei der offiziellen BSC-Korrespondenz auf.",
-        "href": "/bto-projects",
-        "label": "Projektangaben ansehen"
-      },
-      "next": [
-        {
-          "href": "/guides/choosing-bto-white-flat-option",
-          "title": "Gelieferten Grundriss und schriftlichen Arbeitsumfang prüfen"
-        },
-        {
-          "href": "/guides/hps-fire-home-insurance",
-          "title": "Reparaturfragen und Versicherungsschutz trennen"
-        },
-        {
-          "href": "/guides/bto-flat-booking-appointment-checklist",
-          "title": "Frühere Buchungsvorbereitung nachlesen"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "领取钥匙与入住",
       "title": "BTO 装修前发现问题：应记录和报修什么？",
@@ -591,6 +237,242 @@
         {
           "href": "/guides/bto-flat-booking-appointment-checklist",
           "title": "回顾较早的选房预约准备"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Kunci dan perpindahan",
+      "title": "Kecacatan flat BTO yang perlu direkod dan dilaporkan sebelum ubah suai",
+      "description": "Periksa setiap bilik, lapor kepada HDB dan ikuti pemeriksaan bersama serta pemeriksaan akhir sebelum bukti berubah.",
+      "answer": "Selepas mendapat kunci, catat setiap masalah dan lapor kepada Pusat Khidmat Bangunan (BSC) atau dalam talian. Simpan pengesahan, tindakan dipersetujui dan hasil akhir. Panduan HDB meminta laporan dalam 30 hari sebelum kerja bermula. Tempoh tanggungan kecacatan (DLP) setahun berasingan. Tanya BSC tentang tarikh dan isu tertunggak.",
+      "sections": [
+        {
+          "heading": "Tarikh kunci dan kelengkapan",
+          "paragraphs": [
+            "Catat tarikh kunci, projek, unit dan kelengkapan. Rujuk Welcome Kit dan dokumen pembelian termasuk pilihan tambahan. Gambar jiran mungkin berbeza.",
+            "Periksa satu ruang demi satu. Beri kod seperti dapur-01. HDB menyarankan pita pelekat cat atau nota. Huraikan apa yang dilihat tanpa meneka sebab atau menjanjikan pembaikan."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · Panduan 27 Julai 2026",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "Permudahkan pencarian setiap masalah",
+          "paragraphs": [
+            "Rekod bilik, lokasi tepat, tarikh, pemerhatian, nombor foto dan soalan. Ambil gambar luas dan dekat tanpa orang atau dokumen peribadi. Simpan fail asal dan rekod perubahan kemudian secara berasingan.",
+            "Contoh rekaan bagi dapur-01 ialah kesan pada bawah pintu kabinet sebelum kerja. Minta penilaian. Itu belum membuktikan mutu kerja buruk. Menurut HDB, sedikit perbezaan warna atau lebar turapan celah jubin boleh jadi biasa."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · Variasi biasa",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "Bezakan tempoh laporan dan DLP",
+          "paragraphs": [
+            "Panduan menetapkan laporan dalam 30 hari sejak mengambil kunci dan sebelum ubah suai kerana tanggungjawab lebih sukar ditentukan kemudian. DLP setahun juga bermula apabila kunci diambil.",
+            "Dalam DLP, gunakan khidmat dalam talian atau BSC. Jika sudah melebihi 30 hari, kerja bermula atau isu baharu timbul, segera beri kronologi kepada BSC. Minta penilaian dan langkah seterusnya tanpa menganggap tuntutan pasti lulus atau luput."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · Masa laporan",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            },
+            {
+              "title": "HDB · Pembaikan semasa dan selepas DLP",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
+            }
+          ]
+        },
+        {
+          "heading": "Lapor dan jejaki jawapan",
+          "paragraphs": [
+            "Imbas kod QR Welcome Kit, hubungi BSC projek atau guna laman pembaikan HDB. Semak saluran rasmi. Simpan senarai yang dihantar, tarikh, rujukan dan akuan penerimaan. Mesej kepada kontraktor sahaja tidak memadai.",
+            "Selepas semakan BSC ada pemeriksaan bersama, pembaikan dan pemeriksaan akhir. Bawa kod yang sama dan catat persetujuan atau penjelasan setiap isu. Biarkan perkara ditolak atau kurang maklumat terbuka."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · Pemeriksaan BSC",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            },
+            {
+              "title": "HDB · Saluran pembaikan",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
+            }
+          ]
+        },
+        {
+          "heading": "Selaraskan jadual sebenar",
+          "paragraphs": [
+            "Sahkan akses, kerja dan pemeriksaan berikut dengan BSC sebelum menetapkan tarikh ubah suai. Panduan menyebut biasanya kurang dua minggu tanpa jaminan. Simpan pengesahan jadual.",
+            "Jangan ubah tempat untuk bergambar atau buka sendiri bahagian elektrik, paip atau struktur. Gunakan kontraktor tersenarai HDB dan dapatkan kebenaran awal untuk kerja tertentu. Laporan kecacatan tidak memberi kelulusan ubah suai."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · Jadual pembaikan",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            },
+            {
+              "title": "HDB · Tanggungjawab dan izin",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
+            }
+          ]
+        },
+        {
+          "heading": "Tutup rekod selepas pengesahan",
+          "paragraphs": [
+            "Bandingkan setiap hasil dengan catatan asal dan kerja dipersetujui. Rekod tarikh lawatan akhir, hasil dan baki isu. Tanya BSC cara susulan dan simpan jawapannya.",
+            "Selepas DLP, HDB menyarankan kontraktor pembaikan dan bantuan lanjut cawangan HDB. Where To BTO membantu perancangan sahaja, tanpa memeriksa flat, mengesahkan pembaikan atau menentukan liabiliti."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Bantuan selepas DLP",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Dari pilihan projek hingga berpindah",
+        "text": "Bandingkan lokasi melalui rekod bersumber. Simpan rekod keadaan dan pembaikan bersama surat BSC.",
+        "href": "/bto-projects",
+        "label": "Lihat rekod projek"
+      },
+      "next": [
+        {
+          "href": "/guides/choosing-bto-white-flat-option",
+          "title": "Semak pelan dan skop kerja bertulis"
+        },
+        {
+          "href": "/guides/hps-fire-home-insurance",
+          "title": "Bezakan pembaikan dan insurans"
+        },
+        {
+          "href": "/guides/bto-flat-booking-appointment-checklist",
+          "title": "Persediaan menempah flat"
+        }
+      ]
+    },
+    "ta": {
+      "category": "சாவியும் குடியேற்றமும்",
+      "title": "BTO வீட்டைச் சீரமைக்கும் முன் குறைகளைப் பதிவு செய்வது எப்படி?",
+      "description": "சீரமைப்பால் தடயங்கள் மாறும் முன் அறைவாரியாகப் பதிந்து HDB-யிடம் தெரிவியுங்கள். கூட்டுச் சோதனையையும் இறுதிச் சோதனையையும் கவனியுங்கள்.",
+      "answer": "சாவி கிடைத்ததும் குறைகளைப் பட்டியலிட்டு கட்டடச் சேவை நிலையத்திலோ (BSC) இணையத்திலோ தெரிவியுங்கள். ஏற்புச் சான்று, ஒப்புக்கொண்ட பணி, முடிவு ஆகியவற்றை வையுங்கள். HDB வழிகாட்டியின்படி 30 நாட்களுக்குள் சீரமைப்புக்கு முன் புகாரளிக்கவும். ஓராண்டுக் குறைபாட்டுப் பொறுப்புக் காலம் (DLP) தனி. தேதி, நிலுவை குறித்து BSC-யிடம் கேளுங்கள்.",
+      "sections": [
+        {
+          "heading": "தேதியும் பொருத்தப்பட்ட பொருள்களும்",
+          "paragraphs": [
+            "சாவி பெற்ற தேதி, திட்டம், வீடு, பொருள்களைக் குறியுங்கள். அண்டை வீட்டுப் படத்திற்குப் பதில் Welcome Kit, விருப்பச் சேர்க்கைகள் அடங்கிய கொள்முதல் ஆவணங்களைப் பாருங்கள்.",
+            "ஒவ்வோர் இடமாகப் பார்த்து சமையலறை-01 போன்ற குறியீடு தரவும். HDB பரிந்துரைக்கும் காகித நாடா அல்லது குறிப்பைப் பயன்படுத்துங்கள். காரணத்தையோ பழுது நீக்கும் தகுதியையோ ஊகிக்காமல் கண்டதை எழுதுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · 27 ஜூலை 2026 வழிகாட்டி",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "இடத்தைத் தெளிவாகக் காட்டுங்கள்",
+          "paragraphs": [
+            "அறை, சரியான இடம், தேதி, கண்டது, பட எண், கேள்வி ஆகியவற்றைப் பதியுங்கள். ஆட்களும் ஆவணங்களும் இல்லாமல் தொலைவிலும் அருகிலும் படம் எடுங்கள். அசலையும் பிறகு ஏற்பட்ட மாற்றங்களையும் தனியே வையுங்கள்.",
+            "உதாரணமாக, வேலைக்கு முன் சமையலறை-01 அலமாரிக் கதவின் கீழே தழும்பு. ஆய்வு கோருங்கள். இது பணிக்குறை என நிரூபிக்காது. நிறத்திலும் ஓடுகளுக்கிடையிலான இடைவெளியிலும் சிறிய வேறுபாடுகள் இயல்பு என HDB கூறுகிறது."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · இயல்பான வேறுபாடுகள்",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            }
+          ]
+        },
+        {
+          "heading": "புகார் அவகாசமும் DLP காலமும்",
+          "paragraphs": [
+            "சாவி பெற்ற 30 நாட்களுக்குள் சீரமைப்புக்கு முன் தெரிவியுங்கள். பிறகு பொறுப்பைத் தீர்மானிப்பது கடினம். ஓராண்டு DLP-யும் சாவி பெறும்போது தொடங்குகிறது.",
+            "DLP காலத்தில் இணையம் அல்லது BSC வழியாகப் புகாரளிக்கலாம். 30 நாட்கள் கடந்தாலோ வேலை தொடங்கினாலோ புதிய குறை தெரிந்தாலோ உடனே விவரங்களை BSC-யிடம் தாருங்கள். ஏற்பு அல்லது நிராகரிப்பை ஊகிக்காமல் மதிப்பீடும் அடுத்த படியும் கேளுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · புகார் நேரம்",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            },
+            {
+              "title": "HDB · DLP காலத்திலும் பிறகும் பழுது நீக்கம்",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
+            }
+          ]
+        },
+        {
+          "heading": "புகாரும் பதிலும்",
+          "paragraphs": [
+            "Welcome Kit QR குறியீடு, திட்ட BSC அல்லது HDB பழுது நீக்கத் தளத்தைப் பயன்படுத்துங்கள். அதிகாரபூர்வ முகவரியைச் சரிபாருங்கள். அனுப்பிய பட்டியல், தேதி, எண், ஏற்புச் சான்றை வையுங்கள். குத்தகையாளருக்குச் செய்தி மட்டும் போதாது.",
+            "BSC ஆய்வுக்குப் பின் கூட்டுச் சோதனை, பழுது நீக்கம், இறுதிச் சோதனை நடக்கும். அதே குறியீடுகளுடன் ஒவ்வொரு முடிவையும் விளக்கத்தையும் எழுதுங்கள். மறுக்கப்பட்ட அல்லது விவரம் தேவைப்படும் குறைகளை முடித்ததாகக் குறிக்காதீர்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · BSC சோதனை",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            },
+            {
+              "title": "HDB · புகார் வழிகள்",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
+            }
+          ]
+        },
+        {
+          "heading": "வேலைத் தேதிகளை ஒருங்கிணையுங்கள்",
+          "paragraphs": [
+            "சீரமைப்புத் தேதி வைக்கும் முன் நுழைவு, வேலை, அடுத்த சோதனையை BSC-யிடம் உறுதிசெய்து பதிவு வையுங்கள். பொதுவாக இரண்டு வாரங்களுக்குள் பழுது நீங்கலாம். உத்தரவாதம் இல்லை.",
+            "படத்திற்காக இடத்தை மாற்றாதீர்கள். மின், குழாய், கட்டமைப்புப் பகுதிகளைப் பிரிக்காதீர்கள். HDB பட்டியலிலுள்ள குத்தகையாளரை நியமித்து குறிப்பிட்ட வேலைகளுக்கு முன் அனுமதி பெறுங்கள். புகார் அளித்தால் அனுமதி கிடைக்காது."
+          ],
+          "sources": [
+            {
+              "title": "HDB MyNiceHome · பணிக்காலம்",
+              "href": "https://www.mynicehome.gov.sg/get-settled-in/hdb-move-in-guide/"
+            },
+            {
+              "title": "HDB · பொறுப்பும் அனுமதியும்",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
+            }
+          ]
+        },
+        {
+          "heading": "தீர்வை உறுதிப்படுத்துங்கள்",
+          "paragraphs": [
+            "முதற் பதிவையும் ஒப்புக்கொண்ட வேலையையும் இறுதி நிலையுடன் ஒப்பிடுங்கள். தேதி, முடிவு, மீதிக் குறைகளை எழுதுங்கள். அடுத்து என்ன செய்வது என்று BSC-யிடம் கேட்டு பதிலை வையுங்கள்.",
+            "DLP முடிந்தால் பழுது நீக்கும் குத்தகையாளரையும் மேல் உதவிக்கு HDB கிளையையும் அணுகலாம். Where To BTO திட்டமிட உதவுகிறது. வீட்டுச் சோதனை, சான்றளிப்பு, பொறுப்பு நிர்ணயம் எங்கள் பணியல்ல."
+          ],
+          "sources": [
+            {
+              "title": "HDB · DLP முடிந்தபின் உதவி",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/rectification-of-defects-in-new-flats"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "திட்டத் தேர்வு முதல் குடியேற்றம் வரை",
+        "text": "ஆதாரங்களுடன் இடங்களை ஒப்பிடுங்கள். நிலை மற்றும் பழுது நீக்கப் பதிவுகளை BSC கடிதங்களுடன் வையுங்கள்.",
+        "href": "/bto-projects",
+        "label": "திட்ட விவரங்கள்"
+      },
+      "next": [
+        {
+          "href": "/guides/choosing-bto-white-flat-option",
+          "title": "வரைபடமும் வேலை விவரமும்"
+        },
+        {
+          "href": "/guides/hps-fire-home-insurance",
+          "title": "பழுது நீக்கமும் காப்புறுதியும்"
+        },
+        {
+          "href": "/guides/bto-flat-booking-appointment-checklist",
+          "title": "முன்பதிவுக்கான ஆயத்தம்"
         }
       ]
     }

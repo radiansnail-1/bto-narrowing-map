@@ -2,8 +2,8 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { REDDIT_GUIDES } from './reddit-guides';
 
-export const ARTICLE_LANGUAGES = ['en', 'es', 'fr', 'de', 'zh-Hans'] as const;
-export type ArticleLanguage = typeof ARTICLE_LANGUAGES[number];
+import { ARTICLE_LANGUAGES, type ArticleLanguage } from '@/lib/languages';
+export { ARTICLE_LANGUAGES, type ArticleLanguage };
 export const LEGACY_ARTICLE_SLUGS = ['start-here', 'how-to-choose-a-bto-location', 'comparing-bto-commutes', 'checking-amenities-near-a-bto', 'understanding-bto-price-and-wait-data', 'handling-unpublished-bto-information'];
 export interface ArticleCopy {
   category: string; title: string; description: string; answer: string;
@@ -27,7 +27,7 @@ export function validateArticleBundle(value: unknown): asserts value is ArticleB
   if (!b || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(b.slug)) throw Error('Article bundle requires a URL-safe slug');
   for (const key of ['publishedDate', 'checkedDate', 'updatedDate'] as const) if (!/^\d{4}-\d{2}-\d{2}$/.test(b[key]) || !Number.isFinite(Date.parse(b[key])) || new Date(b[key]).toISOString().slice(0, 10) !== b[key]) throw Error(`Article ${b.slug}: invalid ${key}`);
   if (b.updatedDate < b.publishedDate) throw Error(`Article ${b.slug}: updated date precedes publication`);
-  if (!b.translations || Object.keys(b.translations).sort().join(',') !== [...ARTICLE_LANGUAGES].sort().join(',')) throw Error(`Article ${b.slug}: complete en/es/fr/de/zh-Hans translations required`);
+  if (!b.translations || Object.keys(b.translations).sort().join(',') !== [...ARTICLE_LANGUAGES].sort().join(',')) throw Error(`Article ${b.slug}: complete ${ARTICLE_LANGUAGES.join('/')} translations required`);
   const bodies = new Set<string>();
   for (const language of ARTICLE_LANGUAGES) {
     const c = b.translations[language];
@@ -66,6 +66,6 @@ export function loadArticleBundles(directory = join(process.cwd(), 'data/article
 }
 export const ARTICLE_BUNDLES = loadArticleBundles();
 export const articlePath = (slug: string, language: ArticleLanguage = 'en') => `${language === 'en' ? '' : `/${language}`}/guides/${slug}`;
-export const articleLanguages = (slug: string) => Object.fromEntries(ARTICLE_LANGUAGES.map(language => [language, articlePath(slug, language)]));
+export const articleLanguages = (slug: string) => Object.fromEntries(ARTICLE_LANGUAGES.map(language => [language, articlePath(slug, language)])) as Record<ArticleLanguage, string>;
 export const articleBundle = (slug: string) => ARTICLE_BUNDLES.find(article => article.slug === slug);
 export function isArticleLanguage(value: string): value is ArticleLanguage { return ARTICLE_LANGUAGES.includes(value as ArticleLanguage); }

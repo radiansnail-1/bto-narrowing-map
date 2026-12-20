@@ -130,384 +130,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Preparación para la entrega de llaves",
-      "title": "Entrega de llaves del BTO: ¿qué debes preparar a partir del aviso?",
-      "description": "Utiliza tu aviso real de HDB para comprobar personas, documentos solicitados, pagos y dudas pendientes antes de la entrega de llaves.",
-      "answer": "Lee tu propia carta de entrega de llaves en MyHDB Page y comprueba la cita, los documentos de cada persona, la hoja financiera y la asistencia. Una fecha estimada de finalización no es una cita. Mantén pendientes las confirmaciones que falten y consulta a HDB antes del día. Esta lista prepara la entrega; no sustituye tu carta ni confirma que la compra pueda completarse.",
-      "sections": [
-        {
-          "heading": "Empieza por el aviso real de entrega de llaves",
-          "paragraphs": [
-            "HDB remite a los compradores a MyHDB Page para consultar fecha, hora y carta de la cita. La fecha probable de finalización es una estimación; que un bloque parezca terminado no confirma la cita de tu hogar. Lee la carta correspondiente a la vivienda reservada.",
-            "Reúne en una ficha privada la fecha del aviso, la cita, la hora, el lugar y cualquier plazo de actuación anterior. Conserva la carta oficial al lado. Si dos registros discrepan, pregunta a HDB qué instrucción se aplica en vez de elegir la fecha más cómoda."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB: cita y preparación para la entrega"
-            }
-          ]
-        },
-        {
-          "heading": "Asigna cada documento solicitado a la persona correcta",
-          "paragraphs": [
-            "Revisa los elementos de tu carta persona por persona. Utiliza columnas para persona, elemento, formato exigido, estado y pregunta. Si se pide una identificación, comprueba a quién corresponde y qué formato acepta HDB; no sustituyas tu carta por la lista de otro hogar.",
-            "Distingue entre tener un documento y comprobar que esté vigente y coincida con la solicitud. Conserva originales o documentos digitales aceptados según las instrucciones y anota lo pendiente. Guarda la identificación en privado; la ficha necesita un estado, no una copia del número de identidad."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB: elementos necesarios para recoger las llaves"
-            }
-          ]
-        },
-        {
-          "heading": "Concilia la hoja financiera con fondos confirmados",
-          "paragraphs": [
-            "HDB indica que se lea la hoja financiera adjunta a la carta para conocer los pagos exigidos. Compara cada línea con los fondos confirmados y la vía de pago de tus documentos. Un total combinado de efectivo y CPF no demuestra que puedas realizar cada pago como corresponde.",
-            "Prepara una conciliación privada con importe pendiente, origen de los fondos, vía de pago, vencimiento y confirmación que falta. Separa lo ya abonado para no contarlo dos veces. Consulta las guías existentes de pagos y seguros para esos temas; una estimación o un recibo antiguo de seguro no es una confirmación de pago vigente."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB: saldo y hoja financiera"
-            }
-          ]
-        },
-        {
-          "heading": "Contrasta el aviso de e-stamping de diciembre de 2026 con tu vía de pago",
-          "paragraphs": [
-            "Aviso comprobado el 4 de diciembre de 2026: IRAS anuncia que myTax Portal (Stamp Duty Login) no estará disponible del 22 de diciembre de 2026 a las 00:00 al 29 de diciembre a las 08:00, hora de Singapur. Amplía al 5 de enero de 2027 los vencimientos de timbrado y pago del impuesto que caigan entre el 22 y el 28 de diciembre, ambos inclusive. Consulta en las preguntas oficiales los límites anteriores de cada medio de pago si necesitas el certificado antes de la interrupción.",
-            "IRAS también indica que HDB está autorizado a recaudar el impuesto en su nombre. Identifica primero quién gestiona cada pago en tu aviso de HDB: HDB, tu abogado o tú. El aviso de IRAS no confirma que hayan cambiado tu cita o las instrucciones de pago de HDB; consulta tu caso con HDB o el abogado antes de depender de otra fecha.",
-            "Ejemplo ficticio: un hogar tiene cita para las llaves en diciembre y ve la ampliación de IRAS. Su ficha registra concepto de pago, entidad recaudadora, vencimiento indicado y confirmación pendiente. Mantiene la instrucción original de HDB mientras consulta qué vía corresponde, en vez de sustituir todos los plazos de diciembre por el 5 de enero. Guarda cualquier registro de timbrado y recibo separado junto con la respuesta. Revisa el aviso oficial si cambia tu situación."
-          ],
-          "sources": [
-            {
-              "title": "IRAS: aviso y preguntas de diciembre",
-              "href": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/other-services/frequently-used-e-stamping-guides"
-            },
-            {
-              "title": "IRAS: compradores HDB y recaudación",
-              "href": "https://www.iras.gov.sg/taxes/property-tax/property-buyers/buying-hdb-flats"
-            }
-          ]
-        },
-        {
-          "heading": "Resuelve la asistencia y representación antes de enviar a otra persona",
-          "paragraphs": [
-            "La guía de HDB exige que los solicitantes acudan personalmente a recoger las llaves. Su guía de firma del contrato indica que quien no pueda firmar el Agreement for Lease o recoger las llaves personalmente necesita un Power of Attorney (POA) preparado por un abogado. No supongas que basta una carta informal o un trámite utilizado al reservar.",
-            "Pregunta a HDB y al abogado por la autorización, los documentos y los plazos de tu caso. HDB enumera documentos que aún deben firmarse personalmente, entre ellos el contrato de préstamo y los compromisos; un POA no autoriza todas las firmas. Esta guía no redacta ni verifica poderes legales."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB: asistencia a la entrega de llaves"
-            },
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/sign-agreement-for-lease",
-              "title": "HDB: poderes y documentos de firma personal"
-            }
-          ]
-        },
-        {
-          "heading": "Prueba una comprobación de tres filas",
-          "paragraphs": [
-            "Ejemplo ficticio: dos solicitantes tienen una carta de cita. Su ficha marca una identificación solicitada como preparada, un certificado de seguro de incendios con vigencia pendiente de comprobar y un viaje de uno de ellos que coincide con la cita como cuestión abierta. Son estados de preparación, no pruebas de que HDB haya aceptado documentos o representante.",
-            "Asigna a cada fila abierta una acción y una persona responsable: revisar el certificado real, consultar la asistencia por el canal oficial o conciliar un pago. Añade fecha y fuente cuando llegue la respuesta. No conviertas una duda sin contestar en una casilla verde porque la cita esté cerca."
-          ]
-        },
-        {
-          "heading": "Mantén visibles los cambios y la etapa siguiente",
-          "paragraphs": [
-            "Si cambia la asistencia, la situación del hogar o la financiación, plantea el problema real por la vía oficial de HDB cuanto antes. Solicitar un cambio no confirma su aceptación. Guarda la respuesta con la carta y actualiza la ficha.",
-            "Tras recibir las llaves, registra la fecha real de entrega y utiliza la guía separada sobre defectos antes de reformar para documentar el estado y seguir al BSC. Preparar la cita, completar la compra y comunicar defectos son tareas distintas. Conserva acción pendiente, responsable y plazo; acudir no demuestra por sí solo que todo esté completado."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB: preparación y pasos tras la entrega"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Distingue las etapas de la compra",
-        "text": "Where To BTO organiza datos publicados y herramientas ilustrativas; confirma con HDB tu cita, documentos y pagos.",
-        "href": "/tools/bto-roadmap",
-        "label": "Explorar el plan ilustrativo de financiación"
-      },
-      "next": [
-        {
-          "title": "Revisar la etapa previa de reserva",
-          "href": "/guides/bto-flat-booking-appointment-checklist"
-        },
-        {
-          "title": "Comprobar los hitos de pago en efectivo y CPF",
-          "href": "/guides/bto-cash-cpf-payment-timeline"
-        },
-        {
-          "title": "Distinguir HPS y los seguros de incendios y hogar",
-          "href": "/guides/hps-fire-home-insurance"
-        },
-        {
-          "title": "Documentar defectos antes de reformar",
-          "href": "/guides/bto-defects-before-renovation"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Préparation à la remise des clés",
-      "title": "Remise des clés du BTO : que préparer à partir de votre avis ?",
-      "description": "Utilisez votre avis HDB réel pour vérifier personnes, pièces demandées, paiements et questions ouvertes avant la remise des clés.",
-      "answer": "Lisez votre propre lettre de remise des clés dans MyHDB Page, puis vérifiez rendez-vous, pièces de chaque personne, fiche financière et présence. Une date de fin estimée n’est pas un rendez-vous. Gardez les confirmations manquantes ouvertes et interrogez HDB avant le jour prévu. Cette liste prépare la remise ; elle ne remplace pas votre lettre et ne confirme pas que l’achat peut être finalisé.",
-      "sections": [
-        {
-          "heading": "Partez de l’avis réel de remise des clés",
-          "paragraphs": [
-            "HDB renvoie les acheteurs à MyHDB Page pour la date, l’heure et la lettre du rendez-vous. La date probable d’achèvement est une estimation ; l’apparence terminée d’un bâtiment ne confirme pas le rendez-vous de votre foyer. Lisez la lettre du logement réservé.",
-            "Regroupez date de l’avis, date et heure du rendez-vous, lieu et éventuelle échéance antérieure sur une fiche privée. Conservez la lettre officielle à côté. Si deux documents divergent, demandez à HDB quelle instruction s’applique au lieu de retenir la date la plus commode."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB : rendez-vous et préparation de la remise"
-            }
-          ]
-        },
-        {
-          "heading": "Reliez chaque pièce demandée à la bonne personne",
-          "paragraphs": [
-            "Parcourez les éléments de votre lettre personne par personne. Prévoyez des colonnes pour personne, pièce, forme exigée, état de préparation et question. Pour un justificatif d’identité demandé, vérifiez son titulaire et le format accepté par HDB ; ne remplacez pas votre lettre par la liste d’un autre foyer.",
-            "Distinguez possession d’un document et vérification de sa validité et de sa concordance avec la demande. Gardez originaux ou documents numériques acceptés selon les instructions, et notez ce qui manque. Les pièces d’identité restent privées ; la fiche demande un état, pas un numéro d’identité recopié."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB : pièces requises pour les clés"
-            }
-          ]
-        },
-        {
-          "heading": "Rapprochez la fiche financière des fonds confirmés",
-          "paragraphs": [
-            "HDB demande de lire la fiche financière jointe à la lettre pour connaître les paiements requis. Comparez chaque ligne aux fonds confirmés et au circuit de paiement indiqué dans vos documents. Un total espèces et CPF ne prouve pas que chaque paiement peut être effectué comme demandé.",
-            "Préparez un rapprochement privé avec montant dû, origine des fonds, circuit de paiement, échéance et confirmation manquante. Isolez les montants déjà payés pour éviter un double comptage. Consultez les guides existants sur paiements et assurances pour ces sujets ; une estimation ou un ancien reçu d’assurance n’est pas une confirmation actuelle de paiement."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB : solde et fiche financière"
-            }
-          ]
-        },
-        {
-          "heading": "Rapprochez l’avis e-stamping de décembre 2026 de votre circuit de paiement",
-          "paragraphs": [
-            "Avis vérifié le 4 décembre 2026 : IRAS annonce l’indisponibilité de myTax Portal (Stamp Duty Login) du 22 décembre 2026 à 00 h 00 au 29 décembre à 08 h 00, heure de Singapour. L’avis reporte au 5 janvier 2027 les échéances de timbrage et de paiement des droits tombant du 22 au 28 décembre inclus. Consultez la FAQ officielle pour les dates limites antérieures propres aux moyens de paiement si vous avez besoin du certificat avant l’interruption.",
-            "IRAS précise aussi que HDB est autorisé à percevoir les droits de timbre pour son compte. Identifiez d’abord qui gère chaque paiement dans votre avis HDB : HDB, votre avocat ou vous. L’avis IRAS ne confirme pas une modification de votre rendez-vous ou des instructions de paiement HDB ; interrogez HDB ou l’avocat sur votre cas avant de vous fier à une autre date.",
-            "Exemple fictif : un foyer a un rendez-vous de remise des clés en décembre et voit le report IRAS. Sa fiche indique paiement concerné, organisme collecteur, échéance prescrite et confirmation manquante. Il conserve l’instruction initiale HDB tout en demandant quel circuit s’applique, au lieu de remplacer toutes les échéances de décembre par le 5 janvier. Conservez tout dossier de timbrage et reçu distinct avec la réponse. Revérifiez l’avis officiel si votre situation change."
-          ],
-          "sources": [
-            {
-              "title": "IRAS : avis et FAQ de décembre",
-              "href": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/other-services/frequently-used-e-stamping-guides"
-            },
-            {
-              "title": "IRAS : acheteurs HDB et perception",
-              "href": "https://www.iras.gov.sg/taxes/property-tax/property-buyers/buying-hdb-flats"
-            }
-          ]
-        },
-        {
-          "heading": "Réglez présence et représentation avant de prévoir un remplaçant",
-          "paragraphs": [
-            "Les consignes HDB imposent aux demandeurs une présence personnelle à la remise des clés. Le guide de signature indique qu’une personne ne pouvant signer l’Agreement for Lease ou retirer les clés personnellement doit faire préparer un Power of Attorney (POA) par un avocat. Ne supposez pas qu’une lettre informelle ou une disposition utilisée à la réservation suffise.",
-            "Demandez à HDB et à l’avocat quelle autorisation, quelles pièces et quels délais concernent votre cas. HDB énumère des documents qui doivent encore être signés personnellement, notamment le contrat de prêt et les engagements ; un POA n’autorise pas toutes les signatures. Ce guide ne rédige ni ne vérifie de pouvoir juridique."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB : présence à la remise des clés"
-            },
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/sign-agreement-for-lease",
-              "title": "HDB : pouvoirs et documents signés personnellement"
-            }
-          ]
-        },
-        {
-          "heading": "Essayez une vérification de préparation à trois lignes",
-          "paragraphs": [
-            "Exemple fictif : deux demandeurs disposent d’une lettre de rendez-vous. Leur fiche indique une pièce d’identité demandée prête, un certificat d’assurance incendie dont la validité reste à vérifier et un déplacement de l’un d’eux incompatible avec la date, non résolu. Ce sont des états de préparation, pas la preuve que HDB a accepté les pièces ou un représentant.",
-            "Attribuez à chaque ligne ouverte une action et un responsable : vérifier le certificat réel, interroger le contact officiel sur la présence ou rapprocher un paiement. Ajoutez date et source de la réponse reçue. Ne transformez pas une question sans réponse en case verte parce que le rendez-vous approche."
-          ]
-        },
-        {
-          "heading": "Gardez visibles les changements et l’étape suivante",
-          "paragraphs": [
-            "Si la présence, la situation du foyer ou le financement change, signalez rapidement le problème réel par le canal officiel HDB. Une demande de modification n’en confirme pas l’acceptation. Conservez la réponse avec la lettre et actualisez la fiche.",
-            "Après remise des clés, notez la date réelle et utilisez le guide distinct sur les défauts avant rénovation pour le relevé d’état et le suivi BSC. Préparation du rendez-vous, finalisation de l’achat et signalement ultérieur sont trois tâches différentes. Gardez action ouverte, responsable et échéance ; la présence seule ne signifie pas que tout est terminé."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB : préparation et étapes après les clés"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Distinguez les étapes de l’achat",
-        "text": "Where To BTO organise les faits publiés et des outils illustratifs ; confirmez rendez-vous, pièces et paiements auprès de HDB.",
-        "href": "/tools/bto-roadmap",
-        "label": "Explorer le plan de financement illustratif"
-      },
-      "next": [
-        {
-          "title": "Revoir l’étape antérieure de réservation",
-          "href": "/guides/bto-flat-booking-appointment-checklist"
-        },
-        {
-          "title": "Vérifier les étapes de paiement espèces et CPF",
-          "href": "/guides/bto-cash-cpf-payment-timeline"
-        },
-        {
-          "title": "Distinguer HPS, incendie et assurance habitation",
-          "href": "/guides/hps-fire-home-insurance"
-        },
-        {
-          "title": "Consigner les défauts avant rénovation",
-          "href": "/guides/bto-defects-before-renovation"
-        }
-      ]
-    },
-    "de": {
-      "category": "Vorbereitung auf die Schlüsselübergabe",
-      "title": "BTO-Schlüsselübergabe: Was sollten Sie anhand Ihrer Mitteilung vorbereiten?",
-      "description": "Prüfen Sie mit Ihrer tatsächlichen HDB-Mitteilung Personen, verlangte Unterlagen, Zahlungsbereitschaft und offene Fragen vor der Schlüsselübergabe.",
-      "answer": "Lesen Sie Ihren eigenen Brief zur Schlüsselübergabe in MyHDB Page. Prüfen Sie Termin, verlangte Unterlagen je Person, Finanzübersicht und Teilnahme. Ein geschätzter Fertigstellungstermin ist kein Übergabetermin. Lassen Sie fehlende Bestätigungen offen und fragen Sie HDB vor dem Tag. Diese Liste bereitet die Übergabe vor; sie ersetzt Ihren Brief nicht und bestätigt keinen möglichen Kaufabschluss.",
-      "sections": [
-        {
-          "heading": "Mit der tatsächlichen Mitteilung zur Schlüsselübergabe beginnen",
-          "paragraphs": [
-            "HDB verweist Käufer für Datum, Uhrzeit und Terminbrief auf MyHDB Page. Das voraussichtliche Fertigstellungsdatum ist eine Schätzung; ein fertig aussehender Block bestätigt keinen Termin für Ihren Haushalt. Lesen Sie den Brief für die gebuchte Wohnung.",
-            "Halten Sie Mitteilungsdatum, Termin, Uhrzeit, Ort und frühere Handlungsfristen auf einem privaten Vorbereitungsblatt fest. Bewahren Sie den offiziellen Brief daneben auf. Widersprechen sich zwei Angaben, fragen Sie HDB nach der geltenden Anweisung, statt das angenehmere Datum zu wählen."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB: Termin und Vorbereitung der Schlüsselübergabe"
-            }
-          ]
-        },
-        {
-          "heading": "Jede verlangte Unterlage der richtigen Person zuordnen",
-          "paragraphs": [
-            "Gehen Sie die Punkte Ihres Briefes Person für Person durch. Nutzen Sie Spalten für Person, Unterlage, verlangte Form, Vorbereitungsstand und Frage. Prüfen Sie bei einem verlangten Identitätsnachweis, wessen Nachweis gebraucht wird und welche Form HDB akzeptiert; ersetzen Sie Ihren Brief nicht durch die Liste eines anderen Haushalts.",
-            "Unterscheiden Sie zwischen dem Besitz eines Dokuments und der Prüfung seiner Gültigkeit und Übereinstimmung mit dem Antrag. Halten Sie Originale oder akzeptierte digitale Nachweise nach Anweisung bereit und notieren Sie Fehlendes. Identitätsunterlagen bleiben privat; das Blatt braucht einen Status, keine kopierte Ausweisnummer."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB: erforderliche Unterlagen zur Schlüsselübergabe"
-            }
-          ]
-        },
-        {
-          "heading": "Die Finanzübersicht mit bestätigten Mitteln abgleichen",
-          "paragraphs": [
-            "Laut HDB ist die dem Terminbrief beiliegende Finanzübersicht für die nötigen Zahlungen zu lesen. Vergleichen Sie jede Position mit bestätigten Mitteln und dem Zahlungsweg in Ihren Unterlagen. Eine gemeinsame Bargeld- und CPF-Summe beweist nicht, dass jede Zahlung wie verlangt möglich ist.",
-            "Erstellen Sie einen privaten Abgleich mit fälligem Betrag, Mittelherkunft, Zahlungsweg, Fälligkeit und fehlender Bestätigung. Führen Sie bereits gezahlte Beträge gesondert, damit nichts doppelt zählt. Nutzen Sie für Zahlungstermine und Versicherung die vorhandenen Leitfäden; eine Planungsschätzung oder alte Versicherungsquittung ist keine aktuelle Zahlungsbestätigung."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB: Restzahlung und Finanzübersicht"
-            }
-          ]
-        },
-        {
-          "heading": "Den E-Stamping-Hinweis für Dezember 2026 mit dem Zahlungsweg abgleichen",
-          "paragraphs": [
-            "Hinweis geprüft am 4. Dezember 2026: Laut IRAS ist myTax Portal (Stamp Duty Login) vom 22. Dezember 2026 um 00:00 Uhr bis zum 29. Dezember um 08:00 Uhr, jeweils Singapur-Zeit, nicht verfügbar. Der Hinweis verlängert Fristen für Stempelung und Stempelsteuerzahlungen, die auf den 22. bis einschließlich 28. Dezember fallen, bis zum 5. Januar 2027. Lesen Sie die offiziellen FAQ zu früheren Annahmeschlüssen je Zahlungsart, wenn Sie die Bescheinigung vor der Unterbrechung benötigen.",
-            "IRAS erklärt außerdem, dass HDB Stempelsteuer in seinem Auftrag einziehen darf. Klären Sie zunächst anhand Ihrer HDB-Mitteilung, wer jede Zahlung abwickelt: HDB, Ihre anwaltliche Vertretung oder Sie selbst. Der IRAS-Hinweis bestätigt keine Änderung Ihres HDB-Termins oder der Zahlungsanweisungen. Fragen Sie HDB oder die anwaltliche Vertretung zu Ihrem Fall, bevor Sie sich auf ein anderes Datum verlassen.",
-            "Fiktives Beispiel: Ein Haushalt hat im Dezember einen Schlüsseltermin und sieht die IRAS-Verlängerung. Sein Blatt hält Zahlungsposten, einziehende Stelle, angewiesene Fälligkeit und fehlende Bestätigung fest. Er behält die ursprüngliche HDB-Anweisung bei und fragt nach dem geltenden Weg, statt sämtliche Dezemberfristen durch den 5. Januar zu ersetzen. Bewahren Sie einen gesonderten Stempelvorgang und Zahlungsbeleg mit der Antwort auf. Prüfen Sie den offiziellen Hinweis bei geänderten Umständen erneut."
-          ],
-          "sources": [
-            {
-              "title": "IRAS: Dezember-Hinweis und FAQ",
-              "href": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/other-services/frequently-used-e-stamping-guides"
-            },
-            {
-              "title": "IRAS: HDB-Käufer und Steuereinzug",
-              "href": "https://www.iras.gov.sg/taxes/property-tax/property-buyers/buying-hdb-flats"
-            }
-          ]
-        },
-        {
-          "heading": "Teilnahme und Vertretung vor einem Ersatz klären",
-          "paragraphs": [
-            "HDB verlangt bei der Schlüsselübergabe die persönliche Teilnahme der Antragsteller. Laut Leitfaden zur Vertragsunterzeichnung benötigt eine Person, die das Agreement for Lease nicht persönlich unterschreiben oder die Schlüssel nicht selbst abholen kann, eine anwaltlich vorbereitete Power of Attorney (POA). Nehmen Sie nicht an, ein formloser Brief oder eine Regelung von der Wohnungsbuchung genüge.",
-            "Fragen Sie HDB und die anwaltliche Beratung nach Vollmacht, Unterlagen und zeitlichem Ablauf für Ihren Fall. HDB nennt Dokumente, die weiterhin persönlich zu unterschreiben sind, darunter Kreditvertrag und Verpflichtungserklärungen; eine POA erlaubt nicht jede Unterschrift. Dieser Leitfaden erstellt oder prüft keine rechtliche Vollmacht."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB: Teilnahme an der Schlüsselübergabe"
-            },
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/sign-agreement-for-lease",
-              "title": "HDB: Vollmacht und persönlich zu unterzeichnende Dokumente"
-            }
-          ]
-        },
-        {
-          "heading": "Eine Prüfung mit drei Zeilen ausprobieren",
-          "paragraphs": [
-            "Fiktives Beispiel: Zwei Antragsteller haben einen Terminbrief. Ihr Blatt führt einen verlangten Identitätsnachweis als vorbereitet, eine Feuerversicherungsbescheinigung mit noch zu prüfender Gültigkeit und eine ungeklärte Reiseüberschneidung einer Person. Das sind Vorbereitungsstände, keine Belege dafür, dass HDB Unterlagen oder Vertretung akzeptiert hat.",
-            "Geben Sie jeder offenen Zeile eine nächste Handlung und eine verantwortliche Person: tatsächliche Bescheinigung prüfen, offiziellen Kontakt zur Teilnahme fragen oder eine Zahlung abgleichen. Ergänzen Sie Datum und Quelle der erhaltenen Antwort. Aus einer unbeantworteten Frage wird kein grüner Haken, weil der Termin näher rückt."
-          ]
-        },
-        {
-          "heading": "Änderungen und den nächsten Schritt sichtbar halten",
-          "paragraphs": [
-            "Ändern sich Teilnahme, Haushaltsumstände oder Finanzierung, melden Sie das konkrete Problem zeitnah über HDBs offiziellen Weg. Eine Änderungsanfrage bestätigt keine Zustimmung. Bewahren Sie die Antwort beim Brief auf und aktualisieren Sie das Blatt.",
-            "Notieren Sie nach der Schlüsselübergabe das tatsächliche Datum und nutzen Sie den gesonderten Leitfaden zu Mängeln vor der Renovierung für Zustandsaufnahmen und BSC-Nachverfolgung. Terminvorbereitung, Kaufabschluss und spätere Mängelmeldung sind verschiedene Aufgaben. Halten Sie offene Handlung, Verantwortung und Frist fest, statt allein aus der Teilnahme auf einen Abschluss zu schließen."
-          ],
-          "sources": [
-            {
-              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection",
-              "title": "HDB: Vorbereitung und Schritte nach der Schlüsselübergabe"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Die Kaufphasen getrennt halten",
-        "text": "Where To BTO ordnet veröffentlichte Projektfakten und illustrative Planungswerkzeuge; bestätigen Sie Termin, Unterlagen und Zahlungen mit HDB.",
-        "href": "/tools/bto-roadmap",
-        "label": "Den illustrativen Finanzierungsplan erkunden"
-      },
-      "next": [
-        {
-          "title": "Die frühere Wohnungsbuchung nachlesen",
-          "href": "/guides/bto-flat-booking-appointment-checklist"
-        },
-        {
-          "title": "Bargeld- und CPF-Zahlungstermine prüfen",
-          "href": "/guides/bto-cash-cpf-payment-timeline"
-        },
-        {
-          "title": "HPS, Feuer- und Hausratversicherung unterscheiden",
-          "href": "/guides/hps-fire-home-insurance"
-        },
-        {
-          "title": "Mängel vor der Renovierung dokumentieren",
-          "href": "/guides/bto-defects-before-renovation"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "领取钥匙前的准备",
       "title": "BTO 领取钥匙：应按通知准备什么？",
@@ -630,6 +252,258 @@
         },
         {
           "title": "在装修前记录缺陷",
+          "href": "/guides/bto-defects-before-renovation"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Persediaan mengambil kunci",
+      "title": "Apa yang perlu disemak dalam surat pengambilan kunci BTO?",
+      "description": "Semak siapa yang perlu hadir, barang dan dokumen yang diminta, pembayaran dan persoalan dalam notis HDB anda.",
+      "answer": "Baca surat di MyHDB Page untuk janji temu, keperluan setiap orang, lembaran kewangan dan aturan hadir. Anggaran siap bukan janji temu. Tanya HDB lebih awal tentang perkara belum disahkan. Senarai ini membantu persediaan sahaja. Surat sebenar menentukan arahan dan pembelian belum tentu selesai.",
+      "sections": [
+        {
+          "heading": "Rujuk notis unit anda",
+          "paragraphs": [
+            "Rujuk surat, tarikh dan masa melalui MyHDB Page. Walaupun blok kelihatan siap, semak surat untuk unit yang ditempah.",
+            "Catat tarikh surat, janji temu, masa, tempat dan tarikh akhir terdahulu secara peribadi. Simpan surat dan minta HDB menjelaskan percanggahan."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Janji temu kunci",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            }
+          ]
+        },
+        {
+          "heading": "Susun mengikut individu",
+          "paragraphs": [
+            "Catat orang, item, format, status dan soalan berdasarkan surat sendiri. Semak pemilik setiap bukti identiti dan bentuk yang diterima HDB.",
+            "Pastikan rekod terkini dan sepadan dengan permohonan. Sediakan dokumen asal atau digital seperti diarahkan. Simpan secara sulit dan catat status sahaja tanpa nombor IC."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Barang diperlukan",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            }
+          ]
+        },
+        {
+          "heading": "Padankan lembaran dengan dana sebenar",
+          "paragraphs": [
+            "Bandingkan setiap bayaran dalam lampiran kewangan surat HDB dengan dana disahkan dan cara membayar. Jumlah tunai dan CPF sahaja tidak menunjukkan semua bayaran boleh dibuat mengikut arahan.",
+            "Catat jumlah, sumber, cara, tarikh dan pengesahan tertunggak. Asingkan yang sudah dibayar. Rujuk panduan pembayaran dan insurans, tetapi jangan gunakan anggaran atau resit lama sebagai pengesahan terkini."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Baki dan lembaran kewangan",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            }
+          ]
+        },
+        {
+          "heading": "Notis e-Setem Disember 2026",
+          "paragraphs": [
+            "Semakan 4 Disember 2026. Menurut IRAS, myTax Portal (Stamp Duty Login) ditutup dari 22 Disember 2026 pukul 00:00 hingga 29 Disember pukul 08:00 waktu Singapura. Tarikh akhir penyeteman dan bayaran duti pada 22–28 Disember termasuk kedua-dua hari dilanjutkan ke 5 Januari 2027. Jika perlukan sijil lebih awal, semak had masa mengikut kaedah bayaran dalam soalan lazim rasmi.",
+            "IRAS membenarkan HDB mengutip duti. Kenal pasti sama ada HDB, peguam atau anda mengurus setiap bayaran. Sahkan sebarang perubahan tarikh dengan HDB atau peguam kerana notis itu tidak mengubah janji temu secara automatik.",
+            "Contohnya, keluarga dengan janji temu Disember mencatat bayaran, pemungut, tarikh asal dan soalan. Kekalkan arahan HDB sementara menunggu jawapan. Jangan pindahkan semua tarikh ke 5 Januari. Simpan rekod setem, jawapan dan resit. Semak semula jika aturan berubah."
+          ],
+          "sources": [
+            {
+              "title": "IRAS · Notis dan soalan lazim",
+              "href": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/other-services/frequently-used-e-stamping-guides"
+            },
+            {
+              "title": "IRAS · Kutipan melalui HDB",
+              "href": "https://www.iras.gov.sg/taxes/property-tax/property-buyers/buying-hdb-flats"
+            }
+          ]
+        },
+        {
+          "heading": "Sahkan kehadiran dan perwakilan",
+          "paragraphs": [
+            "HDB mewajibkan kehadiran sendiri. Jika tidak dapat menandatangani Agreement for Lease atau mengambil kunci sendiri, panduan HDB menetapkan surat kuasa (POA) oleh peguam. Surat biasa atau aturan tempahan mungkin tidak memadai.",
+            "Tanya HDB dan peguam tentang kuasa, dokumen dan masa. Sesetengah dokumen termasuk perjanjian pinjaman dan aku janji mesti ditandatangani sendiri walaupun ada POA. Kami tidak menyediakan atau mengesahkan kuasa itu."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Kehadiran",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            },
+            {
+              "title": "HDB · POA dan tandatangan sendiri",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/sign-agreement-for-lease"
+            }
+          ]
+        },
+        {
+          "heading": "Contoh tiga baris",
+          "paragraphs": [
+            "Dua pemohon mempunyai surat. Bukti identiti sudah siap, tempoh sah sijil insurans kebakaran perlu diperiksa dan perjalanan seorang bertembung dengan janji temu. Status ini tidak membuktikan penerimaan HDB.",
+            "Tentukan siapa menyemak sijil, bertanya tentang kehadiran dan memadankan bayaran. Rekod tarikh serta sumber jawapan. Jangan tandakan selesai sehingga disahkan."
+          ]
+        },
+        {
+          "heading": "Perubahan dan susulan",
+          "paragraphs": [
+            "Laporkan segera perubahan kehadiran, keluarga atau dana kepada HDB. Tunggu penerimaan rasmi, simpan jawapan dengan surat dan kemas kini rekod.",
+            "Selepas serahan, catat tarikh sebenar dan gunakan panduan kecacatan untuk susulan BSC sebelum ubah suai. Bezakan hadir, melengkapkan pembelian dan melapor kecacatan. Catat tugas tertunggak, orang dan tarikh akhir."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Selepas serahan kunci",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Peringkat pembelian",
+        "text": "Where To BTO memberi maklumat dan contoh. Sahkan janji temu, dokumen dan bayaran dengan HDB.",
+        "href": "/tools/bto-roadmap",
+        "label": "Contoh pelan dana"
+      },
+      "next": [
+        {
+          "title": "Tempahan flat",
+          "href": "/guides/bto-flat-booking-appointment-checklist"
+        },
+        {
+          "title": "Jadual tunai dan CPF",
+          "href": "/guides/bto-cash-cpf-payment-timeline"
+        },
+        {
+          "title": "HPS, insurans kebakaran dan rumah",
+          "href": "/guides/hps-fire-home-insurance"
+        },
+        {
+          "title": "Rekod kecacatan sebelum ubah suai",
+          "href": "/guides/bto-defects-before-renovation"
+        }
+      ]
+    },
+    "ta": {
+      "category": "சாவி பெறுதல்",
+      "title": "BTO சாவி பெறும் கடிதத்தில் எதைச் சரிபார்ப்பது?",
+      "description": "HDB கடிதத்தில் வரவேண்டியவர்கள், ஆவணங்கள், கட்டணங்கள், மீதிக் கேள்விகளைப் பாருங்கள்.",
+      "answer": "MyHDB Page கடிதத்தில் சந்திப்பு, தனிநபர் தேவைகள், நிதிப் பட்டியல், வருகையைக் கவனியுங்கள். கட்டுமான நிறைவுக் கணிப்பு சந்திப்புத் தேதியாகாது. நிலுவைகளை முன்பே HDB-யிடம் கேளுங்கள். இப்பட்டியல் கடிதத்தை மாற்றவோ வாங்குவது முடியும் என உறுதியளிக்கவோ முடியாது.",
+      "sections": [
+        {
+          "heading": "உங்கள் வீட்டின் அறிவிப்பு",
+          "paragraphs": [
+            "கட்டடம் முடிந்ததுபோல் தெரிந்தாலும் MyHDB Page-ல் உங்கள் வீட்டுக்கான கடிதம், தேதி, நேரத்தைப் பாருங்கள்.",
+            "கடிதத் தேதி, சந்திப்பு, நேரம், இடம், முன்கூட்டிய கெடு ஆகியவற்றைத் தனியே எழுதி கடிதத்தை வையுங்கள். முரண்பட்டால் HDB-யிடம் கேளுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · சாவி பெறும் சந்திப்பு",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            }
+          ]
+        },
+        {
+          "heading": "நபர்வாரியான பட்டியல்",
+          "paragraphs": [
+            "உங்கள் கடிதப்படி நபர், பொருள், வடிவம், நிலை, கேள்வி எனப் பிரியுங்கள். யாருடைய அடையாளச் சான்று எந்த வடிவில் தேவை எனச் சரிபாருங்கள்.",
+            "விண்ணப்பத்துடன் பொருந்தும் நடப்பு அசல் அல்லது ஏற்கப்படும் மின்னணு ஆவணங்களைப் பாதுகாப்பாக வையுங்கள். பட்டியலில் அடையாள எண்ணுக்குப் பதிலாக நிலையை எழுதுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · தேவையானவை",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            }
+          ]
+        },
+        {
+          "heading": "நிதியுடன் ஒப்பிடுங்கள்",
+          "paragraphs": [
+            "HDB நிதி இணைப்பில் ஒவ்வொரு தொகையையும் கிடைக்கும் நிதி, செலுத்தும் முறையுடன் ஒப்பிடுங்கள். மொத்த ரொக்கம், CPF மட்டும் போதிய தகவலல்ல.",
+            "தொகை, மூலம், முறை, தேதி, நிலுவை, ஏற்கெனவே செலுத்தியதைப் பிரியுங்கள். கட்டண, காப்புறுதி வழிகாட்டிகளைப் பாருங்கள். மதிப்பீடும் பழைய ரசீதும் நடப்புச் சான்றாகாது."
+          ],
+          "sources": [
+            {
+              "title": "HDB · மீதித் தொகையும் நிதிப் பட்டியலும்",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            }
+          ]
+        },
+        {
+          "heading": "டிசம்பர் 2026 மின்னணு முத்திரை அறிவிப்பு",
+          "paragraphs": [
+            "4 டிசம்பர் 2026 நிலவரப்படி IRAS-ன் myTax Portal (Stamp Duty Login) சிங்கப்பூர் நேரம் 22 டிசம்பர் 2026 00:00 முதல் 29 டிசம்பர் 08:00 வரை இயங்காது. டிசம்பர் 22 முதல் 28 வரை இரு நாட்களும் உட்பட முடியும் முத்திரை மற்றும் தீர்வைச் செலுத்தும் காலக்கெடு 5 ஜனவரி 2027 வரை நீள்கிறது. முன்பே சான்று தேவைப்பட்டால் கட்டண முறைக்குரிய கடைசி நேரத்தை அதிகாரபூர்வக் கேள்வி பதிலில் பாருங்கள்.",
+            "HDB தீர்வை வசூலிக்க IRAS அனுமதிக்கிறது. ஒவ்வொரு கட்டணத்தையும் HDB, வழக்கறிஞர் அல்லது நீங்கள் கையாள வேண்டுமா எனப் பாருங்கள். சந்திப்போ கட்டணமோ மாறியதாகக் கருதாமல் அவர்களிடம் உறுதிசெய்யுங்கள்.",
+            "உதாரணமாக டிசம்பர் சந்திப்புக்கு கட்டணம், வசூலிப்பவர், அசல் தேதி, கேள்வியை எழுதுங்கள். பதில் வரும்வரை HDB தேதியைப் பின்பற்றுங்கள். அனைத்தையும் ஜனவரி 5-க்கு மாற்றாதீர்கள். முத்திரைப் பதிவு, பதில், ரசீதை வைத்து மாற்றம் வந்தால் மீண்டும் சரிபாருங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "IRAS · அறிவிப்பும் கேள்விகளும்",
+              "href": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/other-services/frequently-used-e-stamping-guides"
+            },
+            {
+              "title": "IRAS · HDB வசூல்",
+              "href": "https://www.iras.gov.sg/taxes/property-tax/property-buyers/buying-hdb-flats"
+            }
+          ]
+        },
+        {
+          "heading": "வருகையும் பிரதிநிதித்துவமும்",
+          "paragraphs": [
+            "நேரில் வர வேண்டும். Agreement for Lease கையெழுத்திடவோ சாவி பெறவோ இயலாவிட்டால் வழக்கறிஞர் தயாரிக்கும் அதிகாரப் பத்திரம் (POA) தேவை என HDB கூறுகிறது. சாதாரண கடிதமோ முன்பதிவு ஏற்பாடோ போதாமல் போகலாம்.",
+            "அதிகாரம், ஆவணம், காலத்தை HDB மற்றும் வழக்கறிஞரிடம் கேளுங்கள். POA இருந்தாலும் கடன் ஒப்பந்தம், உறுதிமொழி போன்றவற்றில் நேரில் கையெழுத்திட வேண்டும். இங்கு பத்திரம் தயாரிக்கவோ சரிபார்க்கவோ முடியாது."
+          ],
+          "sources": [
+            {
+              "title": "HDB · வருகை",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            },
+            {
+              "title": "HDB · POA மற்றும் நேரடிக் கையெழுத்து",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/sign-agreement-for-lease"
+            }
+          ]
+        },
+        {
+          "heading": "மூன்று வரி உதாரணம்",
+          "paragraphs": [
+            "இரு விண்ணப்பதாரர்களின் பட்டியலில் அடையாளச் சான்று தயார், தீக் காப்புறுதி செல்லுபடி சரிபார்க்க வேண்டும், ஒருவரின் பயணம் சந்திப்புடன் மோதுகிறது. இவை HDB ஏற்புச் சான்றுகள் அல்ல.",
+            "சான்று, வருகை, கட்டணம் ஒவ்வொன்றுக்கும் பொறுப்பாளரை நியமியுங்கள். பதிலின் தேதியும் மூலமும் பதிந்து உறுதியானபின் முடித்ததாகக் குறியுங்கள்."
+          ]
+        },
+        {
+          "heading": "மாற்றமும் தொடர்ச்சியும்",
+          "paragraphs": [
+            "வருகை, குடும்பம், நிதி மாறினால் உடனே HDB-யிடம் தெரிவியுங்கள். ஒப்புதல் கிடைத்ததும் பதிலைக் கடிதத்துடன் வைத்து பதிவை மாற்றுங்கள்.",
+            "சாவி பெற்ற தேதியைக் குறித்து சீரமைப்புக்கு முன் குறைபாட்டு வழிகாட்டி மூலம் BSC-யை அணுகுங்கள். வருகை, கொள்முதல் நிறைவு, புகார் தனித்தனி. மீதிச் செயல், பொறுப்பாளர், கெடுவைப் பதியுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · சாவி பெற்ற பிறகு",
+              "href": "https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "வாங்கும் படிகள்",
+        "text": "இங்கு தகவலும் எடுத்துக்காட்டுகளும் கிடைக்கும். சந்திப்பு, ஆவணம், கட்டணத்தை HDB-யிடம் உறுதிசெய்யுங்கள்.",
+        "href": "/tools/bto-roadmap",
+        "label": "நிதித் திட்ட மாதிரி"
+      },
+      "next": [
+        {
+          "title": "வீட்டு முன்பதிவு",
+          "href": "/guides/bto-flat-booking-appointment-checklist"
+        },
+        {
+          "title": "ரொக்கம், CPF அட்டவணை",
+          "href": "/guides/bto-cash-cpf-payment-timeline"
+        },
+        {
+          "title": "HPS, தீ மற்றும் வீட்டுக் காப்புறுதி",
+          "href": "/guides/hps-fire-home-insurance"
+        },
+        {
+          "title": "சீரமைப்புக்கு முன் குறைகளைப் பதியுங்கள்",
           "href": "/guides/bto-defects-before-renovation"
         }
       ]

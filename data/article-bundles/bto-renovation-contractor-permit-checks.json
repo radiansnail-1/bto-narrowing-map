@@ -110,324 +110,6 @@
         }
       ]
     },
-    "es": {
-      "category": "Antes de reformar",
-      "title": "Reforma de un BTO: comprueba el contratista y el permiso antes de empezar",
-      "description": "Distingue la inscripción del contratista, el presupuesto, la solicitud y el permiso concedido. Revisa cada trabajo antes de reformar tu BTO.",
-      "answer": "Comprueba al contratista real en el Directory of Renovation Contractors de HDB, identifica cada trabajo en el plano de tu vivienda y confirma las autorizaciones y funciones profesionales aplicables. Si un trabajo exige permiso, revisa el permiso concedido y sus condiciones antes de iniciarlo. Un presupuesto, una inscripción o una solicitud enviada no autorizan el inicio. El propietario sigue siendo responsable del cumplimiento de las reglas de HDB.",
-      "sections": [
-        {
-          "heading": "Empieza por tu vivienda y un alcance escrito",
-          "paragraphs": [
-            "Reúne el plano correcto de la unidad, las instrucciones de reforma específicas del proyecto y el alcance propuesto. HDB aconseja consultar en MyHDB Page las directrices específicas de la vivienda. Un plano aprobado para otro propietario no autoriza el tuyo.",
-            "Asigna a cada trabajo una referencia: habitación, ubicación, actuación y versión del plano. Distingue una idea de distribución de las obras necesarias para realizarla. Si solo dice «paquete de cocina», pide el detalle antes de considerar cerrado el alcance."
-          ],
-          "sources": [
-            {
-              "title": "HDB: responsabilidades del propietario y reglas de reforma",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        },
-        {
-          "heading": "Comprueba quién ejecutará realmente las obras",
-          "paragraphs": [
-            "HDB exige contratistas inscritos en su Directory of Renovation Contractors (DRC), incluso para reformas que no necesitan su aprobación. Comprueba la empresa ejecutora en el directorio oficial; no te bases únicamente en un logotipo o en la palabra del comercial.",
-            "Guarda el nombre de la empresa y su referencia del directorio junto al contrato. La guía de permisos también identifica profesionales habilitados para trabajos concretos y casos que requieren un Qualified Person. Pregunta qué función corresponde a cada trabajo; la inscripción general no acredita todas las cualificaciones especializadas."
-          ],
-          "sources": [
-            {
-              "title": "HDB: solicitud de permiso y funciones profesionales",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
-            }
-          ]
-        },
-        {
-          "heading": "Distingue los cuatro documentos",
-          "paragraphs": [
-            "Un presupuesto describe una propuesta comercial. La inscripción identifica a un contratista incluido en el directorio. La solicitud registra una petición. El permiso concedido es otro documento, con alcance y condiciones propios. Conserva cada uno con su estado correcto.",
-            "HDB indica que el propietario debe autorizar la solicitud electrónica del contratista, incluido el acuse firmado. Recibir una notificación de envío no equivale a recibir aprobación. Utiliza el canal oficial de HDB para consultar y comprobar el permiso una vez concedido."
-          ],
-          "sources": [
-            {
-              "title": "HDB: solicitud de permiso y funciones profesionales",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
-            }
-          ]
-        },
-        {
-          "heading": "Prepara una ficha de autorizaciones por trabajo",
-          "paragraphs": [
-            "Incluye referencia, trabajo propuesto, contratista o profesional responsable, directriz aplicable, aprobación necesaria, documento recibido, condición y siguiente acción. Mantén pendiente cualquier requisito dudoso y consulta a HDB o al profesional adecuado; esta ficha no es una lista exhaustiva de permisos.",
-            "Ejemplo ficticio: una modificación de una pared del dormitorio tiene presupuesto y plano marcado, pero no aprobación escrita. Indica «no empezar; confirmar alcance aprobado». HDB exige aprobación escrita previa para demoler o picar paredes. El ejemplo no demuestra que una pared concreta pueda modificarse."
-          ],
-          "sources": [
-            {
-              "title": "HDB: responsabilidades del propietario y reglas de reforma",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        },
-        {
-          "heading": "Lee las condiciones antes de la fecha de inicio",
-          "paragraphs": [
-            "Para los trabajos sujetos a permiso, HDB exige obtenerlo antes de empezarlos. Compara el alcance y el plano aprobados con lo programado. Comprueba horarios, avisos y demás condiciones aplicables en las instrucciones y documentos actuales; no los sustituyas por un calendario genérico.",
-            "Si cambia el diseño o los documentos discrepan, pregunta al contratista y a HDB qué autorización o aclaración hace falta antes de ejecutar el cambio. Los trabajos sin permiso también deben cumplir las directrices. Una fecha de inicio prevista no resuelve un requisito pendiente."
-          ],
-          "sources": [
-            {
-              "title": "HDB: solicitud de permiso y funciones profesionales",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
-            }
-          ]
-        },
-        {
-          "heading": "Mantén visibles las comprobaciones del propietario",
-          "paragraphs": [
-            "Conserva juntos alcance, contrato, autorizaciones pertinentes, condiciones y aclaraciones fechadas. Asigna responsable y siguiente acción a cada pendiente. HDB responsabiliza al propietario de que el contratista cumpla sus reglas; delegar la solicitud no elimina esa responsabilidad.",
-            "Consulta la guía de defectos para documentar el estado previo y el seguimiento con el BSC, y el plan financiero para cálculos ilustrativos. Where To BTO organiza datos publicados y preguntas de planificación; no recomienda contratistas, certifica trabajos ni aprueba reformas."
-          ],
-          "sources": [
-            {
-              "title": "HDB: responsabilidades del propietario y reglas de reforma",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Conserva pruebas antes de modificar la vivienda",
-        "text": "Documenta el estado de la vivienda por separado de las comprobaciones del contratista y las autorizaciones.",
-        "href": "/guides/bto-defects-before-renovation",
-        "label": "Leer la guía de defectos antes de reformar"
-      },
-      "next": [
-        {
-          "title": "Comparar White Flat y distribución predeterminada",
-          "href": "/guides/choosing-bto-white-flat-option"
-        },
-        {
-          "title": "Explorar el plan ilustrativo de financiación",
-          "href": "/tools/bto-roadmap"
-        },
-        {
-          "title": "Preparar la entrega de llaves",
-          "href": "/guides/bto-key-collection-preparation"
-        }
-      ]
-    },
-    "fr": {
-      "category": "Avant les travaux",
-      "title": "Rénovation d’un BTO : vérifier l’entreprise et le permis avant de commencer",
-      "description": "Distinguez inscription de l’entreprise, devis, demande et permis accordé. Vérifiez chaque intervention avant de rénover votre logement BTO.",
-      "answer": "Vérifiez l’entreprise exécutante dans le Directory of Renovation Contractors de HDB, repérez chaque intervention sur le plan du logement et confirmez les autorisations et professionnels requis. Pour un travail soumis à permis, contrôlez le permis accordé et ses conditions avant son commencement. Un devis, une inscription ou une demande déposée n’autorise pas les travaux. Le propriétaire reste responsable du respect des règles de HDB.",
-      "sections": [
-        {
-          "heading": "Partir du logement et d’un périmètre écrit",
-          "paragraphs": [
-            "Réunissez le bon plan, les consignes de rénovation propres au projet et le périmètre proposé par l’entreprise. HDB recommande de consulter les directives particulières du logement dans MyHDB Page. Un aménagement approuvé pour un voisin ne vaut pas autorisation pour le vôtre.",
-            "Attribuez une référence à chaque intervention : pièce, emplacement, travail et version du plan. Distinguez l’idée d’aménagement des opérations nécessaires à sa réalisation. Si le descriptif se limite à « forfait cuisine », demandez le détail avant de considérer le périmètre comme arrêté."
-          ],
-          "sources": [
-            {
-              "title": "HDB : responsabilités du propriétaire et règles de rénovation",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        },
-        {
-          "heading": "Vérifier qui exécutera réellement les travaux",
-          "paragraphs": [
-            "HDB exige des entreprises inscrites dans son Directory of Renovation Contractors (DRC), y compris pour les rénovations ne nécessitant pas son approbation. Vérifiez l’entreprise exécutante dans l’annuaire officiel, plutôt que de vous fier à un logo ou à une assurance commerciale.",
-            "Conservez raison sociale et référence d’inscription avec le contrat. Le guide des permis identifie aussi des professionnels habilités selon les travaux et des cas nécessitant un Qualified Person. Demandez quel rôle s’applique à chaque intervention ; l’inscription générale ne prouve pas toutes les qualifications spécialisées."
-          ],
-          "sources": [
-            {
-              "title": "HDB : demande de permis et rôles professionnels",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
-            }
-          ]
-        },
-        {
-          "heading": "Séparer les quatre documents",
-          "paragraphs": [
-            "Le devis décrit une proposition commerciale. L’inscription identifie une entreprise présente dans l’annuaire. La demande consigne une requête. Le permis accordé constitue un document distinct, avec son périmètre et ses conditions. Gardez chaque élément sous son statut exact.",
-            "HDB indique que le propriétaire doit autoriser la demande électronique de l’entreprise, avec l’accusé signé. Une notification de dépôt n’est pas une approbation. Utilisez le canal officiel HDB pour consulter et vérifier le permis une fois accordé."
-          ],
-          "sources": [
-            {
-              "title": "HDB : demande de permis et rôles professionnels",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
-            }
-          ]
-        },
-        {
-          "heading": "Créer une fiche d’autorisation par intervention",
-          "paragraphs": [
-            "Prévoyez référence, travaux proposés, entreprise ou professionnel responsable, directive applicable, autorisation nécessaire, document reçu, condition et prochaine action. Laissez tout point incertain ouvert et interrogez HDB ou le professionnel compétent ; cette fiche n’est pas une liste exhaustive des permis.",
-            "Exemple fictif : une modification de cloison de chambre dispose d’un devis et d’un plan annoté, sans approbation écrite. Notez « ne pas commencer ; confirmer le périmètre approuvé ». HDB exige une approbation écrite préalable pour démolir ou buriner des murs. L’exemple ne prouve pas qu’un mur précis peut être modifié."
-          ],
-          "sources": [
-            {
-              "title": "HDB : responsabilités du propriétaire et règles de rénovation",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        },
-        {
-          "heading": "Lire les conditions avant la date de début",
-          "paragraphs": [
-            "Pour les travaux soumis à permis, HDB demande de l’obtenir avant leur commencement. Comparez périmètre et plan approuvés avec l’intervention programmée. Vérifiez périodes de travail, avis et autres conditions dans les directives et documents actuels ; un calendrier générique ne les remplace pas.",
-            "Si le projet change ou si les documents divergent, demandez à l’entreprise et à HDB quelle autorisation ou clarification est nécessaire avant l’intervention modifiée. Les travaux sans permis doivent aussi respecter les directives. Une date de début prévue ne règle pas une exigence manquante."
-          ],
-          "sources": [
-            {
-              "title": "HDB : demande de permis et rôles professionnels",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
-            }
-          ]
-        },
-        {
-          "heading": "Garder visibles les vérifications du propriétaire",
-          "paragraphs": [
-            "Conservez ensemble périmètre, contrat, autorisations pertinentes, conditions et clarifications datées. Attribuez un responsable et une action à chaque point ouvert. HDB rend les propriétaires responsables du respect des règles par leurs entreprises ; déléguer la demande ne supprime pas cette responsabilité.",
-            "Consultez le guide distinct sur les défauts pour le relevé d’état et le suivi BSC, et le plan de financement pour les hypothèses de trésorerie. Where To BTO organise des faits publiés et des questions de préparation ; il ne recommande pas d’entreprises, ne certifie pas les travaux et n’autorise pas de rénovation."
-          ],
-          "sources": [
-            {
-              "title": "HDB : responsabilités du propriétaire et règles de rénovation",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Conserver les preuves avant de modifier le logement",
-        "text": "Documentez séparément l’état du logement et les vérifications relatives à l’entreprise et aux autorisations.",
-        "href": "/guides/bto-defects-before-renovation",
-        "label": "Lire le guide des défauts avant rénovation"
-      },
-      "next": [
-        {
-          "title": "Comparer White Flat et plan standard",
-          "href": "/guides/choosing-bto-white-flat-option"
-        },
-        {
-          "title": "Explorer le plan de financement illustratif",
-          "href": "/tools/bto-roadmap"
-        },
-        {
-          "title": "Préparer la remise des clés",
-          "href": "/guides/bto-key-collection-preparation"
-        }
-      ]
-    },
-    "de": {
-      "category": "Vor der Renovierung",
-      "title": "BTO-Renovierung: Unternehmen und Genehmigung vor Arbeitsbeginn prüfen",
-      "description": "Unterscheiden Sie Verzeichniseintrag, Angebot, Antrag und erteilte Genehmigung. Prüfen Sie jede geplante Arbeit vor der Renovierung Ihrer BTO-Wohnung.",
-      "answer": "Prüfen Sie das ausführende Unternehmen im Directory of Renovation Contractors von HDB. Kennzeichnen Sie jede geplante Arbeit im Wohnungsplan und klären Sie erforderliche Genehmigungen und Fachrollen. Prüfen Sie bei genehmigungspflichtigen Arbeiten die erteilte Genehmigung und ihre Bedingungen vor Beginn. Angebot, Verzeichniseintrag oder eingereichter Antrag erlauben keinen Arbeitsbeginn. Eigentümer bleiben für die Einhaltung der HDB-Regeln verantwortlich.",
-      "sections": [
-        {
-          "heading": "Mit der Wohnung und einem schriftlichen Umfang beginnen",
-          "paragraphs": [
-            "Halten Sie den richtigen Wohnungsplan, projektspezifische Renovierungsvorgaben und den vorgeschlagenen Arbeitsumfang zusammen. HDB empfiehlt, besondere Vorgaben für die Wohnung in MyHDB Page zu prüfen. Der genehmigte Plan eines anderen Eigentümers ist keine Genehmigung für Ihren.",
-            "Geben Sie jeder Arbeit eine Referenz: Raum, Stelle, Tätigkeit und Planversion. Trennen Sie eine Gestaltungsidee von den nötigen Bauarbeiten. Steht dort nur „Küchenpaket“, fragen Sie nach den Einzelheiten, bevor Sie den Umfang als geklärt betrachten."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Eigentümerpflichten und Renovierungsregeln",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        },
-        {
-          "heading": "Das tatsächlich ausführende Unternehmen prüfen",
-          "paragraphs": [
-            "HDB verlangt Unternehmen aus seinem Directory of Renovation Contractors (DRC), auch für Renovierungen ohne HDB-Genehmigungspflicht. Prüfen Sie den tatsächlich ausführenden Betrieb im offiziellen Verzeichnis, statt allein auf ein Logo oder eine Verkaufszusage zu vertrauen.",
-            "Bewahren Sie Firmenname und Verzeichnisreferenz beim Vertrag auf. HDBs Genehmigungsleitfaden nennt außerdem zugelassene Fachkräfte für bestimmte Arbeiten und Fälle, die eine Qualified Person erfordern. Fragen Sie nach der Rolle für jede Tätigkeit; der allgemeine Eintrag belegt nicht sämtliche Spezialqualifikationen."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Genehmigungsantrag und Fachrollen",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
-            }
-          ]
-        },
-        {
-          "heading": "Die vier Nachweise getrennt halten",
-          "paragraphs": [
-            "Ein Angebot beschreibt einen geschäftlichen Vorschlag. Ein Verzeichniseintrag weist einen gelisteten Betrieb aus. Ein Antrag dokumentiert eine Anfrage. Eine erteilte Genehmigung ist ein anderer Nachweis mit eigenem Umfang und Bedingungen. Führen Sie jeden Nachweis unter seinem richtigen Status.",
-            "Laut HDB müssen Eigentümer den elektronischen Antrag des Unternehmens einschließlich unterschriebener Bestätigung autorisieren. Eine Eingangsmitteilung ist keine Genehmigung. Rufen Sie eine erteilte Genehmigung über den offiziellen HDB-Weg auf und prüfen Sie sie."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Genehmigungsantrag und Fachrollen",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
-            }
-          ]
-        },
-        {
-          "heading": "Eine Genehmigungsübersicht je Arbeit anlegen",
-          "paragraphs": [
-            "Nutzen Sie Spalten für Referenz, geplante Arbeit, verantwortlichen Betrieb oder Fachperson, geltende Vorgabe, erforderliche Zustimmung, erhaltenen Nachweis, Bedingung und nächsten Schritt. Lassen Sie unklare Anforderungen offen und fragen Sie HDB oder die passende Fachperson; dies ist keine vollständige Genehmigungsliste.",
-            "Fiktives Beispiel: Für eine geplante Änderung einer Schlafzimmerwand liegen Angebot und markierter Plan vor, aber keine schriftliche Zustimmung. Vermerken Sie „nicht beginnen; genehmigten Umfang klären“. HDB verlangt vor Wandabriss oder entsprechenden Abbrucharbeiten eine schriftliche Zustimmung. Das Beispiel belegt nicht, dass eine bestimmte Wand verändert werden darf."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Eigentümerpflichten und Renovierungsregeln",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        },
-        {
-          "heading": "Bedingungen vor dem Starttermin lesen",
-          "paragraphs": [
-            "HDB verlangt die Genehmigung für genehmigungspflichtige Arbeiten vor deren Beginn. Vergleichen Sie genehmigten Umfang und Plan mit der angesetzten Arbeit. Prüfen Sie Arbeitszeiten, Mitteilungen und weitere Bedingungen anhand aktueller Vorgaben und Unterlagen; ein allgemeiner Zeitplan ersetzt sie nicht.",
-            "Ändert sich der Entwurf oder widersprechen sich Unterlagen, fragen Sie Betrieb und HDB vor der geänderten Arbeit nach nötiger Zustimmung oder Klärung. Auch genehmigungsfreie Arbeiten müssen HDB-Vorgaben erfüllen. Ein geplanter Starttermin beseitigt keine offene Anforderung."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Genehmigungsantrag und Fachrollen",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
-            }
-          ]
-        },
-        {
-          "heading": "Eigentümerprüfungen und nächste Schritte sichtbar halten",
-          "paragraphs": [
-            "Bewahren Sie Umfang, Vertrag, einschlägige Genehmigungen, Bedingungen und datierte Klärungen zusammen auf. Ordnen Sie jedem offenen Punkt Verantwortung und nächsten Schritt zu. HDB verpflichtet Eigentümer, die Regeleinhaltung durch ihre Unternehmen sicherzustellen; ein ausgelagerter Antrag hebt diese Verantwortung nicht auf.",
-            "Nutzen Sie den gesonderten Mängelleitfaden für Zustandsaufnahmen und BSC-Nachverfolgung sowie den Finanzierungsplan für illustrative Zahlungsannahmen. Where To BTO ordnet veröffentlichte Projektfakten und Planungsfragen; es empfiehlt keine Betriebe, zertifiziert keine Arbeiten und genehmigt keine Renovierungen."
-          ],
-          "sources": [
-            {
-              "title": "HDB: Eigentümerpflichten und Renovierungsregeln",
-              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
-            }
-          ]
-        }
-      ],
-      "callout": {
-        "title": "Nachweise vor Veränderungen sichern",
-        "text": "Dokumentieren Sie den Wohnungszustand getrennt von Unternehmens- und Genehmigungsprüfungen.",
-        "href": "/guides/bto-defects-before-renovation",
-        "label": "Mängelleitfaden vor der Renovierung lesen"
-      },
-      "next": [
-        {
-          "title": "White Flat und Standardgrundriss vergleichen",
-          "href": "/guides/choosing-bto-white-flat-option"
-        },
-        {
-          "title": "Den illustrativen Finanzierungsplan erkunden",
-          "href": "/tools/bto-roadmap"
-        },
-        {
-          "title": "Die Schlüsselübergabe vorbereiten",
-          "href": "/guides/bto-key-collection-preparation"
-        }
-      ]
-    },
     "zh-Hans": {
       "category": "装修前",
       "title": "BTO 装修：开工前核对承包商与许可证",
@@ -530,6 +212,218 @@
         },
         {
           "title": "准备领取钥匙",
+          "href": "/guides/bto-key-collection-preparation"
+        }
+      ]
+    },
+    "ms": {
+      "category": "Sebelum ubah suai",
+      "title": "Semak kontraktor dan permit sebelum mengubah suai flat BTO",
+      "description": "Bezakan sebut harga, penyenaraian, permohonan dan permit untuk setiap kerja.",
+      "answer": "Semak kontraktor dalam direktori HDB, tandakan kerja pada pelan dan sahkan kelulusan serta pakar diperlukan. Periksa permit dan syaratnya sebelum kerja yang memerlukannya. Sebut harga, penyenaraian dan permohonan sahaja tidak memberi izin. Pemilik bertanggungjawab mematuhi peraturan HDB.",
+      "sections": [
+        {
+          "heading": "Sediakan skop bertulis",
+          "paragraphs": [
+            "Simpan pelan unit, panduan khusus MyHDB Page dan cadangan kontraktor bersama. Kelulusan jiran tidak meliputi flat anda.",
+            "Beri kod setiap kerja dengan bilik, tempat, tugasan dan versi pelan. Bezakan idea dan pelaksanaan. Tanya apa yang termasuk dalam “pakej dapur”."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Peraturan pemilik",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
+            }
+          ]
+        },
+        {
+          "heading": "Siapa yang menjalankan kerja?",
+          "paragraphs": [
+            "Semak syarikat sebenar dalam Directory of Renovation Contractors (DRC) HDB walaupun kerja tidak memerlukan kelulusan HDB. Logo atau janji jurujual sahaja tidak memadai.",
+            "Simpan nama dan rujukan direktori bersama kontrak. Semak keperluan pakar berlesen atau Qualified Person bagi setiap kerja secara berasingan."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Permit dan kepakaran",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
+            }
+          ]
+        },
+        {
+          "heading": "Empat rekod berasingan",
+          "paragraphs": [
+            "Sebut harga menyatakan tawaran, direktori mengesahkan penyenaraian dan permohonan mencatat permintaan. Hanya permit yang diberikan menyatakan skop dan syarat yang diluluskan.",
+            "Pemilik mesti memberi kuasa bagi permohonan elektronik kontraktor termasuk pengakuan bertandatangan. Selepas pemberitahuan penghantaran, semak permit sebenar melalui HDB apabila diluluskan."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Permohonan permit",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
+            }
+          ]
+        },
+        {
+          "heading": "Satu baris untuk setiap kerja",
+          "paragraphs": [
+            "Catat kod, kerja, pelaksana, panduan, kelulusan, dokumen diterima, syarat dan tindakan. Senarai ini tidak menyeluruh. Tanya HDB atau pakar jika ragu.",
+            "Contohnya, perubahan dinding bilik dengan sebut harga dan pelan sahaja perlu ditangguh. HDB memerlukan kelulusan bertulis terlebih dahulu untuk meroboh atau memecah dinding. Sahkan dinding dan skop sebenar."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Tanggungjawab pemilik",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
+            }
+          ]
+        },
+        {
+          "heading": "Baca syarat sebelum bermula",
+          "paragraphs": [
+            "Dapatkan permit yang diperlukan dahulu. Padankan skop dan pelan diluluskan dengan kerja. Semak waktu dibenarkan, notis dan syarat semasa.",
+            "Jika reka bentuk berubah atau dokumen bercanggah, rujuk kontraktor dan HDB sebelum meneruskan. Kerja tanpa permit juga mesti ikut panduan HDB walaupun tarikh sudah ditetapkan."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Syarat permit",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
+            }
+          ]
+        },
+        {
+          "heading": "Tanggungjawab susulan",
+          "paragraphs": [
+            "Simpan skop, kontrak, kelulusan, syarat dan penjelasan bertarikh. Tetapkan orang dan langkah bagi setiap isu. Walaupun kontraktor memohon, pemilik mesti memastikan pematuhan.",
+            "Rujuk panduan kecacatan untuk BSC dan pelan dana untuk anggaran tunai. Where To BTO tidak mengesyorkan kontraktor, memperakui kerja atau meluluskan ubah suai."
+          ],
+          "sources": [
+            {
+              "title": "HDB · Peraturan ubah suai",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Simpan bukti dahulu",
+        "text": "Rekod keadaan asal berasingan daripada semakan kontraktor dan permit.",
+        "href": "/guides/bto-defects-before-renovation",
+        "label": "Panduan kecacatan"
+      },
+      "next": [
+        {
+          "title": "White Flat atau pelan asal",
+          "href": "/guides/choosing-bto-white-flat-option"
+        },
+        {
+          "title": "Contoh pelan dana",
+          "href": "/tools/bto-roadmap"
+        },
+        {
+          "title": "Persediaan mengambil kunci",
+          "href": "/guides/bto-key-collection-preparation"
+        }
+      ]
+    },
+    "ta": {
+      "category": "சீரமைப்புக்கு முன்",
+      "title": "BTO சீரமைப்புக்கு முன் குத்தகையாளரையும் அனுமதியையும் சரிபாருங்கள்",
+      "description": "ஒவ்வொரு வேலைக்கும் விலைப்புள்ளி, பதிவு, விண்ணப்பம், அனுமதியைப் பிரியுங்கள்.",
+      "answer": "HDB பட்டியலில் குத்தகையாளரைச் சரிபார்த்து வரைபடத்தில் பணியைக் குறியுங்கள். தேவைப்படும் நிபுணர், அனுமதி, நிபந்தனைகளை வேலைக்கு முன் உறுதிசெய்யுங்கள். விலைப்புள்ளி, பதிவு அல்லது விண்ணப்பம் மட்டும் போதாது. விதிகளைப் பின்பற்றுவது உரிமையாளர் பொறுப்பு.",
+      "sections": [
+        {
+          "heading": "எழுத்துப்பூர்வ வேலை விவரம்",
+          "paragraphs": [
+            "வீட்டு வரைபடம், MyHDB Page சிறப்பு விதிகள், குத்தகையாளர் பரிந்துரையைச் சேர்த்து வையுங்கள். அண்டை வீட்டின் அனுமதி உங்களுக்குப் பொருந்தாது.",
+            "அறை, இடம், பணி, வரைபடப் பதிப்புடன் குறியீடு தரவும். யோசனையைப் பணியிலிருந்து பிரித்து “சமையலறைத் தொகுப்பில்” என்ன அடங்கும் எனக் கேளுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · உரிமையாளர் விதிகள்",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
+            }
+          ]
+        },
+        {
+          "heading": "வேலையை யார் செய்வார்?",
+          "paragraphs": [
+            "HDB அனுமதி தேவையற்ற பணிக்கும் HDB-யின் Directory of Renovation Contractors (DRC) பட்டியலிலுள்ள நிறுவனமே தேவை. இலச்சினை, விற்பனையாளர் பேச்சை மட்டும் நம்பாதீர்கள்.",
+            "ஒப்பந்தத்துடன் நிறுவனப் பெயரும் பதிவு எண்ணும் வையுங்கள். உரிமம் பெற்ற நிபுணர் அல்லது Qualified Person தேவையா எனப் பணிவாரியாகக் கேளுங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · அனுமதியும் நிபுணரும்",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
+            }
+          ]
+        },
+        {
+          "heading": "நான்கு பதிவுகள்",
+          "paragraphs": [
+            "விலைப்புள்ளி ஒரு சலுகை. பட்டியல் பதிவைக் காட்டும். விண்ணப்பம் ஒரு கோரிக்கை. வழங்கிய அனுமதியில்தான் ஒப்புக்கொண்ட பணியும் நிபந்தனைகளும் இருக்கும்.",
+            "மின்னணு விண்ணப்பத்துக்கு உரிமையாளர் கையொப்பமிட்ட ஒப்புதலுடன் அதிகாரம் தர வேண்டும். சமர்ப்பிப்புச் செய்தி மட்டும் போதாது. வழங்கிய அனுமதியை HDB தளத்தில் பாருங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · அனுமதி விண்ணப்பம்",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
+            }
+          ]
+        },
+        {
+          "heading": "பணிக்கு ஒரு வரி",
+          "paragraphs": [
+            "குறியீடு, பணி, செய்பவர், விதி, அனுமதி, கிடைத்த ஆவணம், நிபந்தனை, அடுத்த செயலை எழுதுங்கள். பிற தேவைகளுக்கு HDB அல்லது நிபுணரைக் கேளுங்கள்.",
+            "உதாரணமாக படுக்கையறைச் சுவருக்கு வரைபடமும் விலைப்புள்ளியும் மட்டுமே இருந்தால் தொடங்காதீர்கள். சுவரை இடிக்க அல்லது உடைக்க HDB முன் எழுத்து அனுமதி தேவை. குறிப்பிட்ட சுவருக்கு அனுமதி உண்டா எனப் பாருங்கள்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · உரிமையாளர் பொறுப்பு",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
+            }
+          ]
+        },
+        {
+          "heading": "முன்னரே நிபந்தனைகளைப் படியுங்கள்",
+          "paragraphs": [
+            "தேவையான அனுமதி பெற்று பணியை அங்கீகரித்த வரைபடத்துடன் ஒப்பிடுங்கள். நேரம், அறிவிப்பு, நடப்பு நிபந்தனைகளைப் பாருங்கள்.",
+            "வடிவம் மாறினாலோ ஆவணங்கள் முரண்பட்டாலோ தொடங்குமுன் குத்தகையாளரையும் HDB-யையும் கேளுங்கள். தேதி முடிவாகியும் அனுமதி தேவையற்ற பணிக்கும் விதிகள் பொருந்தும்."
+          ],
+          "sources": [
+            {
+              "title": "HDB · நிபந்தனைகள்",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/application-for-a-renovation-permit"
+            }
+          ]
+        },
+        {
+          "heading": "தொடர் பொறுப்பு",
+          "paragraphs": [
+            "வேலை விவரம், ஒப்பந்தம், அனுமதி, விதி, தேதியிட்ட விளக்கங்களை வையுங்கள். நிலுவைக்குப் பொறுப்பாளர் நியமியுங்கள். குத்தகையாளர் விண்ணப்பித்தாலும் இணக்கத்தை உரிமையாளர் உறுதிப்படுத்த வேண்டும்.",
+            "BSC தொடர்புக்கு குறைபாட்டு வழிகாட்டியையும் ரொக்க மதிப்பீட்டுக்கு நிதித் திட்டத்தையும் பாருங்கள். இத்தளம் பரிந்துரை, பணிச்சான்று அல்லது அனுமதி வழங்காது."
+          ],
+          "sources": [
+            {
+              "title": "HDB · சீரமைப்பு விதிகள்",
+              "href": "https://www.hdb.gov.sg/managing-my-home/renovation-and-maintenance/renovation/important-information-on-renovations"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "ஆதாரங்களை வையுங்கள்",
+        "text": "தொடக்க நிலையை ஒப்பந்தம், அனுமதியிலிருந்து தனியே பதியுங்கள்.",
+        "href": "/guides/bto-defects-before-renovation",
+        "label": "குறைபாட்டு வழிகாட்டி"
+      },
+      "next": [
+        {
+          "title": "White Flat அல்லது வழக்கமான அமைப்பு",
+          "href": "/guides/choosing-bto-white-flat-option"
+        },
+        {
+          "title": "நிதித் திட்ட மாதிரி",
+          "href": "/tools/bto-roadmap"
+        },
+        {
+          "title": "சாவி பெறத் தயாராகுங்கள்",
           "href": "/guides/bto-key-collection-preparation"
         }
       ]
