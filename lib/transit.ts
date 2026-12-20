@@ -1,6 +1,6 @@
 import { geoToScenePosition, SCENE_SCALE } from '@/lib/geo';
 
-export interface TransitCoordinates { latitude: number; longitude: number }
+interface TransitCoordinates { latitude: number; longitude: number }
 
 function validCoordinates(point: TransitCoordinates): boolean {
   return Number.isFinite(point.latitude) && Number.isFinite(point.longitude)

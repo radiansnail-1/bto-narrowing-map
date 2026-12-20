@@ -26,14 +26,14 @@ export interface AmenityMediaRecord {
 }
 
 /** An amenity for which no defensibly reusable photo was found; the UI shows the reason instead of a substitute. */
-export interface AmenityMediaBlocker {
+interface AmenityMediaBlocker {
   amenityId: string;
   reason: string;
   searched: string[];
   checked: string;
 }
 
-export interface AmenityMediaManifest {
+interface AmenityMediaManifest {
   version: 1;
   generatedAt: string;
   policy: string;
@@ -41,7 +41,7 @@ export interface AmenityMediaManifest {
   blockers?: AmenityMediaBlocker[];
 }
 
-export const amenityMedia = manifest as AmenityMediaManifest;
+const amenityMedia = manifest as AmenityMediaManifest;
 
 export const amenityMediaById = new Map(amenityMedia.records.map((record) => [record.amenityId, record]));
 export const amenityMediaBlockerById = new Map((amenityMedia.blockers ?? []).map((blocker) => [blocker.amenityId, blocker]));

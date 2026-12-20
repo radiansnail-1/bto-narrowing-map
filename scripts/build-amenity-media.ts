@@ -322,7 +322,7 @@ async function optimiseSource(source, amenityId) {
   const original = await requestBuffer(source.originalUrl);
   await sharp(original)
     .rotate()
-    .resize({ width: 1600, height: 1600, fit: 'inside', withoutEnlargement: true })
+    .resize({ width: 800, withoutEnlargement: true })
     .webp({ quality: 82, effort: 5 })
     .toFile(outputPath(amenityId));
   return readOutputDimensions(outputPath(amenityId));

@@ -22,7 +22,7 @@ export type PanelView =
   | { kind: 'project'; returnTo: FlowKind }
   | { kind: 'amenity'; amenityId: string; returnTo: NonAmenityView };
 
-export type NonAmenityView = Exclude<PanelView, { kind: 'amenity' }>;
+type NonAmenityView = Exclude<PanelView, { kind: 'amenity' }>;
 
 export const QUESTIONS_VIEW: PanelView = { kind: 'questions' };
 export const RESULTS_VIEW: PanelView = { kind: 'results' };

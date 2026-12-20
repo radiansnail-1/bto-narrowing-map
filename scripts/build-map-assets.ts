@@ -8,7 +8,7 @@
  *   - mrt.json                      OSM route=subway|light_rail relations (Overpass)
  *   - stations-lrt-runways.json     OSM railway stations (Overpass)
  *   - runways.json                  OSM aeroway=runway ways (Overpass)
- *   - water.json / green.json       OSM natural=water and park/forest polygons (Overpass)
+ *   - green.json                    OSM park/forest polygons (Overpass)
  *
  * Outputs (public/map/): compact binary layers in scene units plus manifest.json.
  * Run: node scripts/build-map-assets.ts
@@ -504,9 +504,8 @@ function polygonLayer(file: string, minKm2: number, accept: (tags: Record<string
   }
   return { positions, indices, count };
 }
-const water = polygonLayer('water.json', 0.02, (tags) => !['strait', 'sea', 'ocean'].includes(tags.water ?? ''));
 const green = polygonLayer('green.json', 0.12, (tags) => tags.landuse !== 'military');
-console.log(`water polygons ${water.count} (${water.indices.length / 3} tris), green polygons ${green.count} (${green.indices.length / 3} tris)`);
+console.log(`green polygons ${green.count} (${green.indices.length / 3} tris)`);
 
 /* ----------------------------------------------------------------------------------------------- */
 /* Curated amenity highlights: real venue footprints when defensible, area glyphs otherwise         */
@@ -599,7 +598,6 @@ function writePolygonMesh(name: string, positions: number[], indices: number[], 
   fs.writeFileSync(path.join(OUT, name), Buffer.concat(parts));
 }
 writePolygonMesh('land.bin', landPositions, landIndices, landAreas);
-writePolygonMesh('water.bin', water.positions, water.indices);
 writePolygonMesh('green.bin', green.positions, green.indices);
 
 // Buildings: records of [n:u8][kind:u8][heightDm:u16][x,z int16 × n], grouped by tile.
@@ -647,14 +645,14 @@ const manifest: MapManifest = {
   bounds: { x0: bx0, z0: bz0, x1: bx1, z1: bz1 },
   sources: [
     { name: 'URA Master Plan 2019 Subzone Boundary (No Sea)', role: 'land, coastline, planning-area boundaries', url: 'https://data.gov.sg/datasets/d_8594ae9ff96d0c708bc2af633048edfb/view', license: 'Singapore Open Data Licence', retrieved: '2026-08-28' },
-    { name: 'OpenStreetMap (Overpass API extract)', role: 'building and matched amenity footprints, roads, MRT routes and stations, water, parks, runways', url: 'https://www.openstreetmap.org/copyright', license: 'ODbL 1.0 — © OpenStreetMap contributors', retrieved: '2026-08-28' },
+    { name: 'OpenStreetMap (Overpass API extract)', role: 'building and matched amenity footprints, roads, MRT routes and stations, parks, runways', url: 'https://www.openstreetmap.org/copyright', license: 'ODbL 1.0 — © OpenStreetMap contributors', retrieved: '2026-08-28' },
   ],
   heightMethod: 'OSM height tag when present; else building:levels × storey height; else deterministic band from building type, footprint area and planning area (visual approximation, not survey data).',
-  counts: { buildings: buildingStats.kept, buildingsWithTaggedHeight: buildingStats.taggedHeight, buildingsWithTaggedLevels: buildingStats.taggedLevels, landPolygons: landPolygons.length, roads: Object.values(roadStats).reduce((a, b) => a + b, 0), railWays: seenRailWays.size, stations: stations.length, waterPolygons: water.count, greenPolygons: green.count, amenityHighlights: placeHighlights.length, amenityFootprints: footprintCount },
+  counts: { buildings: buildingStats.kept, buildingsWithTaggedHeight: buildingStats.taggedHeight, buildingsWithTaggedLevels: buildingStats.taggedLevels, landPolygons: landPolygons.length, roads: Object.values(roadStats).reduce((a, b) => a + b, 0), railWays: seenRailWays.size, stations: stations.length, greenPolygons: green.count, amenityHighlights: placeHighlights.length, amenityFootprints: footprintCount },
   tileSize: TILE_SIZE,
   tiles,
   areas: areaNames.map((name, index) => ({ name, x: areaAccum[index].w ? Math.round((areaAccum[index].x / areaAccum[index].w) * 1000) / 1000 : 0, z: areaAccum[index].w ? Math.round((areaAccum[index].z / areaAccum[index].w) * 1000) / 1000 : 0, areaKm2: Math.round((areaAccum[index].w / UNIT2_PER_KM2) * 100) / 100 })),
-  files: { land: 'land.bin', water: 'water.bin', green: 'green.bin', buildings: 'buildings.bin', lines: 'lines.bin', rail: 'rail.json', places: 'places.json' },
+  files: { land: 'land.bin', green: 'green.bin', buildings: 'buildings.bin', lines: 'lines.bin', rail: 'rail.json', places: 'places.json' },
 };
 fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 1));
 for (const file of fs.readdirSync(OUT)) console.log(`${file}: ${(fs.statSync(path.join(OUT, file)).size / 1024).toFixed(0)} KB`);

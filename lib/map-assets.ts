@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { LINE_CLASS, MAP_QUANT, type LineClass, type MapManifest, type MapTile, type PlaceHighlightData, type RailData } from '@/lib/map-format';
+import { prefetchMapAssets } from '@/lib/map-prefetch';
 
 /** Scene units per metre of building height: a deliberate ~2.6× vertical exaggeration so massing reads at overview without turning slabs into needles. */
 export const HEIGHT_SCALE = 0.002;
@@ -227,21 +228,11 @@ export function linesOfClass(lines: ParsedLine[], ...classes: LineClass[]): Pars
 
 let cached: Promise<MapAssets> | null = null;
 
-/** Fetches the preprocessed layers once per session. Never touches raw GeoJSON. */
 export function loadMapAssets(base = '/map'): Promise<MapAssets> {
   if (cached) return cached;
   cached = (async () => {
-    const manifest = (await (await fetch(`${base}/manifest.json`)).json()) as MapManifest;
-    const [rail, places, landBuffer, greenBuffer, linesBuffer, buildingsBuffer] = await Promise.all([
-      fetch(`${base}/${manifest.files.rail}`).then((r) => r.json() as Promise<RailData>),
-      fetch(`${base}/${manifest.files.places}`).then((r) => r.json() as Promise<PlaceHighlightData>),
-      fetch(`${base}/${manifest.files.land}`).then((r) => r.arrayBuffer()),
-      fetch(`${base}/${manifest.files.green}`).then((r) => r.arrayBuffer()),
-      fetch(`${base}/${manifest.files.lines}`).then((r) => r.arrayBuffer()),
-      fetch(`${base}/${manifest.files.buildings}`).then((r) => r.arrayBuffer()),
-    ]);
+    const { manifest, rail, places, landBuffer, greenBuffer, linesBuffer, buildingsBuffer } = await prefetchMapAssets(base);
     const land = parsePolygonMesh(landBuffer, (areaIndex) => {
-      // Faint per-planning-area lightness variation so districts read without hard fills.
       const wobble = ((areaIndex * 37) % 11) / 11;
       const l = 0.082 + wobble * 0.022;
       return [Math.round((l * 0.92) * 255), Math.round((l * 1.02) * 255), Math.round((l * 1.06) * 255)];

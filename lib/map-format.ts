@@ -20,7 +20,7 @@ export interface MapManifest {
   tileSize: number;
   tiles: MapTile[];
   areas: Array<{ name: string; x: number; z: number; areaKm2: number }>;
-  files: { land: string; water: string; green: string; buildings: string; lines: string; rail: string; places: string };
+  files: { land: string; green: string; buildings: string; lines: string; rail: string; places: string };
 }
 
 export interface RailData {

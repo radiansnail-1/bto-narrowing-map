@@ -8,7 +8,7 @@ export const CAMERA_DISTANCE = 60;
 export const OVERVIEW_AZIMUTH = -0.36;
 export const OVERVIEW_ELEVATION = 0.66;
 export const FOCUS_ELEVATION = 0.74;
-export const MAX_ZOOM = 520;
+const MAX_ZOOM = 520;
 /** Screen-space keyboard pan speed. Divided by the camera zoom it becomes a constant on-screen speed at any zoom. */
 export const KEY_PAN_PX_PER_SECOND = 760;
 /** A discrete arrow tap remains visible even if key-up arrives before the next frame. */
@@ -17,16 +17,16 @@ export const KEY_PAN_EASE_SECONDS = 0.11;
 export const ZOOM_EASE_SECONDS = 0.085;
 /** Fallback island extent in scene units (manifest bounds replace it once assets load). */
 export const FALLBACK_BOUNDS = { x0: -22.5, z0: -8.6, x1: 18.6, z1: 18 };
-export const PAN_MARGIN = 3;
-export const FOCUS_SAFE_INSETS = { left: 260, right: 420, top: 24, bottom: 96 };
+const PAN_MARGIN = 3;
+const FOCUS_SAFE_INSETS = { left: 260, right: 420, top: 24, bottom: 96 };
 
 /** Compact maps have their controls outside the canvas. */
 export function focusSafeInsets(width: number) {
   return width < 1024 ? { left: 20, right: 20, top: 20, bottom: 20 } : FOCUS_SAFE_INSETS;
 }
 
-export type GroundBounds = { x0: number; z0: number; x1: number; z1: number };
-export type ZoomBounds = { min: number; max: number; overview: number; focus: number };
+type GroundBounds = { x0: number; z0: number; x1: number; z1: number };
+type ZoomBounds = { min: number; max: number; overview: number; focus: number };
 
 /** Overview/focus zoom for a viewport, plus the wheel/pinch limits that keep the island framed and buildings readable. */
 export function zoomBounds(width: number, height: number): ZoomBounds {

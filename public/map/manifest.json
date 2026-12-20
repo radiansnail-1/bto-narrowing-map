@@ -24,7 +24,7 @@
   },
   {
    "name": "OpenStreetMap (Overpass API extract)",
-   "role": "building and matched amenity footprints, roads, MRT routes and stations, water, parks, runways",
+   "role": "building and matched amenity footprints, roads, MRT routes and stations, parks, runways",
    "url": "https://www.openstreetmap.org/copyright",
    "license": "ODbL 1.0 — © OpenStreetMap contributors",
    "retrieved": "2026-08-28"
@@ -39,7 +39,6 @@
   "roads": 28852,
   "railWays": 255,
   "stations": 187,
-  "waterPolygons": 150,
   "greenPolygons": 216,
   "amenityHighlights": 52,
   "amenityFootprints": 36
@@ -1161,7 +1160,6 @@
  ],
  "files": {
   "land": "land.bin",
-  "water": "water.bin",
   "green": "green.bin",
   "buildings": "buildings.bin",
   "lines": "lines.bin",
