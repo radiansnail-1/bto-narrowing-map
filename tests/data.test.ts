@@ -32,32 +32,32 @@ describe('official snapshot data integrity', () => {
         expect(snapshot.sources.some((source) => project.sourceUrls.includes(source.url) && source.checkedDate === project.checkedDate)).toBe(true);
       }
     }
-    expect(btoProjects.find((project) => project.id === 'nov-2026-bedok-unnamed')?.position).toBeNull();
-    expect(btoProjects.find((project) => project.id === 'nov-2026-bedok-unnamed')?.dataNote).toMatch(/Map location unavailable/);
+    expect(btoProjects.find((project) => project.id === 'bayshore-sails')?.position).toBeNull();
+    expect(btoProjects.find((project) => project.id === 'bayshore-sails')?.dataNote).toMatch(/Map location unavailable/);
     expect(btoProjects.find((project) => project.id === 'berlayar-rise')?.estimatedWaitingTimeMonths).toMatchObject({ min: 49, max: 54 });
   });
 
   it('keeps the 4 November launch facts separate from unknown prices and the full audit', () => {
     const november = snapshot.projects.filter(project => project.launch.exercise === 'November 2026 BTO');
     expect(november.map(project => [project.id, project.canonicalName, project.classification, project.approxBtoUnits])).toEqual([
-      ['nov-2026-bedok-unnamed', 'Bayshore Sails', 'Plus', 1637],
+      ['bayshore-sails', 'Bayshore Sails', 'Plus', 1637],
       ['nov-2026-bayshore-oasis', 'Bayshore Oasis', 'Plus', 855],
-      ['nov-2026-geylang-unnamed', 'Merpati Meadow', 'Plus', 438],
-      ['nov-2026-sembawang-unnamed', 'Sembawang Anchor', 'Standard', 1310],
-      ['nov-2026-tengah-unnamed', 'Plantation Dew', 'Standard', 710],
-      ['nov-2026-yishun-unnamed', 'Chencharu Acres', 'Standard', 1582],
-      ['nov-2026-toa-payoh-west-caldecott', 'Toa Payoh Hillside', 'Prime', 1432],
+      ['merpati-meadow', 'Merpati Meadow', 'Plus', 438],
+      ['sembawang-anchor', 'Sembawang Anchor', 'Standard', 1310],
+      ['plantation-dew', 'Plantation Dew', 'Standard', 710],
+      ['chencharu-acres', 'Chencharu Acres', 'Standard', 1582],
+      ['toa-payoh-hillside', 'Toa Payoh Hillside', 'Prime', 1432],
     ]);
     expect(november.reduce((sum, project) => sum + (project.approxBtoUnits ?? 0), 0)).toBe(7964);
     for (const project of november) {
       expect(project.launch).toMatchObject({ status: 'launched', launchDate: '2026-11-04', applicationWindow: ['2026-11-04', '2026-11-11'] });
       expect(project.sourceUrls).toContain('https://www.mynicehome.gov.sg/get-started/hdb-bto-sales-launch/');
-      if (project.id !== 'nov-2026-toa-payoh-west-caldecott') {
+      if (project.id !== 'toa-payoh-hillside') {
         expect(project.checkedDate).toBe('2026-11-05');
         expect(btoProjects.find(item => item.id === project.id)?.flatTypes.every(flat => flat.minPrice === null && flat.maxPrice === null)).toBe(true);
       }
     }
-    const hillside = november.find(project => project.id === 'nov-2026-toa-payoh-west-caldecott');
+    const hillside = november.find(project => project.id === 'toa-payoh-hillside');
     expect(hillside?.checkedDate).toBe('2026-11-18');
     expect(hillside?.flatTypes?.map(flat => [flat.units, flat.priceRangeSgd])).toEqual([
       [592, { min: 243000, max: 400000 }],
@@ -66,13 +66,13 @@ describe('official snapshot data integrity', () => {
     ]);
     expect(hillside?.publicRentalUnitsApprox).toBe(230);
     expect(snapshot.lastAuditDate).toBe('2026-08-28');
-    expect(btoProjects.find(project => project.id === 'nov-2026-sembawang-unnamed')?.estimatedWaitingTimeMonths).toBe(34);
+    expect(btoProjects.find(project => project.id === 'sembawang-anchor')?.estimatedWaitingTimeMonths).toBe(34);
     expect(btoProjects.find(project => project.id === 'nov-2026-bayshore-oasis')?.estimatedWaitingTimeMonths).toBe(38);
-    expect(btoProjects.find(project => project.id === 'nov-2026-tengah-unnamed')?.estimatedWaitingTimeMonths).toBe(38);
+    expect(btoProjects.find(project => project.id === 'plantation-dew')?.estimatedWaitingTimeMonths).toBe(38);
   });
 
   it('uses the Bayshore Sails launch estimate in the existing waiting filter', () => {
-    const project = btoProjects.find(item => item.id === 'nov-2026-bedok-unnamed');
+    const project = btoProjects.find(item => item.id === 'bayshore-sails');
     if (!project) throw new Error('Bayshore Sails is missing from the snapshot');
     expect(project.estimatedWaitingTimeMonths).toBe(44);
     expect(project.estimatedCompletionDate).toBeNull();

@@ -33,11 +33,11 @@ describe('project matching', () => {
     const result = matchProject(btoProjects.find((project) => project.id === 'sembawang-voyage')!, { ...baseAnswers, flatType: '4-room', maxBudget: 304000, waitingBand: 'mid' });
     expect(result.budget).toBe('pass');
     expect(result.waiting).toBe('pass');
-    const hillside = btoProjects.find((project) => project.id === 'nov-2026-toa-payoh-west-caldecott')!;
+    const hillside = btoProjects.find((project) => project.id === 'toa-payoh-hillside')!;
     expect(matchProject(hillside, { ...baseAnswers, flatType: '4-room', maxBudget: 558000, waitingBand: 'mid' })).toMatchObject({ budget: 'pass', waiting: 'pass' });
-    const unknownPrice = matchProject(btoProjects.find((project) => project.id === 'nov-2026-bedok-unnamed')!, { ...baseAnswers, flatType: '4-room', maxBudget: 900000 });
+    const unknownPrice = matchProject(btoProjects.find((project) => project.id === 'bayshore-sails')!, { ...baseAnswers, flatType: '4-room', maxBudget: 900000 });
     expect(unknownPrice.budget).toBe('unknown');
-    const bayshoreSails = btoProjects.find((project) => project.id === 'nov-2026-bedok-unnamed')!;
+    const bayshoreSails = btoProjects.find((project) => project.id === 'bayshore-sails')!;
     expect(bayshoreSails.estimatedWaitingTimeMonths).toBe(44);
     expect(matchProject(bayshoreSails, { ...baseAnswers, waitingBand: 'mid' }).waiting).toBe('pass');
     expect(matchProject(bayshoreSails, { ...baseAnswers, waitingBand: 'later' }).waiting).toBe('miss');
@@ -76,7 +76,7 @@ describe('project matching', () => {
   });
 
   it('keeps an empty amenity reference set unknown rather than a confirmed miss', () => {
-    const template = btoProjects.find((project) => project.id === 'nov-2026-bedok-unnamed')!;
+    const template = btoProjects.find((project) => project.id === 'bayshore-sails')!;
     expect(matchProject({ ...template, amenityIds: [] }, { ...baseAnswers, amenityGroups: ['parks-recreation'] }).amenities).toBe('unknown');
   });
 });

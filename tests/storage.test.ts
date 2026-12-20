@@ -103,6 +103,16 @@ describe('stored explorer state', () => {
     expect(parsed.view).toEqual({ kind: 'amenity', selectedProjectId: 'redhill-peaks', amenityId: 'park-tiong-bahru', returnTo: 'project', projectReturnTo: 'questions' });
   });
 
+  it('migrates legacy November 2026 project ids in stored shortlist and panel views', () => {
+    const parsed = parseStoredState(JSON.stringify({
+      answers: { ...legacyAnswers, amenityCategories: [] },
+      shortlistIds: ['nov-2026-bedok-unnamed', 'bayshore-sails', 'nov-2026-toa-payoh-west-caldecott'],
+      view: { kind: 'project', selectedProjectId: 'nov-2026-sembawang-unnamed', amenityId: null, returnTo: 'results' },
+    }));
+    expect(parsed.shortlistIds).toEqual(['bayshore-sails', 'toa-payoh-hillside']);
+    expect(parsed.view).toEqual({ kind: 'project', selectedProjectId: 'sembawang-anchor', amenityId: null, returnTo: 'results', projectReturnTo: null });
+  });
+
   it('rejects a nested amenity view without a valid project return flow', () => {
     const parsed = parseStoredState(JSON.stringify({
       answers: { ...legacyAnswers, amenityCategories: [] },
