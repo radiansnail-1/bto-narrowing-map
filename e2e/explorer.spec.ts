@@ -47,7 +47,7 @@ test('published November project facts stay readable at phone and desktop widths
   for (const width of [390, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     for (const [slug, name, classification, wait] of [
-      ['nov-2026-bedok-unnamed', 'Bayshore Sails', 'Plus', null],
+      ['nov-2026-bedok-unnamed', 'Bayshore Sails', 'Plus', '44 months'],
       ['nov-2026-bayshore-oasis', 'Bayshore Oasis', 'Plus', '38 months'],
       ['nov-2026-geylang-unnamed', 'Merpati Meadow', 'Plus', null],
       ['nov-2026-sembawang-unnamed', 'Sembawang Anchor', 'Standard', '34 months'],
