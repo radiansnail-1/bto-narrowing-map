@@ -11,6 +11,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "map:build": "node scripts/build-map-assets.ts",
+    "map:build:rust": "cargo run --release --manifest-path tools/map-compiler/Cargo.toml --",
+    "map:verify:rust": "cargo run --release --manifest-path tools/map-compiler/Cargo.toml -- --verify-dir public/map",
     "media:build": "node scripts/build-amenity-media.ts"
   },
   "dependencies": {

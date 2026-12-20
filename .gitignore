@@ -9,6 +9,7 @@ test-results/
 
 # Local inputs used to regenerate the checked-in map binaries.
 work/geo-raw/
+tools/map-compiler/target/
 
 # Local configuration and secrets.
 .env*
