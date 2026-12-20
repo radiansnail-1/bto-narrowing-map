@@ -105,12 +105,12 @@ describe('HFE same-URL migration', () => {
 describe('November 2026 launch reconciliation', () => {
   it('uses the published wait while unverified price and location remain unknown after launch', () => {
     const answers: ExplorerAnswers = { workHubIds: [], customWorkplace: [0, 0], maxBudget: 600000, flatType: '4-room', amenityGroups: [], waitingBand: 'soon' };
-    const anchor = projectById.get('nov-2026-sembawang-unnamed')!;
+    const anchor = projectById.get('sembawang-anchor')!;
     expect(anchor.name).toBe('Sembawang Anchor');
     expect(anchor.estimatedWaitingTimeMonths).toBe(34);
     expect(anchor.classification).toBe('Standard');
     expect(matchProject(anchor, answers)).toMatchObject({ waiting: 'pass', budget: 'unknown', commute: 'unknown' });
-    for (const id of ['nov-2026-bayshore-oasis', 'nov-2026-tengah-unnamed']) {
+    for (const id of ['nov-2026-bayshore-oasis', 'plantation-dew']) {
       const project = projectById.get(id)!;
       expect(project.estimatedWaitingTimeMonths).toBe(38);
       expect(matchProject(project, answers).waiting).toBe('miss');
@@ -122,7 +122,7 @@ describe('November 2026 launch reconciliation', () => {
       expect(project.launchStatus).toBe('launched');
       expect(project.launchDate).toBe('2026-11-04');
     }
-    const bayshoreSails = projectById.get('nov-2026-bedok-unnamed')!;
+    const bayshoreSails = projectById.get('bayshore-sails')!;
     expect(bayshoreSails.estimatedWaitingTimeMonths).toBe(44);
     expect(bayshoreSails.name).toBe('Bayshore Sails');
     expect(bayshoreSails.name).not.toBe(projectById.get('nov-2026-bayshore-oasis')!.name);
@@ -131,7 +131,7 @@ describe('November 2026 launch reconciliation', () => {
   });
   it('keeps an independently specified pre-launch unknown fixture neutral', () => {
     const announced = {
-      ...projectById.get('nov-2026-sembawang-unnamed')!,
+      ...projectById.get('sembawang-anchor')!,
       launchStatus: 'announced_upcoming' as const,
       launchDate: '2026-11',
       classification: null,
@@ -145,7 +145,7 @@ describe('November 2026 launch reconciliation', () => {
     expect(announced.launchStatus).toBe('announced_upcoming');
   });
   it('separates exact launch CCA counts, sale units and earlier rental estimates without advancing the full audit', () => {
-    const project = projectById.get('nov-2026-toa-payoh-west-caldecott')!;
+    const project = projectById.get('toa-payoh-hillside')!;
     expect(project.name).toBe('Toa Payoh Hillside');
     expect(project.flatTypes.find(flat => flat.type === 'Community Care Apartment (CCA)')!.units).toBe(256);
     expect(project.approxBtoUnits).toBe(592 + 584 + 256);
@@ -155,7 +155,7 @@ describe('November 2026 launch reconciliation', () => {
     expect(project.coordinateAccuracy).toContain('not the project centroid');
     expect(snapshot.lastAuditDate).toBe('2026-08-28');
     expect(snapshot.scope.projectCount).toBe(snapshot.projects.length);
-    expect(snapshot.projects.find(record => record.id === 'nov-2026-geylang-unnamed')!.checkedDate).toBe('2026-11-05');
+    expect(snapshot.projects.find(record => record.id === 'merpati-meadow')!.checkedDate).toBe('2026-11-05');
     expect(snapshot.projects.find(record => record.id === 'sembawang-voyage')!.checkedDate).toBe('2026-08-27');
   });
 });

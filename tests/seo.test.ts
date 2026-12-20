@@ -6,6 +6,8 @@ import { GUIDES } from '@/data/guides';
 import { REDDIT_GUIDES } from '@/data/reddit-guides';
 import { metadata as chineseMetadata } from '@/app/(localized)/zh/page';
 import { metadata as toolsMetadata } from '@/app/(main)/(content)/tools/page';
+import { LEGACY_PROJECT_SLUG_REDIRECTS } from '@/lib/project-slug-redirects';
+import nextConfig from '@/next.config';
 
 describe('crawlable site surface', () => {
   it('has one stable, URL-safe page slug per project', () => {
@@ -71,6 +73,23 @@ describe('crawlable site surface', () => {
     for (const item of FAQ_ITEMS) {
       expect(item.question.trim()).not.toBe('');
       expect(item.answer.trim()).not.toBe('');
+    }
+  });
+
+  it('redirects legacy November 2026 project slugs permanently to canonical project URLs', async () => {
+    const redirects = await nextConfig.redirects?.();
+    const projectIds = new Set(btoProjects.map((project) => project.id));
+    const sitemapPaths = new Set(sitemap().map((entry) => new URL(entry.url).pathname));
+    for (const [legacySlug, canonicalSlug] of LEGACY_PROJECT_SLUG_REDIRECTS) {
+      expect(projectIds.has(canonicalSlug)).toBe(true);
+      expect(projectIds.has(legacySlug)).toBe(false);
+      expect(sitemapPaths.has(`/bto-projects/${canonicalSlug}`)).toBe(true);
+      expect(sitemapPaths.has(`/bto-projects/${legacySlug}`)).toBe(false);
+      expect(redirects).toContainEqual({
+        source: `/bto-projects/${legacySlug}`,
+        destination: `/bto-projects/${canonicalSlug}`,
+        permanent: true,
+      });
     }
   });
 });

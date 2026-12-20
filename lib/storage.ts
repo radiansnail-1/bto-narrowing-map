@@ -2,6 +2,7 @@ import { workHubs } from '@/data/work-hubs';
 import { amenities } from '@/data/amenities';
 import { btoProjects } from '@/data/bto-projects';
 import { AMENITY_GROUP_ORDER, isAmenityGroup, migrateToAmenityGroups } from '@/lib/amenity-groups';
+import { normalizeProjectId } from '@/lib/project-slug-redirects';
 import type { FlowKind, PanelView } from '@/lib/panel-view';
 import { FLAT_TYPES, MAX_AMENITY_PREFERENCES, WAITING_BANDS, type AmenityGroup, type BtoProject, type ExplorerAnswers } from '@/lib/types';
 
@@ -97,8 +98,14 @@ export function parseShortlistIds(value: unknown): string[] | null {
   if (!Array.isArray(value)) return null;
   if (value.length > 4) return null;
   const validIds = new Set(btoProjects.map((project) => project.id));
-  if (value.some((id) => typeof id !== 'string' || !validIds.has(id))) return null;
-  return [...new Set(value)];
+  const normalized: string[] = [];
+  for (const id of value) {
+    if (typeof id !== 'string') return null;
+    const canonical = normalizeProjectId(id);
+    if (!validIds.has(canonical)) return null;
+    normalized.push(canonical);
+  }
+  return [...new Set(normalized)];
 }
 
 export function parsePanelView(value: unknown): StoredPanelView | null {
@@ -108,7 +115,8 @@ export function parsePanelView(value: unknown): StoredPanelView | null {
   const flowKinds = new Set<FlowKind>(['questions', 'results']);
   const projectIds = new Set(btoProjects.map((project) => project.id));
   const amenityIds = new Set(amenities.map((amenity) => amenity.id));
-  const selectedProjectId = record.selectedProjectId === null ? null : typeof record.selectedProjectId === 'string' && projectIds.has(record.selectedProjectId) ? record.selectedProjectId : null;
+  const normalizedSelectedProjectId = typeof record.selectedProjectId === 'string' ? normalizeProjectId(record.selectedProjectId) : null;
+  const selectedProjectId = record.selectedProjectId === null ? null : normalizedSelectedProjectId !== null && projectIds.has(normalizedSelectedProjectId) ? normalizedSelectedProjectId : null;
   const amenityId = record.amenityId === null ? null : typeof record.amenityId === 'string' && amenityIds.has(record.amenityId) ? record.amenityId : null;
   const returnTo = record.returnTo === null ? null : record.returnTo === 'project' ? 'project' : flowKinds.has(record.returnTo as FlowKind) ? record.returnTo as FlowKind : null;
   const projectReturnTo = record.projectReturnTo === null || record.projectReturnTo === undefined ? null : flowKinds.has(record.projectReturnTo as FlowKind) ? record.projectReturnTo as FlowKind : null;

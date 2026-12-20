@@ -40,20 +40,26 @@ for (const width of [390, 1440]) {
 }
 
 import { btoProjects } from '../data/bto-projects';
+import { LEGACY_PROJECT_SLUG_REDIRECTS } from '../lib/project-slug-redirects';
 const projectCount = btoProjects.length;
 const announcedCount = btoProjects.filter(project => project.launchStatus === 'announced_upcoming').length;
 
-test('published November project facts stay readable at phone and desktop widths', async ({ page }) => {
+test('published November project facts stay readable at phone and desktop widths', async ({ page, request }) => {
+  for (const [legacySlug, canonicalSlug] of LEGACY_PROJECT_SLUG_REDIRECTS) {
+    const response = await request.get('/bto-projects/' + legacySlug, { maxRedirects: 0 });
+    expect(response.status()).toBe(308);
+    expect(response.headers().location).toBe('/bto-projects/' + canonicalSlug);
+  }
   for (const width of [390, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     for (const [slug, name, classification, wait] of [
-      ['nov-2026-bedok-unnamed', 'Bayshore Sails', 'Plus', '44 months'],
+      ['bayshore-sails', 'Bayshore Sails', 'Plus', '44 months'],
       ['nov-2026-bayshore-oasis', 'Bayshore Oasis', 'Plus', '38 months'],
-      ['nov-2026-geylang-unnamed', 'Merpati Meadow', 'Plus', null],
-      ['nov-2026-sembawang-unnamed', 'Sembawang Anchor', 'Standard', '34 months'],
-      ['nov-2026-tengah-unnamed', 'Plantation Dew', 'Standard', '38 months'],
-      ['nov-2026-yishun-unnamed', 'Chencharu Acres', 'Standard', null],
-      ['nov-2026-toa-payoh-west-caldecott', 'Toa Payoh Hillside', 'Prime', '45 months'],
+      ['merpati-meadow', 'Merpati Meadow', 'Plus', null],
+      ['sembawang-anchor', 'Sembawang Anchor', 'Standard', '34 months'],
+      ['plantation-dew', 'Plantation Dew', 'Standard', '38 months'],
+      ['chencharu-acres', 'Chencharu Acres', 'Standard', null],
+      ['toa-payoh-hillside', 'Toa Payoh Hillside', 'Prime', '45 months'],
     ]) {
       await page.goto('/bto-projects/' + slug);
       await expect(page.getByRole('heading', { name: name!, exact: true })).toBeVisible();
@@ -62,7 +68,7 @@ test('published November project facts stay readable at phone and desktop widths
       await expect(page.locator('.fact-grid div').filter({ has: page.getByText('Estimated waiting time', { exact: true }) }).locator('dd')).toHaveText(wait ?? 'Not verified in this dated record');
       const location = page.locator('.fact-grid div').filter({ has: page.getByText('Map location', { exact: true }) }).locator('dd');
       await expect(page.locator('table tbody tr')).not.toHaveCount(0);
-      if (slug === 'nov-2026-toa-payoh-west-caldecott') {
+      if (slug === 'toa-payoh-hillside') {
         await expect(location).toContainText('Caldecott MRT anchor');
         await expect(page.getByRole('row', { name: /2-room Flexi/ })).toContainText('$243,000–$400,000');
         await expect(page.getByRole('row', { name: /4-room/ })).toContainText('$558,000–$832,000');
@@ -77,7 +83,7 @@ test('published November project facts stay readable at phone and desktop widths
       await expect(page.locator('a[href="https://www.mynicehome.gov.sg/get-started/hdb-bto-sales-launch/"]')).toBeVisible();
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
     }
-    await page.goto('/bto-projects/nov-2026-toa-payoh-west-caldecott');
+    await page.goto('/bto-projects/toa-payoh-hillside');
     await expect(page.getByRole('row', { name: /Community Care Apartment/ })).toContainText('256');
     await expect(page.getByRole('row', { name: /Community Care Apartment/ })).not.toContainText('260');
     await expect(page.getByRole('row', { name: /Community Care Apartment/ })).not.toContainText('240');
