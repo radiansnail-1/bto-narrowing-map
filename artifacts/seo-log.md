@@ -462,3 +462,8 @@ Final Pacific GSC cutoff 15 December: 9 to 15 December recorded 0 clicks and 109
 
 
 17 December PR 45 validation follow-up. The native unit check exposed two fixtures that treated Bayshore Sails as an unknown wait. The November reconciliation assertion now checks the official 44 months and keeps price and commute unknown. The independent matching fixture still needs an explicitly unknown wait case. Preserve that assertion before attempting a release.
+
+
+## 20 December 2026 — Existing HFE checklist update
+
+PR #47: https://github.com/radiansnail-1/bto-narrowing-map/pull/47. The site's HFE checklist used present tense for the 15 December preparation date. The correction applies to the five existing versions. See [HDB's 4 November launch notice, paragraph 19](https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise) and [HDB's flat application guidance](https://ask.gov.sg/hdb/questions/clwe21ucf003hu9lx3jb9jiiq). Keep the original publication dates and URLs. After live verification, review finalized Pacific search discovery in 7 and 28 days, excluding release day.

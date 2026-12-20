@@ -308,3 +308,8 @@ Verify the project page and directory at 390 and 1440 pixels, the unchanged offi
 
 
 17 December PR 45 validation follow-up. The native unit check exposed two fixtures that treated Bayshore Sails as an unknown wait. The November reconciliation assertion now checks the official 44 months and keeps price and commute unknown. The independent matching fixture still needs an explicitly unknown wait case. Preserve that assertion before attempting a release.
+
+
+## 20 December 2026 — February HFE preparation date
+
+PR #47 updates the existing five-language HFE checklist. HDB recommended 15 December 2026 for submitting documents before the February 2027 exercise. The guide now points readers to their application status and the valid-letter requirement at flat application. Before release, validate the exact commit and check the five live article routes after deployment.

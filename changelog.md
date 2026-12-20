@@ -245,3 +245,8 @@ https://github.com/radiansnail-1/bto-narrowing-map/pull/45 updates https://where
 - Added source links and the published waiting-time estimate to the existing Bayshore Sails record and directory card.
 - Added focused waiting-band checks with the other November project checks and historical application dates preserved.
 - This existing-page update creates no new topic or locale.
+
+
+## 20 December 2026 — HFE checklist wording
+
+PR #47 clarifies the passed 15 December 2026 preparation date for the February 2027 exercise in the five current HFE checklist versions. The guidance still points readers to My Flat Dashboard and explains the valid-letter requirement.
