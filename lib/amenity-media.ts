@@ -1,14 +1,5 @@
-import manifest from '@/data/amenity-media.json';
-
-/**
- * Curated visual context for amenities. This manifest is deliberately separate from the official
- * government data snapshot: it is joined by amenity ID at render time and never feeds matching.
- * Every record must point at a local, optimised asset with complete provenance so the credit can
- * be shown as first-class UI content.
- */
 export interface AmenityMediaRecord {
   amenityId: string;
-  /** Public path of the optimised local asset, e.g. `/amenities/mrt-redhill.webp`. */
   file: string;
   width: number;
   height: number;
@@ -18,22 +9,19 @@ export interface AmenityMediaRecord {
   sourceUrl: string;
   licence: string;
   licenceUrl: string;
-  /** ISO date the source page was checked. */
   retrieved: string;
-  /** Exact subject relationship: the venue itself, or labelled area context for a place that does not exist yet. */
   depicts: 'venue' | 'area-context';
   note?: string;
 }
 
-/** An amenity for which no defensibly reusable photo was found; the UI shows the reason instead of a substitute. */
-interface AmenityMediaBlocker {
+export interface AmenityMediaBlocker {
   amenityId: string;
   reason: string;
   searched: string[];
   checked: string;
 }
 
-interface AmenityMediaManifest {
+export interface AmenityMediaManifest {
   version: 1;
   generatedAt: string;
   policy: string;
@@ -41,7 +29,38 @@ interface AmenityMediaManifest {
   blockers?: AmenityMediaBlocker[];
 }
 
-const amenityMedia = manifest as AmenityMediaManifest;
+export interface AmenityMediaIndex {
+  mediaById: Map<string, AmenityMediaRecord>;
+  blockerById: Map<string, AmenityMediaBlocker>;
+}
 
-export const amenityMediaById = new Map(amenityMedia.records.map((record) => [record.amenityId, record]));
-export const amenityMediaBlockerById = new Map((amenityMedia.blockers ?? []).map((blocker) => [blocker.amenityId, blocker]));
+let cachedIndex: AmenityMediaIndex | null = null;
+let pendingIndex: Promise<AmenityMediaIndex> | null = null;
+
+export function buildAmenityMediaIndex(manifest: AmenityMediaManifest): AmenityMediaIndex {
+  return {
+    mediaById: new Map(manifest.records.map((record) => [record.amenityId, record])),
+    blockerById: new Map((manifest.blockers ?? []).map((blocker) => [blocker.amenityId, blocker])),
+  };
+}
+
+export function getCachedAmenityMedia(): AmenityMediaIndex | null {
+  return cachedIndex;
+}
+
+export function loadAmenityMedia(): Promise<AmenityMediaIndex> {
+  if (cachedIndex) return Promise.resolve(cachedIndex);
+  if (!pendingIndex) {
+    pendingIndex = import('../data/amenity-media.json')
+      .then((mod) => {
+        const manifest = (mod.default ?? mod) as AmenityMediaManifest;
+        cachedIndex = buildAmenityMediaIndex(manifest);
+        return cachedIndex;
+      })
+      .catch((error) => {
+        pendingIndex = null;
+        throw error;
+      });
+  }
+  return pendingIndex;
+}

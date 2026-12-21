@@ -15,7 +15,19 @@ import {
   panDisplacement, wheelZoomFactor, zoomAboutCursor, zoomBounds,
 } from '@/lib/camera';
 import { geoToScenePosition, ONE_KM_SCENE_RADIUS } from '@/lib/geo';
-import { HEIGHT_SCALE, LINE_CLASS, buildBuildingGeometry, buildCoastWallGeometry, buildRibbonGeometry, linesOfClass, loadMapAssets, type MapAssets } from '@/lib/map-assets';
+import {
+  HEIGHT_SCALE,
+  LINE_CLASS,
+  buildBuildingGeometry,
+  buildCoastWallGeometry,
+  buildRibbonGeometry,
+  buildingGeometryFromBuffers,
+  linesOfClass,
+  loadMapAssets,
+  type BuildingWorkerRequest,
+  type BuildingWorkerResponse,
+  type MapAssets,
+} from '@/lib/map-assets';
 import type { PlaceHighlight } from '@/lib/map-format';
 import { projectOpacity } from '@/lib/matching';
 import type { Amenity, AmenityGroup, BtoProject, ProjectMatch } from '@/lib/types';
@@ -194,19 +206,72 @@ function Buildings({ assets, focus, onReady }: { assets: MapAssets; focus: Focus
   }, [focus]);
   useEffect(() => {
     let cancelled = false;
+    let finished = false;
     const built: THREE.BufferGeometry[] = [];
     const tiles = [...assets.manifest.tiles].sort((a, b) => b.count - a.count);
-    let index = 0;
-    const step = () => {
-      if (cancelled) return;
-      const end = Math.min(tiles.length, index + 8);
-      for (; index < end; index += 1) built.push(buildBuildingGeometry(assets.buildingsBuffer, tiles[index]));
-      setGeometries([...built]);
-      if (index < tiles.length) window.setTimeout(step, 0);
-      else onReady();
+    let worker: Worker | null = null;
+    let receivedCount = 0;
+    let fallbackTimer: number | null = null;
+
+    const finish = () => {
+      if (cancelled || finished) return;
+      finished = true;
+      worker?.terminate();
+      worker = null;
+      onReady();
     };
-    step();
-    return () => { cancelled = true; built.forEach((g) => g.dispose()); };
+
+    const runMainThreadFallback = (startIndex: number) => {
+      let index = startIndex;
+      const step = () => {
+        if (cancelled || finished) return;
+        const end = Math.min(tiles.length, index + 8);
+        for (; index < end; index += 1) built.push(buildBuildingGeometry(assets.buildingsBuffer, tiles[index]));
+        setGeometries([...built]);
+        if (index < tiles.length) fallbackTimer = window.setTimeout(step, 0);
+        else finish();
+      };
+      step();
+    };
+
+    if (typeof Worker === 'undefined') {
+      runMainThreadFallback(0);
+    } else {
+      try {
+        worker = new Worker(new URL('../lib/building-worker.ts', import.meta.url), { type: 'module' });
+        worker.onmessage = (event: MessageEvent<BuildingWorkerResponse>) => {
+          if (cancelled || finished) return;
+          for (const tileBuffers of event.data.tiles) {
+            built.push(buildingGeometryFromBuffers(tileBuffers));
+            receivedCount += 1;
+          }
+          setGeometries([...built]);
+          if (event.data.done || receivedCount >= tiles.length) finish();
+        };
+        const handleWorkerFailure = () => {
+          if (cancelled || finished) return;
+          worker?.terminate();
+          worker = null;
+          runMainThreadFallback(receivedCount);
+        };
+        worker.onerror = handleWorkerFailure;
+        worker.onmessageerror = handleWorkerFailure;
+        const bufferCopy = assets.buildingsBuffer.slice(0);
+        const request: BuildingWorkerRequest = { buffer: bufferCopy, tiles, batchSize: 8 };
+        worker.postMessage(request, [bufferCopy]);
+      } catch {
+        worker?.terminate();
+        worker = null;
+        runMainThreadFallback(receivedCount);
+      }
+    }
+
+    return () => {
+      cancelled = true;
+      if (fallbackTimer !== null) window.clearTimeout(fallbackTimer);
+      worker?.terminate();
+      built.forEach((g) => g.dispose());
+    };
   }, [assets, onReady]);
   useEffect(() => () => material.dispose(), [material]);
   return <group>{geometries.map((geometry, i) => <mesh key={i} geometry={geometry} material={material} castShadow receiveShadow raycast={skip} />)}</group>;
