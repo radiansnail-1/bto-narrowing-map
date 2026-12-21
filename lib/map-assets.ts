@@ -1,26 +1,42 @@
-import * as THREE from 'three';
+import { BufferAttribute, BufferGeometry } from 'three';
+import { Earcut } from 'three/src/extras/Earcut.js';
 import { LINE_CLASS, MAP_QUANT, type LineClass, type MapManifest, type MapTile, type PlaceHighlightData, type RailData } from '@/lib/map-format';
 import { prefetchMapAssets } from '@/lib/map-prefetch';
 
-/** Scene units per metre of building height: a deliberate ~2.6× vertical exaggeration so massing reads at overview without turning slabs into needles. */
 export const HEIGHT_SCALE = 0.002;
 
 export interface ParsedLine { cls: LineClass; ref: number; points: Float32Array }
+
+export interface BuildingTileBuffers {
+  positions: Float32Array;
+  colors: Uint8Array;
+  indices: Uint32Array;
+}
+
+export interface BuildingWorkerRequest {
+  buffer: ArrayBuffer;
+  tiles: MapTile[];
+  batchSize?: number;
+}
+
+export interface BuildingWorkerResponse {
+  tiles: BuildingTileBuffers[];
+  done: boolean;
+}
 
 export interface MapAssets {
   manifest: MapManifest;
   rail: RailData;
   places: PlaceHighlightData;
-  land: THREE.BufferGeometry;
-  green: THREE.BufferGeometry;
+  land: BufferGeometry;
+  green: BufferGeometry;
   lines: ParsedLine[];
   buildingsBuffer: ArrayBuffer;
 }
 
 function unquant(value: number): number { return value / MAP_QUANT; }
 
-/** Flat polygon mesh: [vertexCount u32][indexCount u32][x,z int16 × V][index u32 × I][areaIndex u8 × V]? */
-export function parsePolygonMesh(buffer: ArrayBuffer, tint?: (areaIndex: number, vertex: number) => [number, number, number]): THREE.BufferGeometry {
+export function parsePolygonMesh(buffer: ArrayBuffer, tint?: (areaIndex: number, vertex: number) => [number, number, number]): BufferGeometry {
   const header = new Uint32Array(buffer, 0, 2);
   const vertexCount = header[0]; const indexCount = header[1];
   const raw = new Int16Array(buffer, 8, vertexCount * 2);
@@ -29,23 +45,22 @@ export function parsePolygonMesh(buffer: ArrayBuffer, tint?: (areaIndex: number,
   for (let i = 0; i < vertexCount; i += 1) { positions[i * 3] = unquant(raw[i * 2]); positions[i * 3 + 1] = 0; positions[i * 3 + 2] = unquant(raw[i * 2 + 1]); }
   const normals = new Float32Array(vertexCount * 3);
   for (let i = 0; i < vertexCount; i += 1) normals[i * 3 + 1] = 1;
-  // Wind every triangle clockwise in (x, z) so the cap faces +y and survives front-face culling.
   const index = new Uint32Array(indices);
   for (let t = 0; t < index.length; t += 3) {
     const a = index[t] * 2; const b = index[t + 1] * 2; const c = index[t + 2] * 2;
     const cross = (raw[b] - raw[a]) * (raw[c + 1] - raw[a + 1]) - (raw[c] - raw[a]) * (raw[b + 1] - raw[a + 1]);
     if (cross > 0) { index[t + 1] = c / 2; index[t + 2] = b / 2; }
   }
-  const geometry = new THREE.BufferGeometry();
-  geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-  geometry.setAttribute('normal', new THREE.BufferAttribute(normals, 3));
-  geometry.setIndex(new THREE.BufferAttribute(index, 1));
+  const geometry = new BufferGeometry();
+  geometry.setAttribute('position', new BufferAttribute(positions, 3));
+  geometry.setAttribute('normal', new BufferAttribute(normals, 3));
+  geometry.setIndex(new BufferAttribute(index, 1));
   const areaOffset = 8 + vertexCount * 4 + indexCount * 4;
   if (tint && buffer.byteLength >= areaOffset + vertexCount) {
     const areas = new Uint8Array(buffer, areaOffset, vertexCount);
     const colors = new Uint8Array(vertexCount * 3);
     for (let i = 0; i < vertexCount; i += 1) { const [r, g, b] = tint(areas[i], i); colors[i * 3] = r; colors[i * 3 + 1] = g; colors[i * 3 + 2] = b; }
-    geometry.setAttribute('color', new THREE.BufferAttribute(colors, 3, true));
+    geometry.setAttribute('color', new BufferAttribute(colors, 3, true));
   }
   geometry.computeBoundingSphere();
   return geometry;
@@ -78,31 +93,35 @@ const BASE_TINT: Array<[number, number, number]> = [
   [0.50, 0.56, 0.60], // transport
 ];
 
-/**
- * Extrudes one tile of footprints into a single flat-shaded mesh.
- * Vertex layout per building: n bottom-ring vertices then n top-ring vertices; caps are earcut triangles on the top ring.
- */
-export function buildBuildingGeometry(buffer: ArrayBuffer, tile: MapTile): THREE.BufferGeometry {
+export function extrudeBuildingTile(buffer: ArrayBuffer, tile: MapTile): BuildingTileBuffers {
   const view = new DataView(buffer, tile.byteOffset, tile.byteLength);
   let cursor = 0;
-  let vertexTotal = 0; let indexTotal = 0;
+  let vertexTotal = 0;
+  let indexTotal = 0;
   const headers: Array<{ offset: number; n: number; kind: number; height: number }> = [];
   for (let b = 0; b < tile.count; b += 1) {
-    const n = view.getUint8(cursor); const kind = view.getUint8(cursor + 1); const height = view.getUint16(cursor + 2, true) / 10;
+    const n = view.getUint8(cursor);
+    const kind = view.getUint8(cursor + 1);
+    const height = view.getUint16(cursor + 2, true) / 10;
     headers.push({ offset: cursor + 4, n, kind, height });
     cursor += 4 + n * 4;
-    vertexTotal += n * 2; indexTotal += n * 6 + (n - 2) * 3;
+    vertexTotal += n * 2;
+    indexTotal += n * 6 + (n - 2) * 3;
   }
   const positions = new Float32Array(vertexTotal * 3);
   const colors = new Uint8Array(vertexTotal * 3);
   const indices = new Uint32Array(indexTotal);
-  let v = 0; let idx = 0;
-  const ring: THREE.Vector2[] = [];
+  let v = 0;
+  let idx = 0;
+  const ringCoords: number[] = [];
   for (let b = 0; b < headers.length; b += 1) {
     const { offset, n, kind, height } = headers[b];
     const h = height * HEIGHT_SCALE;
-    ring.length = 0;
-    for (let i = 0; i < n; i += 1) ring.push(new THREE.Vector2(unquant(view.getInt16(offset + i * 4, true)), unquant(view.getInt16(offset + i * 4 + 2, true))));
+    ringCoords.length = n * 2;
+    for (let i = 0; i < n; i += 1) {
+      ringCoords[i * 2] = unquant(view.getInt16(offset + i * 4, true));
+      ringCoords[i * 2 + 1] = unquant(view.getInt16(offset + i * 4 + 2, true));
+    }
     const tint = BASE_TINT[kind] ?? BASE_TINT[0];
     const seed = ((b * 7919 + tile.count * 31) % 97) / 97;
     const lift = 0.7 + 0.5 * Math.min(1, height / 160) + (seed - 0.5) * 0.14;
@@ -111,44 +130,73 @@ export function buildBuildingGeometry(buffer: ArrayBuffer, tile: MapTile): THREE
       const y = level === 0 ? 0 : h;
       const shade = level === 0 ? 0.42 : 1.0;
       for (let i = 0; i < n; i += 1) {
-        const p = ring[i];
-        positions[v * 3] = p.x; positions[v * 3 + 1] = y; positions[v * 3 + 2] = p.y;
+        positions[v * 3] = ringCoords[i * 2];
+        positions[v * 3 + 1] = y;
+        positions[v * 3 + 2] = ringCoords[i * 2 + 1];
         colors[v * 3] = Math.min(255, Math.round(tint[0] * lift * shade * 255));
         colors[v * 3 + 1] = Math.min(255, Math.round(tint[1] * lift * shade * 255));
         colors[v * 3 + 2] = Math.min(255, Math.round(tint[2] * lift * shade * 255));
         v += 1;
       }
     }
-    // Rings are counter-clockwise in (x, z); (A, C, B) / (A, D, C) gives outward-facing side quads.
     for (let i = 0; i < n; i += 1) {
-      const a = base + i; const bIdx = base + ((i + 1) % n); const c = base + n + ((i + 1) % n); const d = base + n + i;
-      indices[idx++] = a; indices[idx++] = c; indices[idx++] = bIdx;
-      indices[idx++] = a; indices[idx++] = d; indices[idx++] = c;
+      const a = base + i;
+      const bIdx = base + ((i + 1) % n);
+      const c = base + n + ((i + 1) % n);
+      const d = base + n + i;
+      indices[idx++] = a;
+      indices[idx++] = c;
+      indices[idx++] = bIdx;
+      indices[idx++] = a;
+      indices[idx++] = d;
+      indices[idx++] = c;
     }
-    const triangles = THREE.ShapeUtils.triangulateShape(ring, []).slice(0, n - 2);
-    for (const tri of triangles) {
-      const p0 = ring[tri[0]]; const p1 = ring[tri[1]]; const p2 = ring[tri[2]];
-      const area = (p1.x - p0.x) * (p2.y - p0.y) - (p2.x - p0.x) * (p1.y - p0.y);
-      // Top caps must face +y, which in (x, z) means clockwise winding.
-      if (area > 0) { indices[idx++] = base + n + tri[0]; indices[idx++] = base + n + tri[2]; indices[idx++] = base + n + tri[1]; }
-      else { indices[idx++] = base + n + tri[0]; indices[idx++] = base + n + tri[1]; indices[idx++] = base + n + tri[2]; }
+    if (n > 2 && ringCoords[(n - 1) * 2] === ringCoords[0] && ringCoords[(n - 1) * 2 + 1] === ringCoords[1]) {
+      ringCoords.length = (n - 1) * 2;
     }
-    if (triangles.length < n - 2) idx += (n - 2 - triangles.length) * 3; // degenerate footprint: leave zeroed indices
+    const rawTriangles = Earcut.triangulate(ringCoords, []);
+    const triCount = Math.min(Math.floor(rawTriangles.length / 3), n - 2);
+    for (let t = 0; t < triCount; t += 1) {
+      const i0 = rawTriangles[t * 3];
+      const i1 = rawTriangles[t * 3 + 1];
+      const i2 = rawTriangles[t * 3 + 2];
+      const p0x = ringCoords[i0 * 2];
+      const p0y = ringCoords[i0 * 2 + 1];
+      const p1x = ringCoords[i1 * 2];
+      const p1y = ringCoords[i1 * 2 + 1];
+      const p2x = ringCoords[i2 * 2];
+      const p2y = ringCoords[i2 * 2 + 1];
+      const area = (p1x - p0x) * (p2y - p0y) - (p2x - p0x) * (p1y - p0y);
+      if (area > 0) {
+        indices[idx++] = base + n + i0;
+        indices[idx++] = base + n + i2;
+        indices[idx++] = base + n + i1;
+      } else {
+        indices[idx++] = base + n + i0;
+        indices[idx++] = base + n + i1;
+        indices[idx++] = base + n + i2;
+      }
+    }
+    if (triCount < n - 2) idx += (n - 2 - triCount) * 3;
   }
-  const geometry = new THREE.BufferGeometry();
-  geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-  geometry.setAttribute('color', new THREE.BufferAttribute(colors, 3, true));
-  geometry.setIndex(new THREE.BufferAttribute(indices, 1));
+  return { positions, colors, indices };
+}
+
+export function buildingGeometryFromBuffers(buffers: BuildingTileBuffers): BufferGeometry {
+  const geometry = new BufferGeometry();
+  geometry.setAttribute('position', new BufferAttribute(buffers.positions, 3));
+  geometry.setAttribute('color', new BufferAttribute(buffers.colors, 3, true));
+  geometry.setIndex(new BufferAttribute(buffers.indices, 1));
   geometry.computeBoundingSphere();
   geometry.computeBoundingBox();
   return geometry;
 }
 
-/**
- * Turns polylines into a ribbon strip. Positions hold the centreline; `aOffset` holds the per-vertex
- * half-width offset so the shader can scale ribbon width with camera zoom.
- */
-export function buildRibbonGeometry(lines: ParsedLine[], halfWidth: number, y: number): THREE.BufferGeometry {
+export function buildBuildingGeometry(buffer: ArrayBuffer, tile: MapTile): BufferGeometry {
+  return buildingGeometryFromBuffers(extrudeBuildingTile(buffer, tile));
+}
+
+export function buildRibbonGeometry(lines: ParsedLine[], halfWidth: number, y: number): BufferGeometry {
   let vertexCount = 0; let indexCount = 0;
   for (const line of lines) { const n = line.points.length / 2; if (n >= 2) { vertexCount += n * 2; indexCount += (n - 1) * 6; } }
   const positions = new Float32Array(vertexCount * 3);
@@ -167,7 +215,6 @@ export function buildRibbonGeometry(lines: ParsedLine[], halfWidth: number, y: n
       let tx = nx - px; let tz = nz - pz;
       const len = Math.hypot(tx, tz) || 1;
       tx /= len; tz /= len;
-      // Mitre: average the two segment normals and scale to keep the strip width constant at gentle bends.
       let ox = -tz; let oz = tx;
       if (i > 0 && i < n - 1) {
         const sx = x - px; const sz = z - pz; const sl = Math.hypot(sx, sz) || 1;
@@ -188,18 +235,17 @@ export function buildRibbonGeometry(lines: ParsedLine[], halfWidth: number, y: n
       indices[idx++] = b; indices[idx++] = d; indices[idx++] = c;
     }
   }
-  const geometry = new THREE.BufferGeometry();
-  geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-  geometry.setAttribute('aOffset', new THREE.BufferAttribute(offsets, 2));
-  geometry.setAttribute('aSide', new THREE.BufferAttribute(sides, 1));
-  geometry.setIndex(new THREE.BufferAttribute(indices, 1));
+  const geometry = new BufferGeometry();
+  geometry.setAttribute('position', new BufferAttribute(positions, 3));
+  geometry.setAttribute('aOffset', new BufferAttribute(offsets, 2));
+  geometry.setAttribute('aSide', new BufferAttribute(sides, 1));
+  geometry.setIndex(new BufferAttribute(indices, 1));
   geometry.computeBoundingSphere();
   if (geometry.boundingSphere) geometry.boundingSphere.radius += halfWidth * 2;
   return geometry;
 }
 
-/** Vertical wall hung below the coastline so the island reads as a raised model plinth. */
-export function buildCoastWallGeometry(lines: ParsedLine[], depth: number): THREE.BufferGeometry {
+export function buildCoastWallGeometry(lines: ParsedLine[], depth: number): BufferGeometry {
   let segments = 0;
   for (const line of lines) segments += Math.max(0, line.points.length / 2 - 1);
   const positions = new Float32Array(segments * 4 * 3);
@@ -214,9 +260,9 @@ export function buildCoastWallGeometry(lines: ParsedLine[], depth: number): THRE
       indices.set([base, base + 1, base + 2, base, base + 2, base + 3], idx); idx += 6;
     }
   }
-  const geometry = new THREE.BufferGeometry();
-  geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-  geometry.setIndex(new THREE.BufferAttribute(indices, 1));
+  const geometry = new BufferGeometry();
+  geometry.setAttribute('position', new BufferAttribute(positions, 3));
+  geometry.setIndex(new BufferAttribute(indices, 1));
   geometry.computeVertexNormals();
   geometry.computeBoundingSphere();
   return geometry;
