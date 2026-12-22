@@ -93,6 +93,27 @@ test('published November project facts stay readable at phone and desktop widths
 
 import { test, expect, type Page } from '@playwright/test';
 
+test('opens the November project records from the map with a keyboard', async ({ page }) => {
+  for (const width of [390, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/?lite=1');
+    const intro = page.getByRole('complementary', { name: 'About Where To BTO' });
+    const records = intro.getByRole('link', { name: 'See the November 2026 BTO project records' });
+    await expect(records).toBeVisible();
+    await expect(intro).toContainText('Applications closed on 11 November.');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+    const methodology = intro.getByRole('link', { name: 'Check the sources and limitations' });
+    await methodology.focus();
+    await page.keyboard.press('Shift+Tab');
+    await expect(records).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(page).toHaveURL(/\/bto-projects#november-launch-records$/);
+    const heading = page.getByRole('heading', { name: 'November 2026 launch records' });
+    await expect(heading).toHaveAttribute('id', 'november-launch-records');
+    await expect(heading).toBeInViewport();
+  }
+});
+
 async function openReadyMap(page: Page) {
   await page.goto('/?lite=1');
   const map = page.getByTestId('map-boundary-state');
