@@ -265,3 +265,8 @@ A historical launch annex can confirm a single missing project field. Record its
 ## 20 December 2026 — Separate HFE preparation from application
 
 PR #47 revises an expired preparation recommendation across the existing HFE languages. Read paragraph 19 of the November launch notice alongside HDB's current flat application instructions. A guide can pass crawl checks while its dated wording needs correction.
+
+
+## 22 December 2026 — November project records from the map
+
+The map already names the comparison criteria and links to its sources. The missing step was a contextual route to the dated project records. The project directory remains the place to verify names, launch phase and available project facts. Search impressions alone do not show whether visitors find the link.

@@ -256,3 +256,8 @@ PR #47 clarifies the passed 15 December 2026 preparation date for the February 2
 Prepared English, Simplified Chinese, Malay and Tamil for the 14 multilingual guides and Tampines Bliss. The existing English and Chinese copy, source dates and URLs are unchanged. Malay and Tamil have their own guide directories. Retired Spanish, French and German links redirect to the corresponding English page. The map and calculators remain in English.
 
 The local production build passed checks on all 104 sitemap pages, 45 redirects and 60 localized guide and project pages at three widths. Hosted release and live checks remain pending. After release, check the new language pages for crawl access and review their search queries after 7 and 28 complete Pacific days. Keep historic traffic to retired routes separate.
+
+
+## 22 December 2026 — November project records from the map
+
+PR #53 adds one English link from the map introduction to the November 2026 launch records and states that applications closed on 11 November. A browser regression covers keyboard access and the exact destination at phone and desktop widths.
