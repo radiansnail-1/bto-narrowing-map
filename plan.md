@@ -311,3 +311,8 @@ Verify the project page and directory at 390 and 1440 pixels, the unchanged offi
 ## 20 December 2026 — February HFE preparation date
 
 PR #47 updates the existing five-language HFE checklist. HDB recommended 15 December 2026 for submitting documents before the February 2027 exercise. The guide now points readers to their application status and the valid-letter requirement at flat application. Before release, validate the exact commit and check the five live article routes after deployment.
+
+
+## 22 December 2026 — November project records from the map
+
+Update the English map introduction in PR #53 so readers can open the November 2026 launch records directly. Confirm the closed application date against HDB Annex B and verify keyboard navigation to the directory heading at 390 and 1440 pixels. Keep exact February project facts pending the official sales details.

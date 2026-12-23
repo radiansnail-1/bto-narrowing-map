@@ -209,6 +209,7 @@ export function BtoExplorer() {
       <div className="right-panel-wrap" data-testid="right-panel" data-panel-view={view.kind}>
         <aside className="explorer-intro panel-card" aria-label="About Where To BTO">
           <p><strong>Where To BTO</strong> is an independent tool for comparing Singapore BTO projects by location, published starting prices, nearby amenities and waiting time.</p>
+          <p><Link href="/bto-projects#november-launch-records">See the November 2026 BTO project records</Link>. Applications closed on 11 November.</p>
           <Link href="/methodology">Check the sources and limitations</Link>
         </aside>
         {renderPanel()}

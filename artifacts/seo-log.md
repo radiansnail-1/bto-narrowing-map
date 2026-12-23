@@ -467,3 +467,8 @@ Final Pacific GSC cutoff 15 December: 9 to 15 December recorded 0 clicks and 109
 ## 20 December 2026 — Existing HFE checklist update
 
 PR #47: https://github.com/radiansnail-1/bto-narrowing-map/pull/47. The site's HFE checklist used present tense for the 15 December preparation date. The correction applies to the five existing versions. See [HDB's 4 November launch notice, paragraph 19](https://www.hdb.gov.sg/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise) and [HDB's flat application guidance](https://ask.gov.sg/hdb/questions/clwe21ucf003hu9lx3jb9jiiq). Keep the original publication dates and URLs. After live verification, review finalized Pacific search discovery in 7 and 28 days, excluding release day.
+
+
+## 22 December 2026 — November project records from the map
+
+PR #53 updates https://wheretobto.com/ with a direct route to https://wheretobto.com/bto-projects#november-launch-records. HDB Annex B confirms the application window ended on 11 November 2026. Final Search Console Web data for 23 November to 20 December Pacific show 1 click and 67 impressions for the homepage, compared with 8 clicks and 142 impressions in the preceding 28 days. The project directory had 0 clicks and 109 impressions, compared with 0 clicks and 97 impressions. After verified release, review the first 7 and 28 complete Pacific days, excluding launch day, against the saved baseline. Use the directory as an unchanged comparison where useful.
