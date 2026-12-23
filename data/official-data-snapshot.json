@@ -342,6 +342,7 @@
         "status": "launched"
       },
       "classification": "Standard",
+      "approxBtoUnits": 284,
       "estimatedWaitingTimeMonths": 23,
       "estimatedCompletionDate": null,
       "flatTypes": [

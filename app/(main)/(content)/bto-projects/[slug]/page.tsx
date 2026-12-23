@@ -104,6 +104,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               <div><dt>Nearest curated MRT anchor</dt><dd>{project.mrtAnchor ?? NOT_PUBLISHED}</dd></div>
               <div><dt>Map location</dt><dd>{project.position ? `Approximate · ${project.coordinateAccuracy ?? 'source-linked coordinate'}` : NOT_PUBLISHED}</dd></div>
             </dl>
+            {slug === 'tampines-bliss' && <p className="data-line">Launch supply checked <time dateTime="2026-12-23">23 December 2026</time>: HDB’s <a href="https://assets.hdb.gov.sg/residential/buying-a-flat/finding-a-flat/sales-brochure/26FEBBTO_pdf_selection/tampines_bliss.pdf#page=3" rel="noreferrer">February brochure, page 3</a>, states 284 flats. <a href="https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-9012-flats-in-february-2026-bto-and-sbf-exercises/Annex-A.pdf#page=1" rel="noreferrer">Annex A, Table A(1)(a)</a>, lists 80 three-room and 204 four-room flats. This is the original launch supply, not the number available today; other facts retain their own check dates.</p>}
           </section>
 
           <section className="content-section" aria-labelledby="flat-heading">
