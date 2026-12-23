@@ -316,3 +316,10 @@ PR #47 updates the existing five-language HFE checklist. HDB recommended 15 Dece
 ## 22 December 2026 — November project records from the map
 
 Update the English map introduction in PR #53 so readers can open the November 2026 launch records directly. Confirm the closed application date against HDB Annex B and verify keyboard navigation to the directory heading at 390 and 1440 pixels. Keep exact February project facts pending the official sales details.
+
+
+## 23 December 2026 — Tampines Bliss launch supply, PR 54
+
+PR https://github.com/radiansnail-1/bto-narrowing-map/pull/54 corrects the existing English project total at https://wheretobto.com/bto-projects/tampines-bliss from unverified to 284. HDB February brochure PDF page 3 explicitly states 284; February Annex A Table A(1)(a) gives 80 three-room and 204 four-room flats. The source note is checked separately on 23 December and distinguishes historical launch supply from available flats today. Original project/full snapshot dates, unknown completion, prices, waits and existing language copy are preserved. A regression checks total against the flat mix and preserves dated limits. This update counts zero new topics.
+
+Final Pacific 24 November to 21 December baseline: 28 explicit exact-page date rows, zero clicks and 12 impressions. Sparse query data and useful site actions remain unknown. After verified release, compare 7 and 28 complete Pacific days excluding launch day, retaining the directory as an unchanged peer. The completed homepage, DIA navigation, HFE and manual PR 46 observations remain pending their own full windows. Tampines correctness outranks repeated navigation edits and speculative February project additions. Required exact-head native and hosted tests/build/browser, current overlap, checked release and live proof remain the next gates; retain this same PR if blocked.
