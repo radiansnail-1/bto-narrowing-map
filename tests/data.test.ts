@@ -88,6 +88,17 @@ describe('official snapshot data integrity', () => {
     expect(boundaryResults).toEqual(['miss', 'pass', 'pass', 'miss', 'unknown']);
   });
 
+  it('keeps Tampines Bliss launch supply consistent with its flat mix and dated limits', () => {
+    const project = btoProjects.find(item => item.id === 'tampines-bliss');
+    if (!project) throw new Error('Tampines Bliss is missing from the snapshot');
+    expect(project.approxBtoUnits).toBe(284);
+    expect(project.flatTypes.map(flat => flat.units)).toEqual([80, 204]);
+    expect(project.flatTypes.reduce((sum, flat) => sum + (flat.units ?? 0), 0)).toBe(project.approxBtoUnits);
+    expect(project.checkedDate).toBe('2026-08-27');
+    expect(project.estimatedCompletionDate).toBeNull();
+    expect(snapshot.lastAuditDate).toBe('2026-08-28');
+  });
+
   it('keeps official work hubs and the 1 km scene scale explicit', () => {
     expect(workHubs).toHaveLength(snapshot.workHubs.length);
     expect(ONE_KM_SCENE_RADIUS * SCENE_KM_PER_UNIT).toBeCloseTo(1);
