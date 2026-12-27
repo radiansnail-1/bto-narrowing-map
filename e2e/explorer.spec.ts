@@ -323,6 +323,30 @@ test('map and information pages share one stable service header', async ({ page 
   await expect(page.getByText('Independent BTO location explorer')).toHaveCount(0);
 });
 
+test('DIA cash explanation follows edited assumptions and resets at phone and desktop widths', async ({ page }) => {
+  for (const width of [390, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/tools/dia-calculator');
+    const calculation = page.locator('#dia-cash-calculation');
+    await expect(calculation).toContainText('Flat price $500,000 less signing payment $12,500, assumed grant $0, modelled loan $375,000 and CPF used at keys $60,000 leaves $52,500 to pay in cash.');
+    await expect(page.getByText('$22,500 more cash needed beyond the amount you entered.', { exact: false })).toBeVisible();
+    await page.getByLabel('CPF available at keys (S$)', { exact: true }).fill('50000');
+    await expect(calculation).toContainText('CPF used at keys $50,000 leaves $62,500 to pay in cash.');
+    await page.getByLabel('Assumed grant at keys (S$)', { exact: true }).fill('20000');
+    await expect(calculation).toContainText('assumed grant $20,000, modelled loan $375,000');
+    await expect(calculation).toContainText('leaves $42,500 to pay in cash.');
+    await page.getByLabel('Cash available at keys (S$)', { exact: true }).fill('50000');
+    await expect(calculation).toContainText('leaves $42,500 to pay in cash.');
+    await expect(page.getByText('$7,500 of your entered cash remains after the flat-price payment.', { exact: false })).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+    await page.getByLabel('Flat price (S$)', { exact: true }).fill('');
+    await expect(calculation).toHaveCount(0);
+    await expect(page.getByText('Check the highlighted inputs to see your estimate.')).toBeVisible();
+    await page.getByRole('button', { name: 'Reset example', exact: true }).click();
+    await expect(calculation).toContainText('leaves $52,500 to pay in cash.');
+  }
+});
+
 test('crawlable project, FAQ, AI-info, sitemap, and robots surfaces are linked and source-conscious', async ({ page, request }) => {
   await page.goto('/bto-projects');
   await expect(page).toHaveTitle('Singapore BTO Projects | Where To BTO');
