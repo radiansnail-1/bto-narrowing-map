@@ -61,6 +61,14 @@ export default function ProjectsPage() {
           <p className="data-line">Navigation checked 16 December 2026. Each project keeps its own fact-check date; this does not re-audit the full snapshot.</p>
         </section>
 
+        <section className="content-section" aria-labelledby="keat-hong-grange-sources">
+          <h2 id="keat-hong-grange-sources">Looking for Keat Hong Grange?</h2>
+          <p>Keat Hong Grange is outside this directory’s current mapped records. For its location and block arrangement, open <a href="https://file.go.gov.sg/hdb-keathonggrange.pdf#page=4">HDB’s Keat Hong Grange welcome booklet, page 4</a>. The site plan places the development between Choa Chu Kang Avenue 7, Choa Chu Kang Grove and Keat Hong Link.</p>
+          <p>A site plan shows how blocks sit within the development; it is not your individual flat’s floor plan. For example, first match your block on the site plan, then check the block, storey and unit number on your own HDB flat documents before using a layout for renovation planning. A virtual tour is not a substitute for that check.</p>
+          <p>For your flat’s building progress and key-collection appointment, follow <a href="https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection">HDB’s key-collection guidance</a> to MyHDB Page. The booklet does not confirm that your block is complete or that you can collect keys. Use the <Link href="/guides/bto-key-collection-preparation">key-collection checklist</Link> once you have your own notice.</p>
+          <p className="data-line">Sources checked 28 December 2026. HDB’s <a href="https://www.mynicehome.gov.sg/get-settled-in/roadshows/">MyNiceHome roadshows page</a> links this booklet. This source check does not re-audit the map snapshot.</p>
+        </section>
+
         {GROUPS.map((group) => {
           const projects = btoProjects.filter((project) => project.launchStatus === group.key);
           if (projects.length === 0) return null;
