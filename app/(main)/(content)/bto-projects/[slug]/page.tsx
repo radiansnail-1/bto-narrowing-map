@@ -107,6 +107,14 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             {slug === 'tampines-bliss' && <p className="data-line">Launch supply checked <time dateTime="2026-12-23">23 December 2026</time>: HDB’s <a href="https://assets.hdb.gov.sg/residential/buying-a-flat/finding-a-flat/sales-brochure/26FEBBTO_pdf_selection/tampines_bliss.pdf#page=3" rel="noreferrer">February brochure, page 3</a>, states 284 flats. <a href="https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-9012-flats-in-february-2026-bto-and-sbf-exercises/Annex-A.pdf#page=1" rel="noreferrer">Annex A, Table A(1)(a)</a>, lists 80 three-room and 204 four-room flats. This is the original launch supply, not the number available today; other facts retain their own check dates.</p>}
           </section>
 
+          {slug === 'toa-payoh-hillside' && <section className="content-section" aria-labelledby="hillside-wait-heading">
+            <h2 id="hillside-wait-heading">What does the 45-month wait mean?</h2>
+            <p>HDB’s November 2026 launch <a href="https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise/Annex-A---Nov-2026-BTO---Final.pdf#page=1" rel="noreferrer">Annex A, Table A(1)(a)</a>, lists an estimated 45-month wait for Toa Payoh Hillside. <a href="https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/hdb-launches-7964-flats-across-seven-projects-in-nov-2026-bto-sales-exercise/Annex-A---Nov-2026-BTO---Final.pdf#page=2" rel="noreferrer">Note 1 on page 2</a> measures this from the median month of flat selection for that launch to the median projected completion month of the project’s blocks.</p>
+            <p>It is not a countdown from today or a confirmed key-collection date for your flat. For example, adding 45 months to your own booking appointment would use a different starting point from HDB’s project-wide median. This record does not establish a calendar completion date for your block.</p>
+            <p>For your flat’s building progress and appointment, follow <a href="https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection" rel="noreferrer">HDB’s key-collection guidance</a> to MyHDB Page. Once you have your notice, use the <Link href="/guides/bto-key-collection-preparation">key-collection preparation checklist</Link>.</p>
+            <p className="data-line">Waiting-time explanation checked <time dateTime="2026-12-29">29 December 2026</time>. The original launch estimate, project check date and full map audit keep their own dates.</p>
+          </section>}
+
           <section className="content-section" aria-labelledby="flat-heading">
             <div className="section-heading"><div><h2 id="flat-heading">Flat types and published prices</h2><p>Price ranges are HDB snapshot facts, not affordability or financing advice.</p></div></div>
             {project.flatTypes.length ? (
