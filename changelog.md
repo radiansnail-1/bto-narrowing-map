@@ -288,3 +288,8 @@ Final Search Console Web/Pacific cutoff 25 December: directory 0 clicks/86 impre
 Release is held for the next eligible day: today's DIA update in PR 55 is complete and must not be repeated or treated as unfinished. Retain PR 56, finish exact-head source/lint/test/build/one-worker browser and 390/1440 site-page checks, refresh base and overlap before any later merge, and obtain independent production acceptance. This note is a draft handoff, not a release receipt. Zero first-published topics verified in the elapsed Singapore week beginning 28 December; PR 55 is an existing-page repair. No second live delivery today.
 
 Hypothesis: exact official source routes answer observed project searches more usefully than generic directory cards. After verified release, compare exact directory and same-intent query clicks/impressions per day over the first 7 and 28 complete Pacific days excluding launch day, against the saved prechange baseline. Keep the existing price/wait guide as an unchanged peer, and preserve the DIA, homepage, HFE, Tampines and manual PR 46 reviews. Tagged actions, current indexing and current completion remain unknown. No causal gain is claimed.
+
+
+## 29 December 2026 Singapore — Toa Payoh Hillside waiting-time explanation, PR 57
+
+Prepared an English explanation on the existing Toa Payoh Hillside page with a separately dated source check, official annex links and a route to personal progress and the existing key checklist. The sequential browser regression covers the old Caldecott redirect, canonical, reference period, links and overflow at 390 and 1440 pixels, plus absence on another project. PR 57 requires normal exact-head validation and verified release; this entry is not a publication receipt.

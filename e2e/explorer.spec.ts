@@ -347,6 +347,29 @@ test('DIA cash explanation follows edited assumptions and resets at phone and de
   }
 });
 
+
+test('Hillside wait keeps its launch reference point and personal progress route across widths', async ({ page }) => {
+  for (const width of [390, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/bto-projects/nov-2026-toa-payoh-west-caldecott');
+    await expect(page).toHaveURL(/\/bto-projects\/toa-payoh-hillside$/);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://wheretobto.com/bto-projects/toa-payoh-hillside');
+    const explanation = page.locator('section[aria-labelledby="hillside-wait-heading"]');
+    await expect(explanation).toContainText('median month of flat selection');
+    await expect(explanation).toContainText('median projected completion month');
+    await expect(explanation).toContainText('not a countdown from today');
+    await expect(explanation.getByRole('link', { name: 'Note 1 on page 2', exact: true })).toHaveAttribute('href', /Final\.pdf#page=2$/);
+    await expect(explanation.getByRole('link', { name: 'HDB’s key-collection guidance', exact: true })).toHaveAttribute('href', /\/process-for-buying-a-new-flat\/key-collection$/);
+    await expect(page.getByText('45 months', { exact: true })).toHaveCount(1);
+    expect(await page.locator('.content-shell').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+    await explanation.getByRole('link', { name: 'key-collection preparation checklist', exact: true }).click();
+    await expect(page).toHaveURL(/\/guides\/bto-key-collection-preparation$/);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  }
+  await page.goto('/bto-projects/kim-keat-crest');
+  await expect(page.locator('#hillside-wait-heading')).toHaveCount(0);
+});
+
 test('crawlable project, FAQ, AI-info, sitemap, and robots surfaces are linked and source-conscious', async ({ page, request }) => {
   await page.goto('/bto-projects');
   await expect(page).toHaveTitle('Singapore BTO Projects | Where To BTO');
