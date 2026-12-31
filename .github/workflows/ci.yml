@@ -8,6 +8,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: bto-narrowing-map-ci-${{ vars.CI_CANCEL_STALE_PR_RUNS != 'false' && github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' && vars.CI_CANCEL_STALE_PR_RUNS != 'false' }}
+
 jobs:
   verify:
     runs-on: ubuntu-24.04
