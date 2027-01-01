@@ -69,6 +69,14 @@ export default function ProjectsPage() {
           <p className="data-line">Sources checked 28 December 2026. HDB’s <a href="https://www.mynicehome.gov.sg/get-settled-in/roadshows/">MyNiceHome roadshows page</a> links this booklet. This source check does not re-audit the map snapshot.</p>
         </section>
 
+
+        <section className="content-section" aria-labelledby="yio-chu-kang-beacon-sources">
+          <h2 id="yio-chu-kang-beacon-sources">Looking for Yio Chu Kang Beacon?</h2>
+          <p>Yio Chu Kang Beacon is outside this directory’s current mapped records. For HDB’s official interior source, open <a href="https://assets.hdb.gov.sg/community/yiochukang_beacon/index.html">HDB’s Yio Chu Kang Beacon virtual tour</a>. It shows completed units with full Optional Component Scheme items for illustration; HDB says the layouts may not reflect your actual unit.</p>
+          <p>Use the tour to understand the example flat types and finishes, not to infer your block, unit layout, completion status or key-collection date. For your own flat’s building progress and appointment, use <a href="https://www.hdb.gov.sg/buying-a-flat/bto-sbf-and-open-booking-of-flats/process-for-buying-a-new-flat/key-collection">HDB’s key-collection guidance</a> and your MyHDB Page. Match an individual block, storey and unit to your own HDB documents before renovation planning.</p>
+          <p className="data-line">Source checked 1 January 2027. This source check does not re-audit the map snapshot.</p>
+        </section>
+
         {GROUPS.map((group) => {
           const projects = btoProjects.filter((project) => project.launchStatus === group.key);
           if (projects.length === 0) return null;
